@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: suspended
-updated: 2026-11-28T03:57:20.519535Z
+updated: 2026-11-29T03:57:15.277589Z
 source: nightwatch-kg
 ---
 
@@ -83,7 +83,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-11-28T03:57:20.519535Z_
+_Live from the NightWatch Knowledge Graph · 2026-11-29T03:57:15.277589Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

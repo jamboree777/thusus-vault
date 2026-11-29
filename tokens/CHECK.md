@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0x9126236476efba9ad8ab77855c60eb5bf37586eb" }
 exchanges: [BTHM, CB, GATE, MEXC]
 transfer: open
-updated: 2026-11-28T03:54:18.785166Z
+updated: 2026-11-29T03:54:59.557671Z
 source: nightwatch-kg
 ---
 
@@ -23,10 +23,10 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - Listed on: SU, XD, VQ, VK
 
 ## Grade by exchange
-- SU: A-
+- SU: B+
 - XD: A+
 - VQ: C+
-- VK: B+
+- VK: A+
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -58,7 +58,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Thusus shadow-fund track record
-9 shadow trades · realized net **+44.47 USD** · win rate 77.8% (9 settled)
+8 shadow trades · realized net **+43.59 USD** · win rate 75% (8 settled)
 
 - 2026-11-20 · carry-A · SU→VK · +37.93 USD · _held_
 - 2026-11-20 · carry-A · SU→VK · -1.50 USD · _held_
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-28T03:54:18.785166Z_
+_Live from the NightWatch Knowledge Graph · 2026-11-29T03:54:59.557671Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

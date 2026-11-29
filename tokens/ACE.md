@@ -3,14 +3,13 @@ token: ACE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xc27a719105a987b4c34116223cae8bd8f4b5def4" }
-exchanges: [BNCE, BGET, BTHM, GATE, hyperliquid-perp, KUCN, MEXC, OKX]
+exchanges: [BNCE, BGET, BTHM, hyperliquid-perp, KUCN, MEXC, OKX]
 transfer: partial
-lifecycle: suspended
-updated: 2026-11-28T03:50:25.825304Z
+updated: 2026-11-29T03:51:39.167147Z
 source: nightwatch-kg
 ---
 
@@ -21,16 +20,15 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0xc27a71…def4` (verified_same)
-- Listed on: GN, WV, SU, VQ, [[hyperliquid-perp]], YZ, VK, DL
+- Listed on: GN, WV, SU, [[hyperliquid-perp]], YZ, VK, DL
 
 ## Grade by exchange
 - GN: A+
-- WV: B+
+- WV: B
 - SU: A
-- VQ: B+
 - [[hyperliquid-perp]]: A
-- YZ: B+
-- VK: A+
+- YZ: D
+- VK: B+
 - DL: A
 
 ## Deposit / Withdrawal
@@ -51,7 +49,6 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - 2026-11-23 · WV [[bep20]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-23 · VQ [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-23 · VQ [[bsc]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: closed:bsc,endurance
@@ -73,8 +70,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-11-28T03:50:25.825304Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
+_Live from the NightWatch Knowledge Graph · 2026-11-29T03:51:39.167147Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

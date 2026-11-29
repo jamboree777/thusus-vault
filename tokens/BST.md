@@ -2,30 +2,28 @@
 token: BST
 type: token
 tier: free
-nw_grade: A-
-nw_grade_worst: F
+nw_grade: A
+nw_grade_worst: A
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x509a38b7a1cc0dcd83aa9d06214663d9ec7c7f4a" }
-exchanges: [GATE, MEXC]
+exchanges: [GATE]
 transfer: partial
-lifecycle: delisted
-updated: 2026-11-28T03:53:46.696734Z
+updated: 2026-11-29T03:54:26.553045Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BST · NW Grade **A-**
+# BST · NW Grade **A**
 
-Ethereum-network token; NW grade A- liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x509a38…7f4a` (verified_same)
-- Listed on: VQ, VK
+- Listed on: VQ
 
 ## Grade by exchange
-- VQ: A-
-- VK: F
+- VQ: A
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -35,8 +33,6 @@ Ethereum-network token; NW grade A- liquidity; transfer is partial (some venues 
 - 2026-11-27 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-28 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - VQ: open:ethereum
@@ -57,8 +53,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-28T03:53:46.696734Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-11-29T03:54:26.553045Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

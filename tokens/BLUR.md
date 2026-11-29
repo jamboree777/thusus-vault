@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0x5283d291dbcf85356a21ba090e6db59121208b44" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-11-28T03:52:45.400719Z
+updated: 2026-11-29T03:53:53.240754Z
 source: nightwatch-kg
 ---
 
@@ -25,15 +25,15 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 ## Grade by exchange
 - GN: A+
 - WV: B-
-- SU: B+
-- QK: A+
-- XD: A-
+- SU: A-
+- QK: A
+- XD: A
 - VQ: A+
 - [[hyperliquid-perp]]: A+
 - YZ: B+
 - VK: A
 - DL: A+
-- ZU: A
+- ZU: A+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -50,12 +50,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ZU: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-11-28 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-28 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-28 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-08 · ZU [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-08 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:ethereum
@@ -70,6 +70,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - DL: open:ethereum
 - CJ: open:ethereum
 - ZU: closed:ethereum
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -80,7 +81,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-11-28T03:52:45.400719Z_
+_Live from the NightWatch Knowledge Graph · 2026-11-29T03:53:53.240754Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
