@@ -8,16 +8,16 @@ identity: partial
 contracts:
   - { chain: linea, address: "0x5fbdf89403270a1846f5ae7d113a989f850d1566" }
 exchanges: [GATE, KUCN]
-transfer: partial
+transfer: blocked
 lifecycle: suspended
-updated: 2026-11-29T03:58:04.031378Z
+updated: 2026-11-30T03:57:59.303633Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # FOXY · NW Grade **C**
 
-Linea-network token; NW grade C liquidity; transfer is partial (some venues frozen).
+Linea-network token; NW grade C liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
 
 ## Identity
 - Contract: [[linea]] `0x5fbdf8…1566` (partial)
@@ -29,23 +29,23 @@ Linea-network token; NW grade C liquidity; transfer is partial (some venues froz
 
 ## Deposit / Withdrawal
 - QK: deposit ❌ / withdraw ✅
-- VQ: deposit ✅ / withdraw ✅
+- VQ: deposit ❌ / withdraw ❌
 - YZ: deposit ❌ / withdraw ❌
 
 ## Events
+- 2026-11-30 · VQ [[lineaeth]] withdraw → closed · [[event/dw-freeze]]
+- 2026-11-30 · VQ [[lineaeth]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-07 · QK [[linea]] withdraw → open · [[event/dw-resume]]
 - 2026-10-06 · QK [[linea]] withdraw → closed · [[event/dw-freeze]]
-- 2026-09-02 · YZ [[linea]] withdraw → closed · [[event/dw-freeze]]
-- 2026-09-02 · YZ [[linea]] withdraw → open · [[event/dw-resume]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - QK: closed:linea
-- VQ: open:lineaeth | closed:linea
+- VQ: closed:linea,lineaeth
 - YZ: closed:linea
-- Suspended now: YZ
+- Suspended now: VQ, YZ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -65,7 +65,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-29T03:58:04.031378Z_
+_Live from the NightWatch Knowledge Graph · 2026-11-30T03:57:59.303633Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

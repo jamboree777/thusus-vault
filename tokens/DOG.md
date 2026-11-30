@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "dog1viwbb2vwdper5frj4yfg6gq6xuyfohue9txn65u" }
 exchanges: [BGET, GATE, MEXC]
 transfer: partial
-updated: 2026-11-29T03:56:34.722384Z
+updated: 2026-11-30T03:56:25.472373Z
 source: nightwatch-kg
 ---
 
@@ -25,25 +25,26 @@ Solana-network token; NW grade A liquidity; transfer is partial (some venues fro
 ## Grade by exchange
 - WV: B+
 - VQ: A
-- VK: B+
+- VK: A-
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
-- VK: deposit ✅ / withdraw ✅
+- VK: deposit ❌ / withdraw ❌
 
 ## Events
+- 2026-11-29 · VK [[btcrunes]] withdraw → closed · [[event/dw-freeze]]
+- 2026-11-29 · VK [[btcrunes]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-17 · WV [[btcrunes]] withdraw → open · [[event/dw-resume]]
 - 2026-10-15 · WV [[btcrunes]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[btcrunes]] withdraw → open · [[event/dw-resume]]
 - 2026-10-05 · WV [[btcrunes]] withdraw → closed · [[event/dw-freeze]]
-- 2026-10-04 · WV [[btcrunes]] withdraw → open · [[event/dw-resume]]
-- 2026-10-04 · WV [[btcrunes]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: closed:btcrunes
 - VQ: open:btcrunes
-- VK: open:btcrunes
+- VK: closed:btcrunes
+- Suspended now: VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -61,7 +62,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-29T03:56:34.722384Z_
+_Live from the NightWatch Knowledge Graph · 2026-11-30T03:56:25.472373Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
   - { chain: polygon-pos, address: "0x4f7cc8ef14f3dc76ee2fb60028749e1b61cea162" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, hyperliquid-xyz, KUCN, MEXC]
 transfer: open
-updated: 2026-11-29T03:53:21.978587Z
+updated: 2026-11-30T03:53:02.742520Z
 source: nightwatch-kg
 ---
 
@@ -26,8 +26,8 @@ Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is open on a
 
 ## Grade by exchange
 - GN: A+
-- WV: A
-- SU: A
+- WV: B+
+- SU: A+
 - QK: A+
 - VQ: A
 - [[hyperliquid-xyz]]: A+
@@ -78,7 +78,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-29T03:53:21.978587Z_
+_Live from the NightWatch Knowledge Graph · 2026-11-30T03:53:02.742520Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
