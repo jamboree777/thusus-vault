@@ -2,21 +2,21 @@
 token: BLUAI
 type: token
 tier: free
-nw_grade: A-
+nw_grade: A+
 nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xed9ae3def8d6f052971bb8b6d1975ff267cf9aad" }
 exchanges: [BGET, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-11-30T03:53:27.340177Z
+updated: 2026-12-01T03:53:36.874666Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BLUAI · NW Grade **A-**
+# BLUAI · NW Grade **A+**
 
-Binance-smart-chain-network token; NW grade A- liquidity; transfer is partial (some venues frozen).
+Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0xed9ae3…9aad` (verified_same)
@@ -24,7 +24,7 @@ Binance-smart-chain-network token; NW grade A- liquidity; transfer is partial (s
 
 ## Grade by exchange
 - WV: B+
-- VQ: A-
+- VQ: A+
 - YZ: F
 - VK: B+
 
@@ -35,18 +35,18 @@ Binance-smart-chain-network token; NW grade A- liquidity; transfer is partial (s
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-11-30 · VK [[sui]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[bep20]] withdraw → open · [[event/dw-resume]]
 - 2026-10-02 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-28 · WV [[bep20]] withdraw → closed · [[event/dw-freeze]]
-- 2026-09-24 · WV [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: open:bsc
 - VQ: closed:bsc,sui,suinew
 - YZ: open:bsc
-- VK: open:bsc,sui
+- VK: open:bsc | closed:sui
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-30T03:53:27.340177Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-01T03:53:36.874666Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

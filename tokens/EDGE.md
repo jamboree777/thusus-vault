@@ -9,7 +9,7 @@ contracts:
   - { chain: base, address: "0xed6e000def95780fb89734c07ee2ce9f6dcaf110" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-11-30T03:57:02.039402Z
+updated: 2026-12-01T03:56:55.958730Z
 source: nightwatch-kg
 ---
 
@@ -74,7 +74,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Thusus shadow-fund track record
-8 shadow trades · realized net **+18.67 USD** · win rate 75% (8 settled)
+5 shadow trades · realized net **+18.32 USD** · win rate 80% (5 settled)
 
 - 2026-11-08 · carry-A · SU→VQ · -1.11 USD · _held_
 - 2026-11-08 · carry-A · SU→VQ · +1.06 USD · _held_
@@ -84,7 +84,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-30T03:57:02.039402Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-01T03:56:55.958730Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xddb3422497e61e13543bea06989c0789117555c5" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-11-30T03:55:32.208624Z
+updated: 2026-12-01T03:55:20.804976Z
 source: nightwatch-kg
 ---
 
@@ -43,12 +43,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-11-30 · YZ [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-27 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-27 · VK [[coti]] withdraw → open · [[event/dw-resume]]
 - 2026-11-27 · VK [[coti]] deposit → open · [[event/dw-resume]]
 - 2026-11-26 · VK [[coti]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-26 · VK [[coti]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-25 · VK [[coti]] deposit → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:bsc,ethereum
@@ -70,7 +70,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-11-30T03:55:32.208624Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-01T03:55:20.804976Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

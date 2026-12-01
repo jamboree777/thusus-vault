@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x4dc26fc5854e7648a064a4abd590bbe71724c277" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-11-30T03:51:48.973346Z
+updated: 2026-12-01T03:51:41.399179Z
 source: nightwatch-kg
 ---
 
@@ -33,7 +33,7 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is partial 
 - YZ: A+
 - VK: B+
 - DL: A+
-- ZU: A+
+- ZU: A
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -49,12 +49,12 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is partial 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-11-30 · VQ [[eth]] withdraw → open · [[event/dw-resume]]
+- 2026-11-30 · VQ [[arbevm]] withdraw → open · [[event/dw-resume]]
 - 2026-11-27 · VQ [[arbone]] withdraw → open · [[event/dw-resume]]
 - 2026-11-27 · QK [[arbone]] withdraw → open · [[event/dw-resume]]
 - 2026-11-26 · WV [[arbone]] withdraw → open · [[event/dw-resume]]
 - 2026-11-26 · WV [[arbone]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-26 · GN [[arbone]] withdraw → open · [[event/dw-resume]]
-- 2026-11-26 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone,ethereum
@@ -68,6 +68,7 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is partial 
 - DL: closed:arbitrum,arbone,ethereum
 - CJ: open:ethereum
 - ZU: open:arbitrum
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -78,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-11-30T03:51:48.973346Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-01T03:51:41.399179Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

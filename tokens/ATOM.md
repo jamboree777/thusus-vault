@@ -8,15 +8,15 @@ identity: native
 contracts:
   - { chain: binance-smart-chain, address: "0x0eb3a705fc54725037cc9e008bdede697f62f335" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
-transfer: open
-updated: 2026-11-30T03:52:32.800763Z
+transfer: partial
+updated: 2026-12-01T03:52:24.380655Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # ATOM · NW Grade **A+**
 
-Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0x0eb3a7…f335` (native)
@@ -25,7 +25,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 ## Grade by exchange
 - GN: A+
 - WV: A
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - VQ: A
@@ -38,38 +38,40 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
 - WV: deposit ✅ / withdraw ✅
-- SU: deposit ✅ / withdraw ✅
-- QK: deposit ✅ / withdraw ✅
+- SU: deposit ❌ / withdraw ❌
+- QK: deposit ❌ / withdraw ❌
 - XD: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
 - ST: deposit ✅ / withdraw ✅
 - YZ: deposit ✅ / withdraw ✅
-- VK: deposit ✅ / withdraw ✅
-- DL: deposit ✅ / withdraw ✅
+- VK: deposit ❌ / withdraw ❌
+- DL: deposit ❌ / withdraw ❌
 - CJ: deposit ✅ / withdraw ✅
-- ZU: deposit ✅ / withdraw ✅
+- ZU: deposit ❌ / withdraw ❌
 
 ## Events
-- 2026-11-25 · QK [[atom]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · QK [[atom]] deposit → open · [[event/dw-resume]]
-- 2026-11-25 · QK [[atom]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · QK [[atom]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[atom]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-01 · VQ [[atom]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-01 · VQ [[atom]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-01 · DL [[atom]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-01 · DL [[atom]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-01 · VK [[atom]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-01 · VK [[atom]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
-- GN: open:atom,bsc
+- GN: open:bsc | closed:atom
 - WV: open:atom
-- SU: open:atom
-- QK: open:atom
+- SU: closed:atom
+- QK: closed:atom
 - XD: open:cosmos
 - VQ: open:atom
 - ST: open:atom1
 - YZ: open:atom
-- VK: open:atom
-- DL: open:atom
+- VK: closed:atom
+- DL: closed:atom
 - CJ: open:atom
-- ZU: open:atom
+- ZU: closed:atom
+- Suspended now: SU, QK, VK, DL, ZU
+- Recently reopened (48h): ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -87,7 +89,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-11-30T03:52:32.800763Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-01T03:52:24.380655Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

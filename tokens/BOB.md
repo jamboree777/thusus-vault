@@ -3,13 +3,13 @@ token: BOB
 type: token
 tier: free
 nw_grade: A
-nw_grade_worst: F
+nw_grade_worst: C
 identity: partial
 contracts:
   - { chain: ethereum, address: "0xc9746f73cc33a36c2cd55b8aefd732586946cedd" }
 exchanges: [BTHM, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-11-30T03:53:52.422382Z
+updated: 2026-12-01T03:53:45.759643Z
 source: nightwatch-kg
 ---
 
@@ -23,10 +23,10 @@ Ethereum-network token; NW grade A liquidity; transfer is open on at least one v
 - Listed on: SU, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A
+- SU: A-
 - VQ: A
-- YZ: B-
-- VK: F
+- YZ: B+
+- VK: C
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -59,7 +59,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-11-30T03:53:52.422382Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-01T03:53:45.759643Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
