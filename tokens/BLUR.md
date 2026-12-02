@@ -9,8 +9,7 @@ contracts:
   - { chain: ethereum, address: "0x5283d291dbcf85356a21ba090e6db59121208b44" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-lifecycle: delisted
-updated: 2026-12-01T03:53:41.702640Z
+updated: 2026-12-02T03:53:27.347186Z
 source: nightwatch-kg
 ---
 
@@ -31,7 +30,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - XD: A+
 - VQ: A+
 - [[hyperliquid-perp]]: A+
-- YZ: A+
+- YZ: A
 - VK: A
 - DL: A+
 - ZU: A
@@ -57,7 +56,6 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - 2026-11-28 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - GN: open:ethereum
@@ -72,7 +70,6 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - DL: open:ethereum
 - CJ: open:ethereum
 - ZU: closed:ethereum
-- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -82,8 +79,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-01T03:53:41.702640Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
+_Live from the NightWatch Knowledge Graph · 2026-12-02T03:53:27.347186Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
