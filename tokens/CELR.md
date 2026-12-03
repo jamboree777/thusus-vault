@@ -3,13 +3,13 @@ token: CELR
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x4f9254c83eb525f9fcf346490bbb3ed28a81c667" }
 exchanges: [BNCE, BTHM, CB, GATE, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-02T03:54:27.491091Z
+updated: 2026-12-03T03:55:30.644450Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - XD: A+
 - VQ: D
 - YZ: A+
-- VK: F
+- VK: B+
 - DL: A+
 
 ## Deposit / Withdrawal
@@ -68,7 +68,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:54:27.491091Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:55:30.644450Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

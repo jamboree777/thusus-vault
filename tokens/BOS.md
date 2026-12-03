@@ -2,29 +2,29 @@
 token: BOS
 type: token
 tier: free
-nw_grade: C
-nw_grade_worst: C
+nw_grade: D+
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x13239c268beddd88ad0cb02050d3ff6a9d00de6d" }
 exchanges: [GATE, KUCN]
 transfer: partial
-updated: 2026-12-02T03:53:38.248234Z
+updated: 2026-12-03T03:54:37.946985Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BOS · NW Grade **C**
+# BOS · NW Grade **D+**
 
-Ethereum-network token; NW grade C liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade D+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x13239c…de6d` (verified_same)
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: C
-- YZ: C
+- VQ: D
+- YZ: D+
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -45,7 +45,6 @@ Ethereum-network token; NW grade C liquidity; transfer is partial (some venues f
 - VQ: open:ethereum | closed:ada
 - YZ: open:ethereum
 - VK: closed:ethereum
-- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -63,7 +62,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:53:38.248234Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:54:37.946985Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

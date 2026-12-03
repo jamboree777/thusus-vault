@@ -10,7 +10,7 @@ contracts:
   - { chain: solana, address: "fqgtfugbdpfn7pz6ndprzpvldbrpgxxesi4gvu3verhy" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-02T03:53:29.606923Z
+updated: 2026-12-03T03:54:24.926749Z
 source: nightwatch-kg
 ---
 
@@ -47,12 +47,12 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-02 · GN [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-02 · GN [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-02 · GN [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-02 · GN [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[solana]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:bsc,solana
@@ -65,6 +65,7 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - VK: open:bsc,solana
 - CJ: open:solana
 - ZU: open:solana
+- Recently reopened (48h): GN
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -75,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:53:29.606923Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:54:24.926749Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,13 +3,13 @@ token: CYBRO
 type: token
 tier: free
 nw_grade: A
-nw_grade_worst: D+
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xd58826d2c0babf1a60d8b508160b52e9c19aff07" }
 exchanges: [GATE, MEXC]
 transfer: partial
-updated: 2026-12-02T03:55:31.651505Z
+updated: 2026-12-03T03:56:28.569890Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Ethereum-network token; NW grade A liquidity; transfer is partial (some venues f
 
 ## Grade by exchange
 - VQ: A
-- VK: D+
+- VK: C-
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -60,7 +60,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:55:31.651505Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:56:28.569890Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

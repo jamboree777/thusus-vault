@@ -2,30 +2,30 @@
 token: CORN
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: C-
+nw_grade: B+
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x44f49ff0da2498bcb1d3dc7c0f999578f67fd8c6" }
 exchanges: [BYBT, GATE, MEXC]
 transfer: open
-updated: 2026-12-02T03:55:09.503812Z
+updated: 2026-12-03T03:56:00.102778Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CORN · NW Grade **A+**
+# CORN · NW Grade **B+**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade B+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0x44f49f…d8c6` (verified_same)
 - Listed on: QK, VQ, VK
 
 ## Grade by exchange
-- QK: A+
+- QK: D-
 - VQ: B+
-- VK: C-
+- VK: C+
 
 ## Deposit / Withdrawal
 - QK: deposit ✅ / withdraw ✅
@@ -59,7 +59,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:55:09.503812Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:56:00.102778Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

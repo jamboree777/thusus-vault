@@ -2,28 +2,28 @@
 token: BST
 type: token
 tier: free
-nw_grade: B
-nw_grade_worst: B
+nw_grade: A
+nw_grade_worst: A
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x509a38b7a1cc0dcd83aa9d06214663d9ec7c7f4a" }
 exchanges: [GATE]
 transfer: partial
-updated: 2026-12-02T03:53:53.609380Z
+updated: 2026-12-03T03:54:53.501099Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BST · NW Grade **B**
+# BST · NW Grade **A**
 
-Ethereum-network token; NW grade B liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x509a38…7f4a` (verified_same)
 - Listed on: VQ
 
 ## Grade by exchange
-- VQ: B
+- VQ: A
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -54,7 +54,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:53:53.609380Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:54:53.501099Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

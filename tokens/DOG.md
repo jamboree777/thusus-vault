@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "dog1viwbb2vwdper5frj4yfg6gq6xuyfohue9txn65u" }
 exchanges: [BGET, GATE, MEXC]
 transfer: partial
-updated: 2026-12-02T03:56:05.217629Z
+updated: 2026-12-03T03:57:08.989498Z
 source: nightwatch-kg
 ---
 
@@ -44,7 +44,6 @@ Solana-network token; NW grade A liquidity; transfer is partial (some venues fro
 - WV: closed:btcrunes
 - VQ: open:btcrunes
 - VK: open:btcrunes
-- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -62,7 +61,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:56:05.217629Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:57:08.989498Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

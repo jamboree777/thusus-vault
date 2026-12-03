@@ -10,7 +10,7 @@ contracts:
   - { chain: provenance, address: "scope1qrm5d0wjzamyywvjuws6774ljmrqu8kh9x" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-02T03:57:46.596415Z
+updated: 2026-12-03T03:58:34.094352Z
 source: nightwatch-kg
 ---
 
@@ -27,14 +27,14 @@ Ethereum/provenance-network token; NW grade A+ liquidity; transfer is open on at
 ## Grade by exchange
 - GN: A+
 - WV: B
-- SU: A
+- SU: A+
 - QK: A+
 - XD: A+
 - VQ: A+
 - YZ: C+
 - VK: B+
 - DL: A+
-- ZU: A
+- ZU: A+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -51,18 +51,18 @@ Ethereum/provenance-network token; NW grade A+ liquidity; transfer is open on at
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-02 · QK [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-09 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-09 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:bsc,ethereum
 - WV: open:ethereum | closed:gravity
 - SU: open:ethereum | closed:g
-- QK: open:bsc,ethereum
+- QK: open:ethereum | closed:bsc
 - XD: open:ethereum
 - VQ: open:ethereum,g
 - ST: open:g
@@ -81,7 +81,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-02T03:57:46.596415Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-03T03:58:34.094352Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
