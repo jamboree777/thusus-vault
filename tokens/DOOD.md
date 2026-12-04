@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-03T03:57:11.094987Z
+updated: 2026-12-04T03:56:10.585868Z
 source: nightwatch-kg
 ---
 
@@ -76,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-03T03:57:11.094987Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-04T03:56:10.585868Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

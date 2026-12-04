@@ -9,15 +9,15 @@ contracts:
   - { chain: arbitrum-one, address: "0x37a645648df29205c6261289983fb04ecd70b4b3" }
   - { chain: ethereum, address: "0x4dc26fc5854e7648a064a4abd590bbe71724c277" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX, UPBT]
-transfer: partial
-updated: 2026-12-03T03:52:41.499801Z
+transfer: open
+updated: 2026-12-04T03:51:35.518810Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # ANIME · NW Grade **A+**
 
-Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[arbitrum-one]] `0x37a645…b4b3` (verified_same)
@@ -33,7 +33,7 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is partial 
 - YZ: A+
 - VK: B+
 - DL: A+
-- ZU: A
+- ZU: A+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -44,17 +44,17 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is partial 
 - ST: deposit ✅ / withdraw ✅
 - YZ: deposit ✅ / withdraw ✅
 - VK: deposit ✅ / withdraw ✅
-- DL: deposit ✅ / withdraw ❌
+- DL: deposit ✅ / withdraw ✅
 - CJ: deposit ✅ / withdraw ✅
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-03 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-03 · GN [[arbitrum]] deposit → open · [[event/dw-resume]]
+- 2026-12-03 · GN [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-03 · GN [[arbitrum]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-03 · DL [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-02 · QK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-30 · VQ [[eth]] withdraw → open · [[event/dw-resume]]
-- 2026-11-30 · VQ [[arbevm]] withdraw → open · [[event/dw-resume]]
-- 2026-11-27 · VQ [[arbone]] withdraw → open · [[event/dw-resume]]
-- 2026-11-27 · QK [[arbone]] withdraw → open · [[event/dw-resume]]
-- 2026-11-26 · WV [[arbone]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone,ethereum
@@ -65,9 +65,10 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is partial 
 - ST: open:arbianime
 - YZ: open:arbitrum,ethereum
 - VK: open:arbitrum,ethereum
-- DL: closed:arbitrum,arbone,ethereum
+- DL: open:ethereum | closed:arbitrum,arbone
 - CJ: open:ethereum
 - ZU: open:arbitrum
+- Recently reopened (48h): GN, DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -78,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-03T03:52:41.499801Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-04T03:51:35.518810Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

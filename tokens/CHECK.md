@@ -2,31 +2,31 @@
 token: CHECK
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: A-
+nw_grade: A
+nw_grade_worst: C-
 identity: partial
 contracts:
   - { chain: ethereum, address: "0x9126236476efba9ad8ab77855c60eb5bf37586eb" }
 exchanges: [BTHM, CB, GATE, MEXC]
 transfer: open
-updated: 2026-12-03T03:55:35.083227Z
+updated: 2026-12-04T03:54:33.207601Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CHECK · NW Grade **A+**
+# CHECK · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0x912623…86eb` (partial)
 - Listed on: SU, XD, VQ, VK
 
 ## Grade by exchange
-- SU: A+
-- XD: A+
-- VQ: A-
-- VK: A
+- SU: B+
+- XD: A
+- VQ: B
+- VK: C-
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -58,17 +58,17 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Thusus shadow-fund track record
-7 shadow trades · realized net **+39.45 USD** · win rate 71.4% (7 settled)
+10 shadow trades · realized net **+39.59 USD** · win rate 70% (10 settled)
 
-- 2026-11-30 · carry-A · SU→VK · +1.90 USD · _held_
-- 2026-11-20 · carry-A · SU→VK · +37.93 USD · _held_
-- 2026-11-20 · carry-A · SU→VK · -1.50 USD · _held_
+- 2026-12-03 · carry-A · SU→VK · +1.04 USD · _held_
+- 2026-12-03 · carry-A · SU→VK · +1.64 USD · _held_
+- 2026-12-03 · carry-A · SU→VK · -2.53 USD · _held_
 
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-03T03:55:35.083227Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-04T03:54:33.207601Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

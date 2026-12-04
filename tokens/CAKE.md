@@ -6,26 +6,28 @@ nw_grade: A+
 nw_grade_worst: A
 identity: verified_same
 contracts:
+  - { chain: binance-smart-chain, address: "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82" }
   - { chain: ethereum, address: "0x152649ea73beab28c5b49b26eb48f7ead6d4c898" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-03T03:55:06.810432Z
+updated: 2026-12-04T03:54:11.245825Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # CAKE · NW Grade **A+**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
+- Contract: [[binance-smart-chain]] `0x0e09fa…ce82` (verified_same)
 - Contract: [[ethereum]] `0x152649…c898` (verified_same)
 - Listed on: GN, WV, SU, QK, XD, VQ, YZ, VK
 
 ## Grade by exchange
 - GN: A+
 - WV: A
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - VQ: A
@@ -73,7 +75,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-03T03:55:06.810432Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-04T03:54:11.245825Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

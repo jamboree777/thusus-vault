@@ -3,14 +3,14 @@ token: ACE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: C+
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xc27a719105a987b4c34116223cae8bd8f4b5def4" }
 exchanges: [BNCE, BGET, BTHM, GATE, hyperliquid-perp, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: delisted
-updated: 2026-12-03T03:52:02.503818Z
+updated: 2026-12-04T03:50:44.918403Z
 source: nightwatch-kg
 ---
 
@@ -29,8 +29,8 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - SU: A
 - [[hyperliquid-perp]]: A
 - YZ: B+
-- VK: A
-- DL: A-
+- VK: B+
+- DL: C+
 
 ## Deposit / Withdrawal
 - GN: deposit ❌ / withdraw ❌
@@ -74,7 +74,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-03T03:52:02.503818Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-04T03:50:44.918403Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

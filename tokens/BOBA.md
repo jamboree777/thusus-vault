@@ -9,8 +9,8 @@ contracts:
   - { chain: ethereum, address: "0x42bbfa2e77757c645eeaad1655e0911a7553efbc" }
 exchanges: [BTHM, BYBT, CB, GATE, GPX, KUCN, MEXC]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-03T03:54:29.262147Z
+lifecycle: delisted
+updated: 2026-12-04T03:53:35.482883Z
 source: nightwatch-kg
 ---
 
@@ -24,9 +24,9 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - Listed on: SU, QK, XD, VQ, BU, YZ, VK
 
 ## Grade by exchange
-- SU: A
-- QK: A+
-- XD: A
+- SU: A+
+- QK: A
+- XD: B+
 - VQ: A
 - YZ: A
 - VK: B+
@@ -39,16 +39,17 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - BU: deposit ❌ / withdraw ❌
 - ST: deposit ✅ / withdraw ✅
 - YZ: deposit ❌ / withdraw ❌
-- VK: deposit ✅ / withdraw ✅
+- VK: deposit ❌ / withdraw ✅
 - ZU: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-03 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-16 · YZ [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-09 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-08 · ZU [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-08 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-06 · BU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-06 · BU [[ethereum]] deposit → closed · [[event/dw-freeze]]
+- Lifecycle: **DELISTED** · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -59,7 +60,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - BU: closed:ethereum
 - ST: open:boba
 - YZ: closed:boba,ethereum
-- VK: open:ethereum
+- VK: closed:ethereum
 - ZU: closed:ethereum
 - Suspended now: BU, YZ
 
@@ -72,7 +73,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-03T03:54:29.262147Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-04T03:53:35.482883Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

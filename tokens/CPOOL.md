@@ -10,7 +10,7 @@ contracts:
 exchanges: [BGET, BTHM, BYBT, GATE, KUCN, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-03T03:56:11.351609Z
+updated: 2026-12-04T03:55:21.416925Z
 source: nightwatch-kg
 ---
 
@@ -25,11 +25,11 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - WV: A
-- SU: A-
+- SU: B+
 - QK: A+
 - VQ: B+
 - YZ: A
-- ZU: A+
+- ZU: A
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ❌
@@ -75,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-03T03:56:11.351609Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-04T03:55:21.416925Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
