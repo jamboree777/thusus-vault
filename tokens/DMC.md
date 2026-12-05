@@ -2,28 +2,29 @@
 token: DMC
 type: token
 tier: free
-nw_grade: B+
+nw_grade: C+
 nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: sui, address: "0x4c981f3ff786cdb9e514da897ab8a953647dae2ace9679e8358eec1e3e8871ac::dmc::dmc" }
 exchanges: [BGET, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-04T03:56:02.233517Z
+lifecycle: suspended
+updated: 2026-12-05T03:56:34.600338Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DMC · NW Grade **B+**
+# DMC · NW Grade **C+**
 
-Sui-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
+Sui-network token; NW grade C+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[sui]] `0x4c981f…:dmc` (verified_same)
 - Listed on: WV, VQ, YZ, VK
 
 ## Grade by exchange
-- WV: B+
+- WV: D
 - VQ: D-
 - YZ: C+
 - VK: D+
@@ -41,6 +42,7 @@ Sui-network token; NW grade B+ liquidity; transfer is partial (some venues froze
 - 2026-10-04 · WV [[sui]] withdraw → open · [[event/dw-resume]]
 - 2026-10-04 · WV [[sui]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-03 · WV [[sui]] withdraw → open · [[event/dw-resume]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - WV: open:sui
@@ -65,8 +67,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:56:02.233517Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:56:34.600338Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

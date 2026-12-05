@@ -3,13 +3,14 @@ token: FOXY
 type: token
 tier: free
 nw_grade: D+
-nw_grade_worst: D+
+nw_grade_worst: F
 identity: partial
 contracts:
   - { chain: linea, address: "0x5fbdf89403270a1846f5ae7d113a989f850d1566" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-updated: 2026-12-04T03:57:38.413898Z
+lifecycle: suspended
+updated: 2026-12-05T03:58:14.074290Z
 source: nightwatch-kg
 ---
 
@@ -23,7 +24,7 @@ Linea-network token; NW grade D+ liquidity; transfer is currently blocked (depos
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: D+
+- VQ: F
 - YZ: D+
 
 ## Deposit / Withdrawal
@@ -38,6 +39,7 @@ Linea-network token; NW grade D+ liquidity; transfer is currently blocked (depos
 - 2026-11-24 · VQ [[linea]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-07 · QK [[linea]] withdraw → open · [[event/dw-resume]]
 - 2026-10-06 · QK [[linea]] withdraw → closed · [[event/dw-freeze]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - QK: closed:linea
@@ -62,8 +64,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:57:38.413898Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:58:14.074290Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

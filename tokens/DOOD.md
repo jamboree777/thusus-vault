@@ -7,19 +7,21 @@ nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9" }
+  - { chain: solana, address: "dvjbesdca43oqcw2h3hw1ct7n3x5vrcr3qrvtuhnxvgv" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-04T03:56:10.585868Z
+updated: 2026-12-05T03:56:41.855215Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # DOOD · NW Grade **A+**
 
-Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0x722294…f6d9` (verified_same)
+- Contract: [[solana]] `dvjbesdc…xvgv` (verified_same)
 - Listed on: WV, SU, QK, XD, VQ, YZ, VK, DL, ZU
 
 ## Grade by exchange
@@ -29,7 +31,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - XD: A+
 - VQ: A
 - YZ: A
-- VK: A
+- VK: B+
 - DL: A+
 - ZU: A
 
@@ -76,7 +78,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:56:10.585868Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:56:41.855215Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

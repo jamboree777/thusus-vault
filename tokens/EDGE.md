@@ -7,27 +7,29 @@ nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: base, address: "0xed6e000def95780fb89734c07ee2ce9f6dcaf110" }
+  - { chain: ethereum, address: "0xb0076de78dc50581770bba1d211ddc0ad4f2a241" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-04T03:56:44.942437Z
+updated: 2026-12-05T03:57:21.853777Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # EDGE · NW Grade **A+**
 
-Base-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Base/ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[base]] `0xed6e00…f110` (verified_same)
+- Contract: [[ethereum]] `0xb0076d…a241` (verified_same)
 - Listed on: WV, SU, QK, XD, VQ, VK, DL, ZU
 
 ## Grade by exchange
 - WV: A+
-- SU: A+
+- SU: B+
 - QK: A+
 - XD: A+
-- VQ: A+
+- VQ: B
 - VK: C
 - DL: A+
 - ZU: A
@@ -84,7 +86,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:56:44.942437Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:57:21.853777Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

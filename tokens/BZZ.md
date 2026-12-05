@@ -3,13 +3,13 @@ token: BZZ
 type: token
 tier: free
 nw_grade: A
-nw_grade_worst: B+
+nw_grade_worst: B-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x19062190b1925b5b6689d7073fdfc8c2976ef8cb" }
 exchanges: [GATE, MEXC]
 transfer: open
-updated: 2026-12-04T03:54:01.893898Z
+updated: 2026-12-05T03:54:26.490027Z
 source: nightwatch-kg
 ---
 
@@ -23,7 +23,7 @@ Ethereum-network token; NW grade A liquidity; transfer is open on at least one v
 - Listed on: VQ, VK
 
 ## Grade by exchange
-- VQ: B+
+- VQ: B-
 - VK: A
 
 ## Deposit / Withdrawal
@@ -54,7 +54,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:54:01.893898Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:54:26.490027Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, GATE, hyperliquid-perp, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: delisted
-updated: 2026-12-04T03:50:44.918403Z
+updated: 2026-12-05T03:50:37.408294Z
 source: nightwatch-kg
 ---
 
@@ -29,8 +29,8 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - SU: A
 - [[hyperliquid-perp]]: A
 - YZ: B+
-- VK: B+
-- DL: C+
+- VK: C+
+- DL: B+
 
 ## Deposit / Withdrawal
 - GN: deposit ❌ / withdraw ❌
@@ -74,7 +74,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:50:44.918403Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:50:37.408294Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

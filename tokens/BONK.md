@@ -10,7 +10,7 @@ contracts:
   - { chain: solana, address: "dezxaz8z7pnrnrjjz3wxborgixca6xjnb7yab1ppb263" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-04T03:53:37.687047Z
+updated: 2026-12-05T03:53:47.139137Z
 source: nightwatch-kg
 ---
 
@@ -25,11 +25,11 @@ Ethereum/solana-network token; NW grade A+ liquidity; transfer is partial (some 
 - Listed on: GN, WV, SU, QK, XD, VQ, YZ, VK, DL, ZU
 
 ## Grade by exchange
-- GN: A+
+- GN: A
 - WV: A
 - SU: B+
 - QK: A+
-- XD: A+
+- XD: A
 - VQ: A+
 - YZ: A+
 - VK: A+
@@ -51,15 +51,15 @@ Ethereum/solana-network token; NW grade A+ liquidity; transfer is partial (some 
 - ZU: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-04 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-02 · GN [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-12-02 · GN [[solana]] deposit → open · [[event/dw-resume]]
 - 2026-12-02 · GN [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-02 · GN [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-01 · WV [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-11-30 · WV [[solana]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
-- GN: open:bsc,solana
+- GN: open:solana | closed:bsc
 - WV: open:solana
 - SU: open:solana
 - QK: open:solana
@@ -71,7 +71,6 @@ Ethereum/solana-network token; NW grade A+ liquidity; transfer is partial (some 
 - DL: open:solana
 - CJ: open:solana
 - ZU: closed:solana
-- Recently reopened (48h): GN
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -82,7 +81,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:53:37.687047Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:53:47.139137Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

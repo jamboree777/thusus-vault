@@ -10,7 +10,7 @@ contracts:
   - { chain: sui, address: "0x99cc0e7834326ec6ac571421e9b8e042e9eb63062771c77ac592bd194180b5da::deagent_token::deagent_token" }
 exchanges: [BGET, BTHM, GATE, MEXC]
 transfer: open
-updated: 2026-12-04T03:51:12.330810Z
+updated: 2026-12-05T03:51:05.027716Z
 source: nightwatch-kg
 ---
 
@@ -37,12 +37,12 @@ Binance-smart-chain/sui-network token; NW grade A+ liquidity; transfer is open o
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-04 · WV [[sui]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-03 · VQ [[bsc]] deposit → open · [[event/dw-resume]]
 - 2026-12-03 · VQ [[sui]] withdraw → open · [[event/dw-resume]]
 - 2026-12-03 · VQ [[sui]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-03 · VQ [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[sui]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-23 · VQ [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: open:sui
@@ -69,7 +69,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-04T03:51:12.330810Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-05T03:51:05.027716Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
