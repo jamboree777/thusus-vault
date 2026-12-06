@@ -2,30 +2,30 @@
 token: ALKIMI
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: D-
+nw_grade: B
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: sui, address: "0x1a8f4bc33f8ef7fbc851f156857aa65d397a6a6fd27a7ac2ca717b51f2fd9489::alkimi::alkimi" }
 exchanges: [GATE, KUCN]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-05T03:51:23.515149Z
+updated: 2026-12-06T03:52:05.444407Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ALKIMI · NW Grade **A+**
+# ALKIMI · NW Grade **B**
 
-Sui-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Sui-network token; NW grade B liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[sui]] `0x1a8f4b…kimi` (verified_same)
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: D-
-- YZ: A+
+- VQ: D
+- YZ: B
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:51:23.515149Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:52:05.444407Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

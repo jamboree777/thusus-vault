@@ -10,7 +10,7 @@ contracts:
 exchanges: [BTHM, BYBT, CB, GPX, MEXC, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-05T03:57:32.791146Z
+updated: 2026-12-06T03:57:30.341331Z
 source: nightwatch-kg
 ---
 
@@ -43,12 +43,12 @@ Base-network token; NW grade A+ liquidity; transfer is partial (some venues froz
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-05 · VK [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-05 · VK [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-08 · ZU [[base]] withdraw → open · [[event/dw-resume]]
 - 2026-11-08 · ZU [[base]] deposit → open · [[event/dw-resume]]
 - 2026-11-08 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-08 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-06 · BU [[base]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-06 · BU [[base]] deposit → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -63,6 +63,7 @@ Base-network token; NW grade A+ liquidity; transfer is partial (some venues froz
 - CJ: open:base
 - ZU: open:base
 - Suspended now: BU
+- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -81,7 +82,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:57:32.791146Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:57:30.341331Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

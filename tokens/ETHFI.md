@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-05T03:57:52.128286Z
+updated: 2026-12-06T03:57:46.992137Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +27,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - WV: A
 - SU: A+
 - QK: A+
-- XD: A+
+- XD: A
 - VQ: A+
 - [[hyperliquid-perp]]: A+
 - YZ: A+
@@ -50,12 +50,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-05 · GN [[arbone]] withdraw → open · [[event/dw-resume]]
+- 2026-12-05 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-05 · GN [[arbone]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-05 · GN [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-03 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-03 · GN [[arbitrum]] deposit → open · [[event/dw-resume]]
-- 2026-12-03 · GN [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-03 · GN [[arbitrum]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone,ethereum
@@ -81,7 +81,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:57:52.128286Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:57:46.992137Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,13 +3,13 @@ token: BCUT
 type: token
 tier: free
 nw_grade: C
-nw_grade_worst: C-
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xbef26bd568e421d6708cca55ad6e35f8bfa0c406" }
 exchanges: [GATE, KUCN]
 transfer: partial
-updated: 2026-12-05T03:52:57.092186Z
+updated: 2026-12-06T03:53:19.831873Z
 source: nightwatch-kg
 ---
 
@@ -23,7 +23,7 @@ Ethereum-network token; NW grade C liquidity; transfer is partial (some venues f
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: C-
+- VQ: F
 - YZ: C
 
 ## Deposit / Withdrawal
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:52:57.092186Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:53:19.831873Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

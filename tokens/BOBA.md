@@ -2,32 +2,32 @@
 token: BOBA
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: B+
+nw_grade: A
+nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x42bbfa2e77757c645eeaad1655e0911a7553efbc" }
 exchanges: [BTHM, BYBT, CB, GATE, GPX, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-05T03:53:44.837948Z
+updated: 2026-12-06T03:53:51.316546Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BOBA · NW Grade **A+**
+# BOBA · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x42bbfa…efbc` (verified_same)
 - Listed on: SU, QK, XD, VQ, BU, YZ, VK
 
 ## Grade by exchange
-- SU: A+
+- SU: A
 - QK: A
 - XD: B+
-- VQ: A
+- VQ: C
 - YZ: A
 - VK: B+
 
@@ -72,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:53:44.837948Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:53:51.316546Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,8 @@ contracts:
   - { chain: solana, address: "dezxaz8z7pnrnrjjz3wxborgixca6xjnb7yab1ppb263" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-05T03:53:47.139137Z
+lifecycle: suspended
+updated: 2026-12-06T03:53:53.958477Z
 source: nightwatch-kg
 ---
 
@@ -57,6 +58,7 @@ Ethereum/solana-network token; NW grade A+ liquidity; transfer is partial (some 
 - 2026-12-02 · GN [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-02 · GN [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-01 · WV [[solana]] withdraw → open · [[event/dw-resume]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: open:solana | closed:bsc
@@ -80,8 +82,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:53:47.139137Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:53:53.958477Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

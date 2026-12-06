@@ -2,21 +2,21 @@
 token: BID
 type: token
 tier: free
-nw_grade: C+
-nw_grade_worst: C
+nw_grade: C
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xa1832f7f4e534ae557f9b5ab76de54b1873e498b" }
 exchanges: [GATE, MEXC]
 transfer: open
-updated: 2026-12-05T03:53:22.922240Z
+updated: 2026-12-06T03:53:32.408760Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BID · NW Grade **C+**
+# BID · NW Grade **C**
 
-Binance-smart-chain-network token; NW grade C+ liquidity; transfer is open on at least one venue.
+Binance-smart-chain-network token; NW grade C liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0xa1832f…498b` (verified_same)
@@ -24,7 +24,7 @@ Binance-smart-chain-network token; NW grade C+ liquidity; transfer is open on at
 
 ## Grade by exchange
 - VQ: C
-- VK: C+
+- VK: D-
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -59,7 +59,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:53:22.922240Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:53:32.408760Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

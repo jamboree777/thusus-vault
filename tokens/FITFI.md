@@ -8,7 +8,7 @@ identity: partial
 exchanges: [BTHM]
 transfer: blocked
 lifecycle: suspended
-updated: 2026-12-05T03:58:05.213485Z
+updated: 2026-12-06T03:58:00.707950Z
 source: nightwatch-kg
 ---
 
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:58:05.213485Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:58:00.707950Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xf17e65822b568b3903685a7c9f496cf7656cc6c2" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX]
 transfer: open
-updated: 2026-12-05T03:53:05.928717Z
+updated: 2026-12-06T03:53:30.262865Z
 source: nightwatch-kg
 ---
 
@@ -25,7 +25,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- SU: B+
+- SU: A
 - QK: A
 - XD: A
 - VQ: A
@@ -76,9 +76,18 @@ _Not yet in the KG. Contribute verified backers/team/official links → see /kg 
 Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Price), grade-change alerts, and bulk access require an API key.
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
+## Thusus shadow-fund track record
+4 shadow trades · realized net **+3.09 USD** · win rate 75% (4 settled)
+
+- 2026-08-26 · livescan · DL→GN · -4.67 USD · _price_drift_
+- 2026-08-15 · livescan · GN→DL · +2.11 USD · _mixed_
+- 2026-08-09 · livescan · QK→WV · +1.69 USD
+
+_Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
+
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:53:05.928717Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:53:30.262865Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

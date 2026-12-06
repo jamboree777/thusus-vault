@@ -3,13 +3,13 @@ token: ESP
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: A
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x031de51f3e8016514bd0963d0b2ab825a591db9a" }
-exchanges: [BNCE, BTHM, CB, UPBT]
+exchanges: [BNCE, BTHM, CB, MEXC, UPBT]
 transfer: open
-updated: 2026-12-05T03:57:44.805921Z
+updated: 2026-12-06T03:57:44.770297Z
 source: nightwatch-kg
 ---
 
@@ -20,12 +20,13 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 
 ## Identity
 - Contract: [[ethereum]] `0x031de5…db9a` (verified_same)
-- Listed on: GN, SU, XD, ZU
+- Listed on: GN, SU, XD, VK, ZU
 
 ## Grade by exchange
 - GN: A+
 - SU: A
 - XD: A
+- VK: B+
 - ZU: A
 
 ## Deposit / Withdrawal
@@ -40,12 +41,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-05 · GN [[arbone]] withdraw → open · [[event/dw-resume]]
+- 2026-12-05 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-05 · GN [[arbone]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-05 · GN [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-05 · VK [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-03 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
-- 2026-12-03 · GN [[arbitrum]] deposit → open · [[event/dw-resume]]
-- 2026-12-03 · GN [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-03 · GN [[arbitrum]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-26 · VK [[arbitrum]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone,ethereum
@@ -68,7 +69,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-05T03:57:44.805921Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-06T03:57:44.770297Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
