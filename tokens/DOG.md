@@ -2,21 +2,21 @@
 token: DOG
 type: token
 tier: free
-nw_grade: A+
+nw_grade: A
 nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: solana, address: "dog1viwbb2vwdper5frj4yfg6gq6xuyfohue9txn65u" }
 exchanges: [BGET, GATE, MEXC]
 transfer: partial
-updated: 2026-12-06T03:56:54.172480Z
+updated: 2026-12-07T03:57:31.385652Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DOG · NW Grade **A+**
+# DOG · NW Grade **A**
 
-Solana-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `dog1viwb…n65u` (verified_same)
@@ -25,7 +25,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 ## Grade by exchange
 - WV: B+
 - VQ: A
-- VK: A+
+- VK: B+
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -61,7 +61,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-06T03:56:54.172480Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-07T03:57:31.385652Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

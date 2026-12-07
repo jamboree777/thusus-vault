@@ -3,13 +3,13 @@ token: FOXY
 type: token
 tier: free
 nw_grade: D+
-nw_grade_worst: D+
+nw_grade_worst: D-
 identity: partial
 contracts:
   - { chain: linea, address: "0x5fbdf89403270a1846f5ae7d113a989f850d1566" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-updated: 2026-12-06T03:58:14.729942Z
+updated: 2026-12-07T03:59:05.168872Z
 source: nightwatch-kg
 ---
 
@@ -23,7 +23,7 @@ Linea-network token; NW grade D+ liquidity; transfer is currently blocked (depos
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: D+
+- VQ: D-
 - YZ: D+
 
 ## Deposit / Withdrawal
@@ -63,7 +63,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-06T03:58:14.729942Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-07T03:59:05.168872Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

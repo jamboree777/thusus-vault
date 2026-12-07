@@ -3,14 +3,14 @@ token: G
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: B
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x9c7beba8f6ef6643abd725e45a4e8387ef260649" }
   - { chain: provenance, address: "scope1qrm5d0wjzamyywvjuws6774ljmrqu8kh9x" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-06T03:58:23.386469Z
+updated: 2026-12-07T03:59:12.594574Z
 source: nightwatch-kg
 ---
 
@@ -25,16 +25,16 @@ Ethereum/provenance-network token; NW grade A+ liquidity; transfer is open on at
 - Listed on: GN, WV, SU, QK, XD, VQ, YZ, VK, DL, ZU
 
 ## Grade by exchange
-- GN: A
+- GN: A+
 - WV: B
 - SU: A+
 - QK: A+
 - XD: A+
 - VQ: A+
-- YZ: F
+- YZ: B
 - VK: B+
 - DL: A+
-- ZU: A+
+- ZU: A
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -81,7 +81,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-06T03:58:23.386469Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-07T03:59:12.594574Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

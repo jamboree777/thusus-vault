@@ -2,21 +2,21 @@
 token: ACS
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: D-
+nw_grade: A
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: solana, address: "5maydfq5yxtudahtfyumbuhzjgabas9tbeyeqyahds5y" }
 exchanges: [BTHM, BYBT, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-06T03:51:40.805810Z
+updated: 2026-12-07T03:51:55.541349Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ACS · NW Grade **A+**
+# ACS · NW Grade **A**
 
-Solana-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `5maydfq5…ds5y` (verified_same)
@@ -25,9 +25,9 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 ## Grade by exchange
 - SU: A
 - QK: A
-- XD: A+
-- VQ: B+
-- YZ: D-
+- XD: A-
+- VQ: A
+- YZ: D
 - VK: B
 
 ## Deposit / Withdrawal
@@ -74,7 +74,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-06T03:51:40.805810Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-07T03:51:55.541349Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
