@@ -2,32 +2,33 @@
 token: AGI
 type: token
 tier: free
-nw_grade: A
-nw_grade_worst: F
+nw_grade: A+
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x7da2641000cbb407c329310c461b2cb9c70c3046" }
 exchanges: [BTHM, BYBT, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-07T03:52:02.028946Z
+lifecycle: suspended
+updated: 2026-12-08T03:51:42.960622Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# AGI · NW Grade **A**
+# AGI · NW Grade **A+**
 
-Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x7da264…3046` (verified_same)
 - Listed on: SU, QK, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A
+- SU: B+
 - QK: A
-- VQ: A
-- YZ: F
-- VK: D-
+- VQ: A+
+- YZ: C-
+- VK: B+
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -44,6 +45,7 @@ Ethereum-network token; NW grade A liquidity; transfer is partial (some venues f
 - 2026-09-30 · SU [[ethereum]] deposit → open · [[event/dw-resume]]
 - 2026-09-30 · SU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-30 · SU [[ethereum]] deposit → closed · [[event/dw-freeze]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - SU: open:ethereum
@@ -69,8 +71,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-07T03:52:02.028946Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-08T03:51:42.960622Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

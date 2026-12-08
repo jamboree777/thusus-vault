@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-07T03:55:36.295504Z
+updated: 2026-12-08T03:54:22.479452Z
 source: nightwatch-kg
 ---
 
@@ -57,7 +57,6 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - YZ: open:base
 - VK: open:base
 - CJ: open:base
-- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -68,7 +67,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-07T03:55:36.295504Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-08T03:54:22.479452Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

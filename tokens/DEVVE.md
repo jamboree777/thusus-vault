@@ -5,7 +5,7 @@ tier: free
 nw_grade: null
 identity: verified_same
 transfer: blocked
-updated: 2026-12-07T03:57:19.520780Z
+updated: 2026-12-08T03:55:58.486892Z
 source: nightwatch-kg
 ---
 
@@ -53,7 +53,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · dep/wd status · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-07T03:57:19.520780Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-08T03:55:58.486892Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

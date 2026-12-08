@@ -9,15 +9,15 @@ contracts:
   - { chain: binance-smart-chain, address: "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82" }
   - { chain: ethereum, address: "0x152649ea73beab28c5b49b26eb48f7ead6d4c898" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC]
-transfer: open
-updated: 2026-12-07T03:55:40.742378Z
+transfer: partial
+updated: 2026-12-08T03:54:27.431122Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # CAKE · NW Grade **A+**
 
-Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0x0e09fa…ce82` (verified_same)
@@ -37,7 +37,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
 - WV: deposit ✅ / withdraw ✅
-- SU: deposit ✅ / withdraw ✅
+- SU: deposit ❌ / withdraw ❌
 - QK: deposit ✅ / withdraw ✅
 - XD: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
@@ -47,17 +47,17 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-08 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-08 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[aptos]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[aptos]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:aptos,bsc,ethereum
 - WV: open:bsc
-- SU: open:bsc
+- SU: closed:bsc
 - QK: open:bsc
 - XD: open:ethereum
 - VQ: open:bsc
@@ -65,6 +65,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - YZ: open:bsc
 - VK: open:bsc
 - CJ: open:bsc
+- Suspended now: SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -75,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-07T03:55:40.742378Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-08T03:54:27.431122Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

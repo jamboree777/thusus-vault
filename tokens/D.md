@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0xdac17f958d2ee523a2206206994597c13d831ec7" }
 exchanges: [BNCE, BGET, BTHM]
 transfer: blocked
-updated: 2026-12-07T03:57:08.445463Z
+updated: 2026-12-08T03:55:46.712524Z
 source: nightwatch-kg
 ---
 
@@ -38,12 +38,12 @@ Ethereum-network token; NW grade A- liquidity; transfer is currently blocked (de
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-07 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-17 · YZ [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-16 · YZ [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-06 · YZ [[bep20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-03 · YZ [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[bep20]] withdraw → open · [[event/dw-resume]]
-- 2026-10-02 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: closed:bsc,ethereum
@@ -72,7 +72,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-07T03:57:08.445463Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-08T03:55:46.712524Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

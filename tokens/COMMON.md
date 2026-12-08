@@ -2,7 +2,7 @@
 token: COMMON
 type: token
 tier: free
-nw_grade: C-
+nw_grade: B+
 nw_grade_worst: F
 identity: verified_same
 contracts:
@@ -10,21 +10,21 @@ contracts:
 exchanges: [GATE, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-07T03:56:24.290989Z
+updated: 2026-12-08T03:55:02.927395Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# COMMON · NW Grade **C-**
+# COMMON · NW Grade **B+**
 
-Binance-smart-chain-network token; NW grade C- liquidity; transfer is partial (some venues frozen).
+Binance-smart-chain-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0xa43ca4…7dad` (verified_same)
 - Listed on: VQ, YZ, VK
 
 ## Grade by exchange
-- VQ: F
+- VQ: B+
 - YZ: F
 - VK: C-
 
@@ -36,12 +36,12 @@ Binance-smart-chain-network token; NW grade C- liquidity; transfer is partial (s
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-07 · YZ [[base]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-07 · YZ [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-07 · YZ [[base]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-06 · YZ [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-06 · YZ [[base]] deposit → open · [[event/dw-resume]]
-- 2026-11-03 · YZ [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-10-07 · QK [[solana]] withdraw → open · [[event/dw-resume]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -50,6 +50,7 @@ Binance-smart-chain-network token; NW grade C- liquidity; transfer is partial (s
 - VQ: open:base,baseevm
 - YZ: closed:base
 - VK: closed:base
+- Recently reopened (48h): YZ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -69,7 +70,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-07T03:56:24.290989Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-08T03:55:02.927395Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
