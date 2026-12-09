@@ -10,7 +10,7 @@ contracts:
   - { chain: cosmos, address: "uatom" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-08T03:52:42.264698Z
+updated: 2026-12-09T03:53:51.455281Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +27,7 @@ Binance-smart-chain/cosmos-network token; NW grade A+ liquidity; transfer is ope
 ## Grade by exchange
 - GN: A+
 - WV: A
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - VQ: A
@@ -89,7 +89,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:52:42.264698Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:53:51.455281Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

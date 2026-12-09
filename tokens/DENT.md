@@ -2,21 +2,21 @@
 token: DENT
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: F
+nw_grade: A
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x3597bfd533a99c9aa083587b074434e61eb0a258" }
 exchanges: [BNCE, GATE, KUCN]
 transfer: partial
-updated: 2026-12-08T03:55:55.550020Z
+updated: 2026-12-09T03:57:41.129859Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DENT · NW Grade **A+**
+# DENT · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x3597bf…a258` (verified_same)
@@ -24,8 +24,8 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - GN: B+
-- VQ: A+
-- YZ: F
+- VQ: A
+- YZ: D
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -63,7 +63,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:55:55.550020Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:57:41.129859Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

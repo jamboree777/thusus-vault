@@ -3,13 +3,13 @@ token: ANTFUN
 type: token
 tier: free
 nw_grade: C+
-nw_grade_worst: C-
+nw_grade_worst: D+
 identity: verified_same
 contracts:
   - { chain: solana, address: "cwz6bsdnjkdvtgkml6bgbjxxig6ceef12kvygqw14cmt" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-updated: 2026-12-08T03:52:13.308028Z
+updated: 2026-12-09T03:53:33.843421Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Solana-network token; NW grade C+ liquidity; transfer is currently blocked (depo
 
 ## Grade by exchange
 - VQ: C+
-- YZ: C-
+- YZ: D+
 
 ## Deposit / Withdrawal
 - VQ: deposit ❌ / withdraw ✅
@@ -60,7 +60,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:52:13.308028Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:53:33.843421Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

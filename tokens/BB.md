@@ -3,21 +3,21 @@ token: BB
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xd459eceddafcc1d876a3be7290a2e16e801073a3" }
   - { chain: polygon-pos, address: "0x4f7cc8ef14f3dc76ee2fb60028749e1b61cea162" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, hyperliquid-xyz, KUCN, MEXC]
-transfer: partial
-updated: 2026-12-08T03:53:10.738338Z
+transfer: open
+updated: 2026-12-09T03:54:45.769963Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # BB · NW Grade **A+**
 
-Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0xd459ec…73a3` (verified_same)
@@ -26,18 +26,18 @@ Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is partial (
 
 ## Grade by exchange
 - GN: A+
-- WV: A-
+- WV: B+
 - SU: A+
-- QK: A
+- QK: A+
 - VQ: A
 - [[hyperliquid-xyz]]: A+
 - YZ: A
-- VK: F
+- VK: B+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
 - WV: deposit ✅ / withdraw ✅
-- SU: deposit ❌ / withdraw ❌
+- SU: deposit ✅ / withdraw ✅
 - QK: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
 - ST: deposit ✅ / withdraw ✅
@@ -45,24 +45,23 @@ Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is partial (
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-08 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-08 · SU [[bsc]] deposit → open · [[event/dw-resume]]
 - 2026-12-08 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-08 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-12-07 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:bsc | closed:bb
 - WV: open:bsc | closed:bb
-- SU: closed:bb,bsc
+- SU: open:bsc | closed:bb
 - QK: open:bsc | closed:bouncebit
 - VQ: open:bsc | closed:bb
 - ST: open:bb
 - YZ: open:bsc | closed:bb,bouncebit
 - VK: open:bsc | closed:bouncebit
-- Suspended now: SU
-- Recently reopened (48h): GN
+- Recently reopened (48h): GN, SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -80,7 +79,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:53:10.738338Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:54:45.769963Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

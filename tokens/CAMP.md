@@ -2,21 +2,21 @@
 token: CAMP
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: C-
+nw_grade: A-
+nw_grade_worst: D+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x84eaac1b2dc3f84d92ff84c3ec205b1fa74671fc" }
 exchanges: [BTHM, BYBT, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-08T03:54:29.633352Z
+updated: 2026-12-09T03:56:15.685272Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CAMP · NW Grade **A+**
+# CAMP · NW Grade **A-**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A- liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x84eaac…71fc` (verified_same)
@@ -25,8 +25,8 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 ## Grade by exchange
 - SU: B+
 - QK: A-
-- VQ: A+
-- YZ: C-
+- VQ: D+
+- YZ: B-
 - VK: B
 
 ## Deposit / Withdrawal
@@ -75,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:54:29.633352Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:56:15.685272Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

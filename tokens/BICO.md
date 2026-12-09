@@ -3,13 +3,13 @@ token: BICO
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xf17e65822b568b3903685a7c9f496cf7656cc6c2" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX]
 transfer: open
-updated: 2026-12-08T03:53:27.157823Z
+updated: 2026-12-09T03:55:04.272505Z
 source: nightwatch-kg
 ---
 
@@ -25,11 +25,11 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- SU: A+
-- QK: A+
+- SU: A
+- QK: A
 - XD: A+
 - VQ: A
-- YZ: A-
+- YZ: F
 - VK: A+
 - DL: A+
 
@@ -68,7 +68,6 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - DL: open:ethereum
 - CJ: open:ethereum
 - ZU: open:ethereum
-- Recently reopened (48h): GN
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -88,7 +87,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:53:27.157823Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:55:04.272505Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

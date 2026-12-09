@@ -2,7 +2,7 @@
 token: DSYNC
 type: token
 tier: free
-nw_grade: C
+nw_grade: A
 nw_grade_worst: F
 identity: verified_same
 contracts:
@@ -10,14 +10,14 @@ contracts:
 exchanges: [GATE, KUCN, MEXC]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-08T03:56:22.632553Z
+updated: 2026-12-09T03:58:12.722305Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DSYNC · NW Grade **C**
+# DSYNC · NW Grade **A**
 
-Ethereum-network token; NW grade C liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0xf94e7d…91cc` (verified_same)
@@ -25,8 +25,8 @@ Ethereum-network token; NW grade C liquidity; transfer is open on at least one v
 
 ## Grade by exchange
 - VQ: F
-- YZ: D-
-- VK: C
+- YZ: F
+- VK: A
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -60,7 +60,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:56:22.632553Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:58:12.722305Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

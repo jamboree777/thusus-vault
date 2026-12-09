@@ -11,7 +11,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-08T03:56:34.742797Z
+updated: 2026-12-09T03:58:21.523900Z
 source: nightwatch-kg
 ---
 
@@ -28,10 +28,10 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- SU: A+
+- SU: A
 - VQ: A+
 - YZ: B
-- VK: A
+- VK: A-
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -44,12 +44,12 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-08 · VK [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-30 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-30 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -58,9 +58,10 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - SU: open:ethereum
 - VQ: open:bsc,ethereum
 - YZ: open:ethereum
-- VK: open:ethereum | closed:bsc
+- VK: open:bsc,ethereum
 - CJ: open:ethereum
 - ZU: open:ethereum
+- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -71,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:56:34.742797Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:58:21.523900Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

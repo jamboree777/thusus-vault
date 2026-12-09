@@ -2,7 +2,7 @@
 token: BOS
 type: token
 tier: free
-nw_grade: D-
+nw_grade: D
 nw_grade_worst: F
 identity: verified_same
 contracts:
@@ -10,21 +10,21 @@ contracts:
 exchanges: [GATE, KUCN]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-08T03:53:55.181926Z
+updated: 2026-12-09T03:55:35.624801Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BOS · NW Grade **D-**
+# BOS · NW Grade **D**
 
-Ethereum-network token; NW grade D- liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade D liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x13239c…de6d` (verified_same)
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: D-
+- VQ: D
 - YZ: F
 
 ## Deposit / Withdrawal
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-08T03:53:55.181926Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-09T03:55:35.624801Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
