@@ -2,28 +2,28 @@
 token: AZUR
 type: token
 tier: free
-nw_grade: C-
-nw_grade_worst: C-
+nw_grade: C+
+nw_grade_worst: C+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x9e6be44cc1236eef7e1f197418592d363bedcd5a" }
 exchanges: [GATE]
 transfer: partial
-updated: 2026-12-09T03:54:08.062354Z
+updated: 2026-12-10T03:52:14.775352Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# AZUR · NW Grade **C-**
+# AZUR · NW Grade **C+**
 
-Ethereum-network token; NW grade C- liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade C+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x9e6be4…cd5a` (verified_same)
 - Listed on: VQ
 
 ## Grade by exchange
-- VQ: C-
+- VQ: C+
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -47,9 +47,16 @@ _Not yet in the KG. Contribute verified backers/team/official links → see /kg 
 Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Price), grade-change alerts, and bulk access require an API key.
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
+## Thusus shadow-fund track record
+1 shadow trade · realized net **-4.84 USD** · win rate 0% (1 settled)
+
+- 2026-08-17 · livescan · VK→VQ · -4.84 USD · _mixed_
+
+_Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
+
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:54:08.062354Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:52:14.775352Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

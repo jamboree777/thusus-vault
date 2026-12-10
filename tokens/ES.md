@@ -11,7 +11,7 @@ contracts:
 exchanges: [BTHM, BYBT, GATE, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-09T03:58:41.436345Z
+updated: 2026-12-10T03:56:17.651779Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 ## Grade by exchange
 - SU: B+
 - QK: F
-- VQ: F
+- VQ: D-
 - VK: F
 
 ## Deposit / Withdrawal
@@ -40,12 +40,13 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-09 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-30 · QK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-25 · QK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-02 · WV [[eclipse]] withdraw → closed · [[event/dw-freeze]]
+- Lifecycle: delist scheduled (1797994800) · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -75,7 +76,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:58:41.436345Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:56:17.651779Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

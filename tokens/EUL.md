@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xd9fcd98c322942075a5c3860693e9f4f03aae07b" }
 exchanges: [BNCE, BTHM, CB, GATE, KUCN, MEXC, UPBT]
 transfer: partial
-updated: 2026-12-09T03:58:53.526978Z
+updated: 2026-12-10T03:56:26.502293Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - GN: A+
-- SU: A
+- SU: A+
 - XD: A+
 - VQ: A+
 - YZ: A
@@ -39,17 +39,17 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VQ: deposit ✅ / withdraw ✅
 - ST: deposit ✅ / withdraw ✅
 - YZ: deposit ✅ / withdraw ✅
-- VK: deposit ✅ / withdraw ✅
+- VK: deposit ✅ / withdraw ❌
 - CJ: deposit ✅ / withdraw ✅
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-09 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-03 · GN [[arbitrum]] deposit → open · [[event/dw-resume]]
 - 2026-12-03 · GN [[arbitrum]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[base]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:base,bsc,ethereum | closed:arbitrum,arbone
@@ -59,7 +59,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VQ: open:ethereum
 - ST: open:eul
 - YZ: open:ethereum
-- VK: open:ethereum
+- VK: closed:ethereum
 - CJ: open:ethereum
 - ZU: open:ethereum
 
@@ -72,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:58:53.526978Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:56:26.502293Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

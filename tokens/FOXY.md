@@ -2,50 +2,50 @@
 token: FOXY
 type: token
 tier: free
-nw_grade: D+
-nw_grade_worst: F
+nw_grade: C
+nw_grade_worst: D+
 identity: partial
 contracts:
   - { chain: linea, address: "0x5fbdf89403270a1846f5ae7d113a989f850d1566" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-lifecycle: suspended
-updated: 2026-12-09T03:59:17.671131Z
+updated: 2026-12-10T03:56:48.627028Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# FOXY · NW Grade **D+**
+# FOXY · NW Grade **C**
 
-Linea-network token; NW grade D+ liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
+Linea-network token; NW grade C liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
 
 ## Identity
 - Contract: [[linea]] `0x5fbdf8…1566` (partial)
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: F
+- VQ: C
 - YZ: D+
 
 ## Deposit / Withdrawal
 - QK: deposit ❌ / withdraw ✅
-- VQ: deposit ❌ / withdraw ❌
+- VQ: deposit ❌ / withdraw ✅
 - YZ: deposit ❌ / withdraw ❌
 
 ## Events
+- 2026-12-09 · VQ [[linea]] withdraw → open · [[event/dw-resume]]
 - 2026-11-30 · VQ [[lineaeth]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-30 · VQ [[lineaeth]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-07 · QK [[linea]] withdraw → open · [[event/dw-resume]]
-- 2026-10-06 · QK [[linea]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- Lifecycle: delist scheduled (1797994800) · [[event/delisting]]
 
 ## Transfer map
 - QK: closed:linea
 - VQ: closed:linea,lineaeth
 - YZ: closed:linea
-- Suspended now: VQ, YZ
+- Suspended now: YZ
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -65,7 +65,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:59:17.671131Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:56:48.627028Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

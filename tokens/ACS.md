@@ -2,31 +2,31 @@
 token: ACS
 type: token
 tier: free
-nw_grade: A
+nw_grade: A+
 nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: solana, address: "5maydfq5yxtudahtfyumbuhzjgabas9tbeyeqyahds5y" }
 exchanges: [BTHM, BYBT, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-09T03:52:35.584974Z
+updated: 2026-12-10T03:51:00.124620Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ACS · NW Grade **A**
+# ACS · NW Grade **A+**
 
-Solana-network token; NW grade A liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `5maydfq5…ds5y` (verified_same)
 - Listed on: SU, QK, XD, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A
+- SU: A+
 - QK: A
 - XD: A
-- VQ: A-
+- VQ: A
 - YZ: D
 - VK: B
 
@@ -65,9 +65,16 @@ _Not yet in the KG. Contribute verified backers/team/official links → see /kg 
 Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Price), grade-change alerts, and bulk access require an API key.
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
+## Thusus shadow-fund track record
+1 shadow trade · realized net **+0.66 USD** · win rate 100% (1 settled)
+
+- 2026-12-05 · carry-A · SU→QK · +0.66 USD · _held_
+
+_Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
+
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:52:35.584974Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:51:00.124620Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

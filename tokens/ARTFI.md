@@ -9,7 +9,7 @@ contracts:
   - { chain: sui, address: "0x706fa7723231e13e8d37dad56da55c027f3163094aa31c867ca254ba0e0dc79f::artfi::artfi" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-updated: 2026-12-09T03:53:42.685079Z
+updated: 2026-12-10T03:51:48.620803Z
 source: nightwatch-kg
 ---
 
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:53:42.685079Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:51:48.620803Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

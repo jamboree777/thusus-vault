@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x4dc26fc5854e7648a064a4abd590bbe71724c277" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-09T03:53:31.645384Z
+updated: 2026-12-10T03:51:33.160602Z
 source: nightwatch-kg
 ---
 
@@ -49,18 +49,18 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-09 · QK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-07 · DL [[arbone]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · DL [[arbitrum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-05 · GN [[arbone]] withdraw → open · [[event/dw-resume]]
 - 2026-12-05 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-05 · GN [[arbone]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-05 · GN [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone,ethereum
 - WV: open:arbitrum,arbone,ethereum
 - SU: open:arbitrum
-- QK: open:arbone | closed:ethereum
+- QK: open:arbone,ethereum
 - VQ: open:arbevm,arbone,ethereum
 - ST: open:arbianime
 - YZ: open:arbitrum,ethereum
@@ -68,6 +68,7 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 - DL: open:ethereum | closed:arbitrum,arbone
 - CJ: open:ethereum
 - ZU: open:arbitrum
+- Recently reopened (48h): QK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -78,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:53:31.645384Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:51:33.160602Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,14 +3,14 @@ token: ACE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: C-
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xc27a719105a987b4c34116223cae8bd8f4b5def4" }
 exchanges: [BNCE, BGET, BTHM, GATE, hyperliquid-perp, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: delisted
-updated: 2026-12-09T03:52:31.233193Z
+updated: 2026-12-10T03:50:55.702629Z
 source: nightwatch-kg
 ---
 
@@ -25,12 +25,12 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 
 ## Grade by exchange
 - GN: A+
-- WV: B+
+- WV: F
 - SU: A
 - [[hyperliquid-perp]]: A
-- YZ: C-
-- VK: A
-- DL: A+
+- YZ: A
+- VK: B+
+- DL: A
 
 ## Deposit / Withdrawal
 - GN: deposit ❌ / withdraw ❌
@@ -44,12 +44,12 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-09 · VK [[none]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-09 · VK [[none]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-09 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-09 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-30 · WV [[bep20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-24 · WV [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-24 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-23 · YZ [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-23 · WV [[bep20]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-23 · VQ [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - Lifecycle: **DELISTED** · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
@@ -57,10 +57,10 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - GN: closed:bsc,endurance
 - WV: closed:bsc,esc
 - SU: closed:bsc
-- VQ: closed:bsc
+- VQ: closed:bsc,ethereum
 - ST: open:ace
 - YZ: closed:bsc,ethereum
-- VK: closed:bsc
+- VK: closed:bsc,none
 - DL: closed:endurance smart chain
 - CJ: open:bsc
 - Suspended now: GN, WV, SU, VQ, YZ, VK, DL
@@ -74,7 +74,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:52:31.233193Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:50:55.702629Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
   - { chain: cosmos, address: "uatom" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-09T03:53:51.455281Z
+updated: 2026-12-10T03:52:01.624506Z
 source: nightwatch-kg
 ---
 
@@ -52,15 +52,15 @@ Binance-smart-chain/cosmos-network token; NW grade A+ liquidity; transfer is ope
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-09 · GN [[atom]] withdraw → open · [[event/dw-resume]]
+- 2026-12-09 · GN [[atom]] deposit → open · [[event/dw-resume]]
 - 2026-12-05 · VK [[atom]] withdraw → open · [[event/dw-resume]]
 - 2026-12-05 · VK [[atom]] deposit → open · [[event/dw-resume]]
 - 2026-12-05 · VK [[atom]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-05 · VK [[atom]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-03 · VK [[atom]] withdraw → open · [[event/dw-resume]]
-- 2026-12-03 · VK [[atom]] deposit → open · [[event/dw-resume]]
 
 ## Transfer map
-- GN: open:bsc | closed:atom
+- GN: open:atom,bsc
 - WV: open:atom
 - SU: open:atom
 - QK: open:atom
@@ -72,6 +72,7 @@ Binance-smart-chain/cosmos-network token; NW grade A+ liquidity; transfer is ope
 - DL: open:atom
 - CJ: open:atom
 - ZU: open:atom
+- Recently reopened (48h): GN
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -89,7 +90,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:53:51.455281Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:52:01.624506Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

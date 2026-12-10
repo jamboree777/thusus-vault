@@ -3,13 +3,13 @@ token: BANK
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x3aee7602b612de36088f3ffed8c8f10e86ebf2bf" }
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-09T03:54:39.127382Z
+updated: 2026-12-10T03:52:24.725946Z
 source: nightwatch-kg
 ---
 
@@ -27,8 +27,8 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - WV: A+
 - SU: A+
 - VQ: A+
-- YZ: D
-- VK: A+
+- YZ: B+
+- VK: D-
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -75,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:54:39.127382Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:52:24.725946Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
 exchanges: [BYBT, GATE, hyperliquid, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-09T03:56:22.283814Z
+updated: 2026-12-10T03:53:57.156373Z
 source: nightwatch-kg
 ---
 
@@ -28,8 +28,8 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - VQ: A
 - [[hyperliquid]]: B+
 - YZ: B+
-- VK: A+
-- DL: A-
+- VK: A
+- DL: B+
 
 ## Deposit / Withdrawal
 - QK: deposit ✅ / withdraw ✅
@@ -71,7 +71,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-09T03:56:22.283814Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-10T03:53:57.156373Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
