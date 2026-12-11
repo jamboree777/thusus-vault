@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x92d6c1e31e14520e676a687f0a93788b716beff5" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-10T03:55:48.591650Z
+updated: 2026-12-11T03:55:14.015275Z
 source: nightwatch-kg
 ---
 
@@ -76,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:55:48.591650Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:55:14.015275Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

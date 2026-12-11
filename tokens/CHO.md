@@ -3,14 +3,13 @@ token: CHO
 type: token
 tier: free
 nw_grade: D
-nw_grade_worst: F
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xbba39fd2935d5769116ce38d46a71bde9cf03099" }
-exchanges: [GATE, KUCN]
+exchanges: [GATE]
 transfer: partial
-lifecycle: delisted
-updated: 2026-12-10T03:54:17.171879Z
+updated: 2026-12-11T03:53:45.517181Z
 source: nightwatch-kg
 ---
 
@@ -21,11 +20,10 @@ Ethereum-network token; NW grade D liquidity; transfer is partial (some venues f
 
 ## Identity
 - Contract: [[ethereum]] `0xbba39f…3099` (verified_same)
-- Listed on: VQ, YZ
+- Listed on: VQ
 
 ## Grade by exchange
 - VQ: D
-- YZ: F
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -39,7 +37,6 @@ Ethereum-network token; NW grade D liquidity; transfer is partial (some venues f
 - 2026-09-28 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-03 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-07-12 · ST [[cho]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - VQ: open:ethereum
@@ -62,8 +59,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:54:17.171879Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:53:45.517181Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

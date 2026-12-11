@@ -11,7 +11,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-10T03:55:52.934352Z
+updated: 2026-12-11T03:55:19.169155Z
 source: nightwatch-kg
 ---
 
@@ -44,12 +44,12 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-11 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-10 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-10 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-08 · VK [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-30 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-30 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -58,10 +58,10 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - SU: open:ethereum
 - VQ: open:bsc,ethereum
 - YZ: open:ethereum
-- VK: open:bsc,ethereum
+- VK: open:ethereum | closed:bsc
 - CJ: open:ethereum
 - ZU: open:ethereum
-- Recently reopened (48h): VK
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -72,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:55:52.934352Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:55:19.169155Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

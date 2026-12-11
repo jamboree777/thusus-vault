@@ -3,14 +3,14 @@ token: ACE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: D+
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xc27a719105a987b4c34116223cae8bd8f4b5def4" }
 exchanges: [BNCE, BGET, BTHM, GATE, hyperliquid-perp, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: delisted
-updated: 2026-12-10T03:50:55.702629Z
+updated: 2026-12-11T03:50:23.382966Z
 source: nightwatch-kg
 ---
 
@@ -25,18 +25,19 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 
 ## Grade by exchange
 - GN: A+
-- WV: F
+- WV: D+
 - SU: A
+- VQ: A+
 - [[hyperliquid-perp]]: A
-- YZ: A
-- VK: B+
+- YZ: C+
+- VK: A
 - DL: A
 
 ## Deposit / Withdrawal
 - GN: deposit ❌ / withdraw ❌
 - WV: deposit ❌ / withdraw ❌
 - SU: deposit ❌ / withdraw ❌
-- VQ: deposit ❌ / withdraw ❌
+- VQ: deposit ✅ / withdraw ✅
 - ST: deposit ✅ / withdraw ✅
 - YZ: deposit ❌ / withdraw ❌
 - VK: deposit ❌ / withdraw ❌
@@ -44,26 +45,26 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-10 · VQ [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-10 · VQ [[bsc]] deposit → open · [[event/dw-resume]]
 - 2026-12-09 · VK [[none]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-09 · VK [[none]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-09 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-09 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-30 · WV [[bep20]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-24 · WV [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - Lifecycle: **DELISTED** · [[event/delisting]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: closed:bsc,endurance
 - WV: closed:bsc,esc
 - SU: closed:bsc
-- VQ: closed:bsc,ethereum
+- VQ: open:bsc | closed:ethereum
 - ST: open:ace
 - YZ: closed:bsc,ethereum
 - VK: closed:bsc,none
 - DL: closed:endurance smart chain
 - CJ: open:bsc
-- Suspended now: GN, WV, SU, VQ, YZ, VK, DL
+- Suspended now: GN, WV, SU, YZ, VK, DL
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -74,7 +75,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:50:55.702629Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:50:23.382966Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

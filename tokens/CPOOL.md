@@ -9,8 +9,8 @@ contracts:
   - { chain: ethereum, address: "0x66761fa41377003622aee3c7675fc7b5c1c2fac5" }
 exchanges: [BGET, BTHM, BYBT, GATE, KUCN, UPBT]
 transfer: partial
-lifecycle: delisted
-updated: 2026-12-10T03:54:44.733609Z
+lifecycle: suspended
+updated: 2026-12-11T03:54:09.484169Z
 source: nightwatch-kg
 ---
 
@@ -47,7 +47,6 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - 2026-11-24 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-23 · VQ [[eth]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -76,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:54:44.733609Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:54:09.484169Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

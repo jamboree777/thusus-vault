@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "cardsccumfkoprzxt5vt3ksubxefecnz3h2pd3dkxyjp" }
 exchanges: [BTHM, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-10T03:53:48.955171Z
+updated: 2026-12-11T03:53:16.655331Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +27,7 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - YZ: B+
 - VK: B+
 - DL: A+
-- ZU: A-
+- ZU: A
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -69,7 +69,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:53:48.955171Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:53:16.655331Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

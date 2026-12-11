@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, GPX, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-10T03:51:40.858874Z
+updated: 2026-12-11T03:51:05.278631Z
 source: nightwatch-kg
 ---
 
@@ -26,7 +26,7 @@ Aptos-network token; NW grade A+ liquidity; transfer is partial (some venues fro
 ## Grade by exchange
 - GN: A+
 - WV: A
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - VQ: A
@@ -85,7 +85,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:51:40.858874Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:51:05.278631Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

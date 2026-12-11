@@ -2,7 +2,7 @@
 token: DMC
 type: token
 tier: free
-nw_grade: C+
+nw_grade: B+
 nw_grade_worst: F
 identity: verified_same
 contracts:
@@ -10,14 +10,14 @@ contracts:
 exchanges: [BGET, GATE, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-10T03:55:25.391360Z
+updated: 2026-12-11T03:54:52.113503Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DMC · NW Grade **C+**
+# DMC · NW Grade **B+**
 
-Sui-network token; NW grade C+ liquidity; transfer is partial (some venues frozen).
+Sui-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[sui]] `0x4c981f…:dmc` (verified_same)
@@ -26,7 +26,7 @@ Sui-network token; NW grade C+ liquidity; transfer is partial (some venues froze
 ## Grade by exchange
 - WV: F
 - VQ: D-
-- YZ: C+
+- YZ: B+
 - VK: D+
 
 ## Deposit / Withdrawal
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-10T03:55:25.391360Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-11T03:54:52.113503Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
