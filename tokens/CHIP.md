@@ -9,7 +9,7 @@ contracts:
   - { chain: arbitrum-one, address: "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e" }
 exchanges: [BNCE, BTHM, BYBT, CB, hyperliquid-perp, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-11T03:53:40.881540Z
+updated: 2026-12-12T03:54:38.061784Z
 source: nightwatch-kg
 ---
 
@@ -24,13 +24,13 @@ Arbitrum-one-network token; NW grade A+ liquidity; transfer is open on at least 
 
 ## Grade by exchange
 - GN: A+
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - [[hyperliquid-perp]]: A+
 - VK: B+
 - DL: A+
-- ZU: A+
+- ZU: A
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -75,7 +75,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:53:40.881540Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:54:38.061784Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

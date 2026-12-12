@@ -3,13 +3,13 @@ token: AWE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: C
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: base, address: "0x1b4617734c43f6159f3a70b7e06d883647512778" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-11T03:51:38.844089Z
+updated: 2026-12-12T03:52:40.214311Z
 source: nightwatch-kg
 ---
 
@@ -29,7 +29,7 @@ Base-network token; NW grade A+ liquidity; transfer is open on at least one venu
 - XD: A+
 - VQ: A+
 - YZ: A
-- VK: C
+- VK: B+
 - ZU: A+
 
 ## Deposit / Withdrawal
@@ -80,7 +80,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:51:38.844089Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:52:40.214311Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

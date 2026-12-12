@@ -3,13 +3,13 @@ token: CHEQ
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: F
 identity: partial
 contracts:
   - { chain: ethereum, address: "0x70edf1c215d0ce69e7f16fd4e6276ba0d99d4de7" }
 exchanges: [GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-11T03:53:37.724500Z
+updated: 2026-12-12T03:54:33.969136Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 
 ## Grade by exchange
 - VQ: B+
-- YZ: B
+- YZ: F
 - VK: A+
 
 ## Deposit / Withdrawal
@@ -61,7 +61,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:53:37.724500Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:54:33.969136Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

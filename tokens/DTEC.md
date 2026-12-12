@@ -9,7 +9,7 @@ contracts:
   - { chain: polygon-pos, address: "0xd87af7b418d64ff2cde48d890285ba64fc6e115f" }
 exchanges: [BGET, GATE, MEXC]
 transfer: open
-updated: 2026-12-11T03:55:11.769381Z
+updated: 2026-12-12T03:56:12.071988Z
 source: nightwatch-kg
 ---
 
@@ -63,7 +63,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:55:11.769381Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:56:12.071988Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,14 +3,14 @@ token: FUEL
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x675b68aa4d9c2d3bb3f0397048e62e6b7192079c" }
 exchanges: [BGET, BYBT, GATE, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-11T03:56:18.084929Z
+updated: 2026-12-12T03:57:18.702155Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +27,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - WV: B+
 - QK: A+
 - VQ: B
-- YZ: A-
+- YZ: D
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -70,7 +70,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:56:18.084929Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:57:18.702155Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

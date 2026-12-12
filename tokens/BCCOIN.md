@@ -3,13 +3,13 @@ token: BCCOIN
 type: token
 tier: free
 nw_grade: A-
-nw_grade_worst: C+
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x450593bf7f2d7e559e38496cfb06bdce5e963795" }
 exchanges: [GATE, MEXC]
 transfer: partial
-updated: 2026-12-11T03:51:59.373087Z
+updated: 2026-12-12T03:52:58.319995Z
 source: nightwatch-kg
 ---
 
@@ -23,7 +23,7 @@ Binance-smart-chain-network token; NW grade A- liquidity; transfer is partial (s
 - Listed on: VQ, VK
 
 ## Grade by exchange
-- VQ: C+
+- VQ: F
 - VK: A-
 
 ## Deposit / Withdrawal
@@ -60,7 +60,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:51:59.373087Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:52:58.319995Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

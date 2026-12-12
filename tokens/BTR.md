@@ -2,7 +2,7 @@
 token: BTR
 type: token
 tier: free
-nw_grade: A
+nw_grade: A+
 nw_grade_worst: B
 identity: partial
 contracts:
@@ -10,14 +10,14 @@ contracts:
   - { chain: ethereum, address: "0x6c76de483f1752ac8473e2b4983a873991e70da7" }
 exchanges: [BGET, BTHM, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-11T03:52:59.444723Z
+updated: 2026-12-12T03:53:58.241403Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BTR · NW Grade **A**
+# BTR · NW Grade **A+**
 
-Bitlayer/ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
+Bitlayer/ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[bitlayer]] `0x0e4cf4…20bf` (partial)
@@ -26,7 +26,7 @@ Bitlayer/ethereum-network token; NW grade A liquidity; transfer is partial (some
 
 ## Grade by exchange
 - WV: B+
-- SU: A
+- SU: A+
 - VQ: B
 - YZ: A
 - VK: B+
@@ -64,7 +64,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:52:59.444723Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:53:58.241403Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

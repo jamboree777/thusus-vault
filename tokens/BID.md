@@ -3,14 +3,13 @@ token: BID
 type: token
 tier: free
 nw_grade: B+
-nw_grade_worst: C
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xa1832f7f4e534ae557f9b5ab76de54b1873e498b" }
 exchanges: [GATE, MEXC]
 transfer: partial
-lifecycle: delisted
-updated: 2026-12-11T03:52:14.323670Z
+updated: 2026-12-12T03:53:11.341073Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +23,7 @@ Binance-smart-chain-network token; NW grade B+ liquidity; transfer is partial (s
 - Listed on: VQ, VK
 
 ## Grade by exchange
-- VQ: C
+- VQ: D
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -38,7 +37,6 @@ Binance-smart-chain-network token; NW grade B+ liquidity; transfer is partial (s
 - 2026-07-12 · VQ [[base]] withdraw → closed · [[event/dw-freeze]]
 - 2026-07-12 · VQ [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-07-12 · VQ [[baseevm]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - VQ: open:bsc | closed:base,baseevm
@@ -60,8 +58,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:52:14.323670Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:53:11.341073Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

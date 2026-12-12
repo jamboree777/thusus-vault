@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-11T03:55:38.314382Z
+updated: 2026-12-12T03:56:36.473528Z
 source: nightwatch-kg
 ---
 
@@ -34,7 +34,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - DL: A+
 
 ## Deposit / Withdrawal
-- GN: deposit ✅ / withdraw ✅
+- GN: deposit ✅ / withdraw ❌
 - WV: deposit ✅ / withdraw ✅
 - SU: deposit ✅ / withdraw ✅
 - QK: deposit ✅ / withdraw ✅
@@ -49,16 +49,16 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-11 · GN [[enj]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-27 · GN [[enj]] withdraw → open · [[event/dw-resume]]
 - 2026-11-27 · GN [[enj]] deposit → open · [[event/dw-resume]]
 - 2026-11-26 · GN [[enj]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-26 · ZU [[enj]] withdraw → open · [[event/dw-resume]]
 - 2026-11-26 · ZU [[enj]] deposit → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[enj]] withdraw → open · [[event/dw-resume]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
-- GN: open:enj | closed:ethereum
+- GN: closed:enj,ethereum
 - WV: open:enj
 - SU: open:enj
 - QK: open:enjin | closed:ethereum
@@ -82,7 +82,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-11T03:55:38.314382Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-12T03:56:36.473528Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
