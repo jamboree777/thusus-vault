@@ -3,7 +3,7 @@ token: EDEN
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: D+
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x235b6fe22b4642ada16d311855c49ce7de260841" }
@@ -11,7 +11,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-12T03:56:18.622122Z
+updated: 2026-12-13T03:57:03.055529Z
 source: nightwatch-kg
 ---
 
@@ -31,7 +31,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - SU: A
 - VQ: A+
 - YZ: B
-- VK: A+
+- VK: D+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -61,7 +61,6 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - VK: open:ethereum | closed:bsc
 - CJ: open:ethereum
 - ZU: open:ethereum
-- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -72,7 +71,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-12T03:56:18.622122Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-13T03:57:03.055529Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
