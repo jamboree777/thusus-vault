@@ -9,16 +9,16 @@ contracts:
   - { chain: ethereum, address: "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e" }
   - { chain: ethereum, address: "0x6055dc6ff1077eebe5e6d2ba1a1f53d7ef8430de" }
 exchanges: [BTHM, BYBT, GATE, MEXC]
-transfer: partial
+transfer: blocked
 lifecycle: suspended
-updated: 2026-12-13T03:57:24.894916Z
+updated: 2026-12-14T03:55:55.822716Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # ES · NW Grade **B+**
 
-Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade B+ liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
 
 ## Identity
 - Contract: [[ethereum]] `0x43415e…1c4e` (verified_same)
@@ -35,17 +35,17 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 - WV: deposit ❌ / withdraw ❌
 - SU: deposit ❌ / withdraw ✅
 - QK: deposit ❌ / withdraw ✅
-- VQ: deposit ✅ / withdraw ✅
-- YZ: deposit ❌ / withdraw ✅
+- VQ: deposit ❌ / withdraw ✅
+- YZ: deposit ❌ / withdraw ❌
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-14 · YZ [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-09 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-30 · QK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-25 · QK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - Lifecycle: delist scheduled (1797994800) · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
@@ -53,10 +53,10 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 - WV: closed:eclipse
 - SU: closed:es
 - QK: closed:eclipse,ethereum,solana
-- VQ: open:ethereum
+- VQ: closed:ethereum
 - YZ: closed:eclipse,ethereum
 - VK: closed:eclipse
-- Suspended now: WV
+- Suspended now: WV, YZ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -76,7 +76,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-13T03:57:24.894916Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-14T03:55:55.822716Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

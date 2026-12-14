@@ -2,28 +2,28 @@
 token: AEON
 type: token
 tier: free
-nw_grade: A
+nw_grade: A+
 nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x277add739c6e0477616948357af9e79fe1ec9b80" }
 exchanges: [BTHM, GATE, KUCN, MEXC, OKX]
 transfer: open
-updated: 2026-12-13T03:52:17.504995Z
+updated: 2026-12-14T03:50:42.472241Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# AEON · NW Grade **A**
+# AEON · NW Grade **A+**
 
-Binance-smart-chain-network token; NW grade A liquidity; transfer is open on at least one venue.
+Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0x277add…9b80` (verified_same)
 - Listed on: SU, VQ, YZ, VK, DL
 
 ## Grade by exchange
-- SU: A
+- SU: A+
 - VQ: B+
 - YZ: B+
 - VK: B+
@@ -73,7 +73,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-13T03:52:17.504995Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-14T03:50:42.472241Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
   - { chain: solana, address: "dvjbesdca43oqcw2h3hw1ct7n3x5vrcr3qrvtuhnxvgv" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-13T03:56:42.334713Z
+updated: 2026-12-14T03:55:09.954681Z
 source: nightwatch-kg
 ---
 
@@ -78,7 +78,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-13T03:56:42.334713Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-14T03:55:09.954681Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
