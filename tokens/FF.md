@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xfa1c09fc8b491b6a4d3ff53a10cad29381b3f949" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-14T03:56:11.388056Z
+updated: 2026-12-15T03:56:06.422203Z
 source: nightwatch-kg
 ---
 
@@ -45,12 +45,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-14 · WV [[erc20]] withdraw → open · [[event/dw-resume]]
 - 2026-12-07 · WV [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-07 · WV [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-07 · WV [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:bsc,ethereum
@@ -63,6 +63,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - VK: open:bsc,ethereum
 - CJ: open:bsc
 - ZU: open:ethereum
+- Recently reopened (48h): WV
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -73,7 +74,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:56:11.388056Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:56:06.422203Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

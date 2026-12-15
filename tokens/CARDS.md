@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "cardsccumfkoprzxt5vt3ksubxefecnz3h2pd3dkxyjp" }
 exchanges: [BTHM, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-14T03:53:29.627015Z
+updated: 2026-12-15T03:53:24.465243Z
 source: nightwatch-kg
 ---
 
@@ -23,11 +23,11 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - Listed on: SU, YZ, VK, DL, ZU
 
 ## Grade by exchange
-- SU: A
+- SU: A-
 - YZ: B+
 - VK: B+
 - DL: A+
-- ZU: A-
+- ZU: A
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -38,12 +38,12 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-11-08 · ZU [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-11-08 · ZU [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-11-08 · ZU [[solana]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-08 · ZU [[solana]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-06 · VK [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-11-06 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-14 · DL [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-14 · DL [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-14 · DL [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-14 · DL [[solana]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - SU: open:solana
@@ -52,6 +52,7 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - VK: open:solana
 - DL: open:solana
 - ZU: open:solana
+- Recently reopened (48h): YZ, DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -69,7 +70,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:53:29.627015Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:53:24.465243Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

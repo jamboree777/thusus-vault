@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0xad8c787992428cd158e451aab109f724b6bc36de" }
 exchanges: [GATE, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-14T03:51:34.857386Z
+updated: 2026-12-15T03:51:29.516343Z
 source: nightwatch-kg
 ---
 
@@ -26,7 +26,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - VQ: B+
 - YZ: A+
 - VK: B+
-- DL: A+
+- DL: A
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -35,17 +35,19 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - DL: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-14 · DL [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-14 · DL [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-14 · DL [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-14 · DL [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-04 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-07-20 · VQ [[sol]] withdraw → open · [[event/dw-resume]]
-- 2026-07-14 · VQ [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-07-14 · VQ [[sol]] withdraw → closed · [[event/dw-freeze]]
-- 2026-07-13 · VQ [[solana]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - VQ: open:bsc,solana
 - YZ: open:bsc
 - VK: closed:solana
 - DL: open:solana
+- Recently reopened (48h): DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -64,7 +66,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:51:34.857386Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:51:29.516343Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

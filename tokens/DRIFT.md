@@ -3,13 +3,13 @@ token: DRIFT
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: C
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: solana, address: "driftupjyltosbwon8kombeysx54afavlddwsbksjwg7" }
 exchanges: [BGET, BYBT, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-14T03:55:15.560076Z
+updated: 2026-12-15T03:55:10.748747Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - XD: A+
 - VQ: B+
 - YZ: B+
-- VK: C
+- VK: D
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -39,12 +39,12 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-22 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[sol]] withdraw → open · [[event/dw-resume]]
-- 2026-10-02 · WV [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-09-28 · WV [[sol]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: closed:solana
@@ -53,6 +53,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - VQ: open:solana
 - YZ: open:solana
 - VK: closed:solana
+- Recently reopened (48h): YZ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -70,7 +71,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:55:15.560076Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:55:10.748747Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
 exchanges: [GATE, KUCN]
 transfer: blocked
 lifecycle: suspended
-updated: 2026-12-14T03:56:24.434734Z
+updated: 2026-12-15T03:56:21.534639Z
 source: nightwatch-kg
 ---
 
@@ -33,12 +33,12 @@ Linea-network token; NW grade D+ liquidity; transfer is currently blocked (depos
 - YZ: deposit ❌ / withdraw ❌
 
 ## Events
+- 2026-12-14 · VQ [[lineaeth]] withdraw → open · [[event/dw-resume]]
 - 2026-12-09 · VQ [[linea]] withdraw → open · [[event/dw-resume]]
 - 2026-11-30 · VQ [[lineaeth]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-30 · VQ [[lineaeth]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] deposit → closed · [[event/dw-freeze]]
-- 2026-10-07 · QK [[linea]] withdraw → open · [[event/dw-resume]]
 - Lifecycle: delist scheduled (1797994800) · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
@@ -47,6 +47,7 @@ Linea-network token; NW grade D+ liquidity; transfer is currently blocked (depos
 - VQ: closed:linea,lineaeth
 - YZ: closed:linea
 - Suspended now: YZ
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -66,7 +67,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:56:24.434734Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:56:21.534639Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

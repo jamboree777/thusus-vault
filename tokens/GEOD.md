@@ -9,7 +9,7 @@ contracts:
   - { chain: polygon-pos, address: "0xac0f66379a6d7801d7726d5a943356a172549adb" }
 exchanges: [BTHM, CB, GATE, MEXC, UPBT]
 transfer: open
-updated: 2026-12-14T03:56:40.004315Z
+updated: 2026-12-15T03:56:34.344256Z
 source: nightwatch-kg
 ---
 
@@ -23,11 +23,11 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is open on at least o
 - Listed on: SU, XD, VQ, VK, ZU
 
 ## Grade by exchange
-- SU: A
+- SU: A+
 - XD: A+
 - VQ: A-
 - VK: B+
-- ZU: A-
+- ZU: A
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -37,12 +37,12 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is open on at least o
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-14 · VK [[polygon]] withdraw → open · [[event/dw-resume]]
+- 2026-12-14 · VK [[polygon]] deposit → open · [[event/dw-resume]]
+- 2026-12-14 · VK [[polygon]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-14 · VK [[polygon]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-26 · VK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-20 · VK [[polygon]] withdraw → open · [[event/dw-resume]]
-- 2026-11-20 · VK [[polygon]] deposit → open · [[event/dw-resume]]
-- 2026-11-20 · VK [[polygon]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-20 · VK [[polygon]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-08 · ZU [[solana]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - SU: open:solana
@@ -50,6 +50,7 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is open on at least o
 - VQ: open:polygon
 - VK: open:polygon,solana
 - ZU: open:solana
+- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -67,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:56:40.004315Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:56:34.344256Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

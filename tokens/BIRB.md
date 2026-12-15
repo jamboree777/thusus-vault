@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "g7vqwurmkmmm2du3izpxyftht9biio4f4gzcrwfpknwg" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-14T03:52:29.554027Z
+updated: 2026-12-15T03:52:24.320225Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 
 ## Grade by exchange
 - WV: B+
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - VQ: B+
@@ -45,12 +45,12 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-21 · VK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-19 · VK [[solana]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-08 · ZU [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-11-08 · ZU [[solana]] deposit → open · [[event/dw-resume]]
 
 ## Transfer map
 - WV: open:solana
@@ -63,6 +63,7 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - VK: open:solana
 - CJ: open:solana
 - ZU: open:solana
+- Recently reopened (48h): YZ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -73,7 +74,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:52:29.554027Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:52:24.320225Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

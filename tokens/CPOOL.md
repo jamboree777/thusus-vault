@@ -4,23 +4,23 @@ type: token
 tier: free
 nw_grade: A+
 nw_grade_worst: B+
-identity: verified_same
+identity: collision
 contracts:
   - { chain: ethereum, address: "0x66761fa41377003622aee3c7675fc7b5c1c2fac5" }
 exchanges: [BGET, BTHM, BYBT, GATE, KUCN, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-14T03:54:21.914137Z
+updated: 2026-12-15T03:54:17.254867Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # CPOOL · NW Grade **A+**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen); **ticker collision** — same symbol maps to different contracts across exchanges.
 
 ## Identity
-- Contract: [[ethereum]] `0x66761f…fac5` (verified_same)
+- Contract: [[ethereum]] `0x66761f…fac5` (collision)
 - Listed on: WV, SU, QK, VQ, YZ, ZU
 
 ## Grade by exchange
@@ -39,6 +39,9 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - YZ: deposit ❌ / withdraw ❌
 - VK: deposit ❌ / withdraw ✅
 - ZU: deposit ❌ / withdraw ❌
+
+## Related
+[[collision]]
 
 ## Events
 - 2026-12-07 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
@@ -75,7 +78,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:54:21.914137Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:54:17.254867Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

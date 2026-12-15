@@ -2,21 +2,21 @@
 token: ACS
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: C
+nw_grade: A
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: solana, address: "5maydfq5yxtudahtfyumbuhzjgabas9tbeyeqyahds5y" }
 exchanges: [BTHM, BYBT, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-14T03:50:38.018682Z
+updated: 2026-12-15T03:50:32.589535Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ACS · NW Grade **A+**
+# ACS · NW Grade **A**
 
-Solana-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `5maydfq5…ds5y` (verified_same)
@@ -25,9 +25,9 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 ## Grade by exchange
 - SU: A
 - QK: A
-- XD: A+
-- VQ: B-
-- YZ: C
+- XD: A
+- VQ: C+
+- YZ: D-
 - VK: B
 
 ## Deposit / Withdrawal
@@ -41,12 +41,12 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-08 · ZU [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-08 · ZU [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-11-08 · ZU [[solana]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-08 · ZU [[solana]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - SU: open:solana
@@ -57,6 +57,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - YZ: open:solana
 - VK: closed:solana
 - ZU: open:solana
+- Recently reopened (48h): YZ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -74,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-14T03:50:38.018682Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-15T03:50:32.589535Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
