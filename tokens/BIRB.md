@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "g7vqwurmkmmm2du3izpxyftht9biio4f4gzcrwfpknwg" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-15T03:52:24.320225Z
+updated: 2026-12-16T03:52:23.808041Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 
 ## Grade by exchange
 - WV: B+
-- SU: A
+- SU: A+
 - QK: A+
 - XD: A+
 - VQ: B+
@@ -74,7 +74,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-15T03:52:24.320225Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-16T03:52:23.808041Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

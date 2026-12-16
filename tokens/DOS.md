@@ -7,9 +7,9 @@ nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x951f086a127e280724fd93ccc543f65065afeb5e" }
-exchanges: [BTHM, GATE, MEXC, OKX, UPBT]
+exchanges: [BTHM, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-15T03:55:08.537643Z
+updated: 2026-12-16T03:55:10.911935Z
 source: nightwatch-kg
 ---
 
@@ -20,12 +20,13 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 
 ## Identity
 - Contract: [[ethereum]] `0x951f08…eb5e` (verified_same)
-- Listed on: SU, VQ, VK, DL, ZU
+- Listed on: SU, VQ, YZ, VK, DL, ZU
 
 ## Grade by exchange
-- SU: A+
+- SU: A
 - VQ: F
-- VK: A-
+- YZ: B+
+- VK: A
 - DL: A+
 - ZU: A+
 
@@ -64,7 +65,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-15T03:55:08.537643Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-16T03:55:10.911935Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

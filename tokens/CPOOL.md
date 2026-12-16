@@ -8,16 +8,16 @@ identity: collision
 contracts:
   - { chain: ethereum, address: "0x66761fa41377003622aee3c7675fc7b5c1c2fac5" }
 exchanges: [BGET, BTHM, BYBT, GATE, KUCN, UPBT]
-transfer: partial
+transfer: blocked
 lifecycle: suspended
-updated: 2026-12-15T03:54:17.254867Z
+updated: 2026-12-16T03:54:17.642823Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # CPOOL · NW Grade **A+**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen); **ticker collision** — same symbol maps to different contracts across exchanges.
+Ethereum-network token; NW grade A+ liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue); **ticker collision** — same symbol maps to different contracts across exchanges.
 
 ## Identity
 - Contract: [[ethereum]] `0x66761f…fac5` (collision)
@@ -25,7 +25,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - WV: A
-- SU: A
+- SU: B+
 - QK: A+
 - VQ: B+
 - YZ: A
@@ -33,7 +33,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ❌
-- SU: deposit ✅ / withdraw ✅
+- SU: deposit ❌ / withdraw ❌
 - QK: deposit ❌ / withdraw ❌
 - VQ: deposit ❌ / withdraw ✅
 - YZ: deposit ❌ / withdraw ❌
@@ -44,23 +44,23 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 [[collision]]
 
 ## Events
+- 2026-12-15 · SU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-15 · SU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-07 · ZU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-30 · VQ [[eth]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-24 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-23 · VQ [[eth]] withdraw → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:ethereum
-- SU: open:ethereum
+- SU: closed:ethereum
 - QK: closed:ethereum,mantle
 - VQ: closed:ethereum
 - YZ: closed:ethereum
 - VK: closed:ethereum,none
 - ZU: closed:ethereum
-- Suspended now: WV, QK, YZ, ZU
+- Suspended now: WV, SU, QK, YZ, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -78,7 +78,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-15T03:54:17.254867Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-16T03:54:17.642823Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

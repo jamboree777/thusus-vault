@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x92d6c1e31e14520e676a687f0a93788b716beff5" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-15T03:55:19.617027Z
+updated: 2026-12-16T03:55:21.943494Z
 source: nightwatch-kg
 ---
 
@@ -37,7 +37,7 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some 
 ## Deposit / Withdrawal
 - GN: deposit ❌ / withdraw ❌
 - WV: deposit ✅ / withdraw ✅
-- SU: deposit ❌ / withdraw ❌
+- SU: deposit ✅ / withdraw ✅
 - QK: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
 - ST: deposit ✅ / withdraw ✅
@@ -47,17 +47,17 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some 
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-15 · SU [[dydx]] withdraw → open · [[event/dw-resume]]
+- 2026-12-15 · SU [[dydx]] deposit → open · [[event/dw-resume]]
 - 2026-12-14 · WV [[dydx]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · WV [[dydx]] deposit → open · [[event/dw-resume]]
 - 2026-12-14 · DL [[dydx]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · DL [[dydx]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · DL [[dydx]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-14 · DL [[dydx]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: closed:dydx
 - WV: open:dydx
-- SU: closed:dydx
+- SU: open:dydx
 - QK: open:dydx
 - VQ: open:dydx | closed:ethereum
 - ST: open:dydx1
@@ -65,8 +65,8 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some 
 - VK: open:dydx
 - DL: open:dydx
 - CJ: open:dydx
-- Suspended now: GN, SU
-- Recently reopened (48h): WV, DL
+- Suspended now: GN
+- Recently reopened (48h): WV, SU, DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -77,7 +77,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-15T03:55:19.617027Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-16T03:55:21.943494Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

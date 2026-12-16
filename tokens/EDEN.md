@@ -9,16 +9,16 @@ contracts:
   - { chain: binance-smart-chain, address: "0x235b6fe22b4642ada16d311855c49ce7de260841" }
   - { chain: ethereum, address: "0x24a3d725c37a8d1a66eb87f0e5d07fe67c120035" }
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
-transfer: open
+transfer: partial
 lifecycle: suspended
-updated: 2026-12-15T03:55:24.742213Z
+updated: 2026-12-16T03:55:26.604916Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # EDEN · NW Grade **A+**
 
-Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[binance-smart-chain]] `0x235b6f…0841` (verified_same)
@@ -28,10 +28,10 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- SU: A
+- SU: A+
 - VQ: A+
 - YZ: B
-- VK: A+
+- VK: A-
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -39,17 +39,17 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - SU: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
 - YZ: deposit ✅ / withdraw ✅
-- VK: deposit ✅ / withdraw ✅
+- VK: deposit ❌ / withdraw ✅
 - CJ: deposit ✅ / withdraw ✅
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-13 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-12-13 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-11 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-12-10 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-10 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-08 · VK [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-15 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-15 · VQ [[ethereum]] deposit → open · [[event/dw-resume]]
+- 2026-12-15 · VK [[bsc]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-15 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-15 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-15 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -58,10 +58,10 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - SU: open:ethereum
 - VQ: open:bsc,ethereum
 - YZ: open:ethereum
-- VK: open:ethereum | closed:bsc
+- VK: closed:bsc,ethereum
 - CJ: open:ethereum
 - ZU: open:ethereum
-- Recently reopened (48h): GN
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -72,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-15T03:55:24.742213Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-16T03:55:26.604916Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
