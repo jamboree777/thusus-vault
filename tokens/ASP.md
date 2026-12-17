@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0xad8c787992428cd158e451aab109f724b6bc36de" }
 exchanges: [GATE, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-16T03:51:28.030528Z
+updated: 2026-12-17T03:52:43.648540Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 
 ## Grade by exchange
 - VQ: B+
-- YZ: A
+- YZ: A+
 - VK: B+
 - DL: A+
 
@@ -47,7 +47,6 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - YZ: open:bsc
 - VK: closed:solana
 - DL: open:solana
-- Recently reopened (48h): DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -66,7 +65,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:51:28.030528Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:52:43.648540Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

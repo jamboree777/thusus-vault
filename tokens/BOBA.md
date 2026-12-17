@@ -10,7 +10,7 @@ contracts:
 exchanges: [BTHM, BYBT, CB, GATE, GPX, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-16T03:52:42.391155Z
+updated: 2026-12-17T03:53:57.485663Z
 source: nightwatch-kg
 ---
 
@@ -26,7 +26,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 ## Grade by exchange
 - SU: A+
 - QK: A
-- XD: A
+- XD: B+
 - VQ: B+
 - YZ: A
 - VK: B+
@@ -72,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:52:42.391155Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:53:57.485663Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

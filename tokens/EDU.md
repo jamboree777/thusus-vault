@@ -3,7 +3,7 @@ token: EDU
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xbdeae1ca48894a1759a8374d63925f21f2ee2639" }
@@ -11,7 +11,7 @@ contracts:
 exchanges: [BNCE, BTHM, GATE, GPX, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-16T03:55:30.932528Z
+updated: 2026-12-17T03:56:45.977987Z
 source: nightwatch-kg
 ---
 
@@ -27,9 +27,9 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is p
 
 ## Grade by exchange
 - GN: A+
-- SU: A+
+- SU: A
 - VQ: A
-- YZ: B
+- YZ: B+
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -71,7 +71,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:55:30.932528Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:56:45.977987Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

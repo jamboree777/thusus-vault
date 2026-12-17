@@ -9,7 +9,8 @@ contracts:
   - { chain: ethereum, address: "0xf94e7d0710709388bce3161c32b4eea56d3f91cc" }
 exchanges: [GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-16T03:55:17.443158Z
+lifecycle: suspended
+updated: 2026-12-17T03:56:29.788731Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +25,7 @@ Ethereum-network token; NW grade A liquidity; transfer is open on at least one v
 
 ## Grade by exchange
 - VQ: F
-- YZ: F
+- YZ: C-
 - VK: A
 
 ## Deposit / Withdrawal
@@ -36,6 +37,7 @@ Ethereum-network token; NW grade A liquidity; transfer is open on at least one v
 - 2026-09-28 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-07-12 · ST [[dsync]] deposit → closed · [[event/dw-freeze]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - VQ: open:ethereum
@@ -57,8 +59,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:55:17.443158Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:56:29.788731Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

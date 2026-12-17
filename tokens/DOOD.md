@@ -10,7 +10,7 @@ contracts:
   - { chain: solana, address: "dvjbesdca43oqcw2h3hw1ct7n3x5vrcr3qrvtuhnxvgv" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-16T03:55:06.246764Z
+updated: 2026-12-17T03:56:20.906235Z
 source: nightwatch-kg
 ---
 
@@ -26,12 +26,12 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 
 ## Grade by exchange
 - WV: B+
-- SU: A
+- SU: A+
 - QK: A+
 - XD: A+
 - VQ: A
 - YZ: C-
-- VK: A
+- VK: A-
 - DL: A+
 - ZU: A
 
@@ -68,7 +68,6 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 - DL: open:solana
 - CJ: open:solana
 - ZU: open:solana
-- Recently reopened (48h): YZ, DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -79,7 +78,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:55:06.246764Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:56:20.906235Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

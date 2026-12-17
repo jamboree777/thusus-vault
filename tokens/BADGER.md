@@ -2,21 +2,22 @@
 token: BADGER
 type: token
 tier: free
-nw_grade: B+
+nw_grade: A+
 nw_grade_worst: D+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x3472a5a71965499acd81997a54bba8d852c6e53d" }
 exchanges: [CB, GATE, MEXC]
 transfer: partial
-updated: 2026-12-16T03:51:53.261567Z
+lifecycle: suspended
+updated: 2026-12-17T03:53:08.068519Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BADGER · NW Grade **B+**
+# BADGER · NW Grade **A+**
 
-Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x3472a5…e53d` (verified_same)
@@ -24,7 +25,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - XD: B+
-- VQ: C
+- VQ: A+
 - VK: D+
 
 ## Deposit / Withdrawal
@@ -42,6 +43,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 - 2026-09-28 · XD [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-28 · WV [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-24 · WV [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: closed:ethereum
@@ -69,8 +71,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:51:53.261567Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:53:08.068519Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

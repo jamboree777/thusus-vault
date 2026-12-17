@@ -3,13 +3,13 @@ token: AGI
 type: token
 tier: free
 nw_grade: A
-nw_grade_worst: F
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x7da2641000cbb407c329310c461b2cb9c70c3046" }
 exchanges: [BTHM, BYBT, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-16T03:50:42.309475Z
+updated: 2026-12-17T03:51:54.361928Z
 source: nightwatch-kg
 ---
 
@@ -25,9 +25,9 @@ Ethereum-network token; NW grade A liquidity; transfer is partial (some venues f
 ## Grade by exchange
 - SU: B+
 - QK: A
-- VQ: A
-- YZ: B
-- VK: F
+- VQ: A-
+- YZ: B-
+- VK: D-
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -70,7 +70,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:50:42.309475Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:51:54.361928Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

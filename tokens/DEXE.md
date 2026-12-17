@@ -3,13 +3,13 @@ token: DEXE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xde4ee8057785a7e8e800db58f9784845a5c2cbd6" }
 exchanges: [BNCE, BTHM, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-16T03:54:55.310538Z
+updated: 2026-12-17T03:56:10.028583Z
 source: nightwatch-kg
 ---
 
@@ -24,9 +24,9 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - GN: A+
-- SU: A+
+- SU: A
 - VQ: A
-- YZ: B+
+- YZ: C
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -71,7 +71,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-16T03:54:55.310538Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-17T03:56:10.028583Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
