@@ -2,28 +2,28 @@
 token: AZUR
 type: token
 tier: free
-nw_grade: B+
-nw_grade_worst: B+
+nw_grade: C-
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x9e6be44cc1236eef7e1f197418592d363bedcd5a" }
 exchanges: [GATE]
 transfer: partial
-updated: 2026-12-17T03:53:03.797409Z
+updated: 2026-12-18T03:52:21.429772Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# AZUR · NW Grade **B+**
+# AZUR · NW Grade **C-**
 
-Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade C- liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x9e6be4…cd5a` (verified_same)
 - Listed on: VQ
 
 ## Grade by exchange
-- VQ: B+
+- VQ: C-
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -56,7 +56,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-17T03:53:03.797409Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-18T03:52:21.429772Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

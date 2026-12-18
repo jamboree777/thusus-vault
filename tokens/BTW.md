@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x3a63de3572c69a1307ff08394f3ee7702c16d25d" }
 exchanges: [BGET, BTHM, MEXC]
 transfer: partial
-updated: 2026-12-17T03:54:23.740913Z
+updated: 2026-12-18T03:53:39.920894Z
 source: nightwatch-kg
 ---
 
@@ -67,7 +67,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-17T03:54:23.740913Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-18T03:53:39.920894Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

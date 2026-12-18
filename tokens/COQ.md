@@ -3,14 +3,13 @@ token: COQ
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: A
 identity: partial
 contracts:
   - { chain: avalanche, address: "0x420fca0121dc28039145009570975747295f2329" }
-exchanges: [GATE, KUCN, MEXC]
+exchanges: [GATE, KUCN]
 transfer: partial
-lifecycle: delisted
-updated: 2026-12-17T03:55:18.649619Z
+updated: 2026-12-18T03:54:36.340786Z
 source: nightwatch-kg
 ---
 
@@ -21,12 +20,11 @@ Avalanche-network token; NW grade A+ liquidity; transfer is partial (some venues
 
 ## Identity
 - Contract: [[avalanche]] `0x420fca…2329` (partial)
-- Listed on: VQ, YZ, VK
+- Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: A+
-- YZ: C
-- VK: F
+- VQ: A
+- YZ: A+
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -42,7 +40,6 @@ Avalanche-network token; NW grade A+ liquidity; transfer is partial (some venues
 - 2026-11-06 · VK [[avaxc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-06 · VK [[avaxc]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-07 · QK [[avaxc]] withdraw → open · [[event/dw-resume]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - WV: closed:avaxc-chain
@@ -66,8 +63,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-17T03:55:18.649619Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-18T03:54:36.340786Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

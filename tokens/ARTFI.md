@@ -9,7 +9,7 @@ contracts:
   - { chain: sui, address: "0x706fa7723231e13e8d37dad56da55c027f3163094aa31c867ca254ba0e0dc79f::artfi::artfi" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-updated: 2026-12-17T03:52:38.954200Z
+updated: 2026-12-18T03:51:49.624981Z
 source: nightwatch-kg
 ---
 
@@ -28,24 +28,25 @@ Sui-network token; NW grade A+ liquidity; transfer is currently blocked (deposit
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
-- VQ: deposit ❌ / withdraw ❌
+- VQ: deposit ❌ / withdraw ✅
 - YZ: deposit ❌ / withdraw ❌
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-17 · VQ [[sui]] withdraw → open · [[event/dw-resume]]
 - 2026-12-02 · VQ [[sui]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-02 · VQ [[sui]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-01 · YZ [[sui]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-01 · YZ [[sui]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[sui]] withdraw → open · [[event/dw-resume]]
-- 2026-10-05 · WV [[sui]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: closed:sui
 - VQ: closed:sui,suinew
 - YZ: closed:sui
 - VK: closed:sui
-- Suspended now: VQ, YZ
+- Suspended now: YZ
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -64,7 +65,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-17T03:52:38.954200Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-18T03:51:49.624981Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -2,7 +2,7 @@
 token: DEGEN
 type: token
 tier: free
-nw_grade: A
+nw_grade: A+
 nw_grade_worst: F
 identity: verified_same
 contracts:
@@ -11,14 +11,14 @@ contracts:
 exchanges: [BYBT, CB, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-17T03:56:00.181462Z
+updated: 2026-12-18T03:55:20.473818Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DEGEN · NW Grade **A**
+# DEGEN · NW Grade **A+**
 
-Base/ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
+Base/ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[base]] `0x4ed4e8…efed` (verified_same)
@@ -31,11 +31,11 @@ Base/ethereum-network token; NW grade A liquidity; transfer is partial (some ven
 - VQ: B+
 - YZ: F
 - VK: A-
-- DL: A
+- DL: A+
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
-- QK: deposit ✅ / withdraw ✅
+- QK: deposit ✅ / withdraw ❌
 - XD: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
 - BU: deposit ❌ / withdraw ❌
@@ -44,17 +44,17 @@ Base/ethereum-network token; NW grade A liquidity; transfer is partial (some ven
 - DL: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-18 · QK [[base]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[base]] withdraw → open · [[event/dw-resume]]
 - 2026-12-07 · YZ [[base]] deposit → open · [[event/dw-resume]]
 - 2026-12-07 · YZ [[base]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-05 · VK [[base]] deposit → open · [[event/dw-resume]]
-- 2026-12-05 · DL [[base]] withdraw → open · [[event/dw-resume]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:base
-- QK: open:base
+- QK: closed:base
 - XD: open:base
 - VQ: open:base,baseevm
 - BU: closed:base
@@ -79,7 +79,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-17T03:56:00.181462Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-18T03:55:20.473818Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

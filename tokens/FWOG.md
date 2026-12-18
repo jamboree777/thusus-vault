@@ -3,20 +3,21 @@ token: FWOG
 type: token
 tier: free
 nw_grade: B+
-nw_grade_worst: F
+nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: solana, address: "a8c3xuqscfmylrte3vmtqraq8kgmasius9afnanwpump" }
 exchanges: [KUCN, MEXC]
-transfer: partial
-updated: 2026-12-17T03:57:41.644283Z
+transfer: blocked
+lifecycle: delisted
+updated: 2026-12-18T03:56:58.155993Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # FWOG · NW Grade **B+**
 
-Solana-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade B+ liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
 
 ## Identity
 - Contract: [[solana]] `a8c3xuqs…pump` (verified_same)
@@ -24,25 +25,26 @@ Solana-network token; NW grade B+ liquidity; transfer is partial (some venues fr
 
 ## Grade by exchange
 - YZ: B+
-- VK: F
+- VK: C
 
 ## Deposit / Withdrawal
 - VQ: deposit ❌ / withdraw ✅
 - YZ: deposit ❌ / withdraw ❌
-- VK: deposit ✅ / withdraw ✅
+- VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-17 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-06 · VK [[solana]] deposit → open · [[event/dw-resume]]
 - 2026-11-06 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-12 · YZ [[sol]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-07 · YZ [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-15 · VK [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-09-15 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
+- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - VQ: closed:solana
 - YZ: closed:solana
-- VK: open:solana
+- VK: closed:solana
 - Suspended now: YZ
 
 ## Backers & Project
@@ -61,8 +63,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-17T03:57:41.644283Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-18T03:56:58.155993Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
