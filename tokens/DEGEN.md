@@ -2,8 +2,8 @@
 token: DEGEN
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: F
+nw_grade: A
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: base, address: "0x4ed4e862860bed51a9570b96d89af5e1b0efefed" }
@@ -11,14 +11,14 @@ contracts:
 exchanges: [BYBT, CB, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-18T03:55:20.473818Z
+updated: 2026-12-19T03:55:34.968912Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DEGEN · NW Grade **A+**
+# DEGEN · NW Grade **A**
 
-Base/ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Base/ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[base]] `0x4ed4e8…efed` (verified_same)
@@ -29,9 +29,9 @@ Base/ethereum-network token; NW grade A+ liquidity; transfer is partial (some ve
 - QK: A
 - XD: A
 - VQ: B+
-- YZ: F
+- YZ: B+
 - VK: A-
-- DL: A+
+- DL: B+
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -79,7 +79,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-18T03:55:20.473818Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-19T03:55:34.968912Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

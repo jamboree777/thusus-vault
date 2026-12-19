@@ -6,21 +6,23 @@ nw_grade: B+
 nw_grade_worst: F
 identity: verified_same
 contracts:
+  - { chain: binance-smart-chain, address: "0xce24439f2d9c6a2289f741120fe202248b666666" }
   - { chain: ethereum, address: "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e" }
   - { chain: ethereum, address: "0x6055dc6ff1077eebe5e6d2ba1a1f53d7ef8430de" }
 exchanges: [BTHM, BYBT, GATE, MEXC]
 transfer: blocked
 lifecycle: suspended
-updated: 2026-12-18T03:56:22.550188Z
+updated: 2026-12-19T03:56:37.463907Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # ES · NW Grade **B+**
 
-Ethereum-network token; NW grade B+ liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
+Binance-smart-chain/ethereum-network token; NW grade B+ liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
 
 ## Identity
+- Contract: [[binance-smart-chain]] `0xce2443…6666` (verified_same)
 - Contract: [[ethereum]] `0x43415e…1c4e` (verified_same)
 - Contract: [[ethereum]] `0x6055dc…30de` (verified_same)
 - Listed on: SU, QK, VQ, VK
@@ -76,7 +78,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-18T03:56:22.550188Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-19T03:56:37.463907Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

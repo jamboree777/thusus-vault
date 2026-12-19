@@ -9,8 +9,7 @@ contracts:
   - { chain: solana, address: "a8c3xuqscfmylrte3vmtqraq8kgmasius9afnanwpump" }
 exchanges: [KUCN, MEXC]
 transfer: blocked
-lifecycle: delisted
-updated: 2026-12-18T03:56:58.155993Z
+updated: 2026-12-19T03:57:20.573581Z
 source: nightwatch-kg
 ---
 
@@ -39,7 +38,6 @@ Solana-network token; NW grade B+ liquidity; transfer is currently blocked (depo
 - 2026-10-12 · YZ [[sol]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-07 · YZ [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-15 · VK [[solana]] deposit → open · [[event/dw-resume]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - VQ: closed:solana
@@ -63,8 +61,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-18T03:56:58.155993Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-19T03:57:20.573581Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

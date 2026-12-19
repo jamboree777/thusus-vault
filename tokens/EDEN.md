@@ -11,7 +11,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-18T03:55:57.278038Z
+updated: 2026-12-19T03:56:14.746851Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is p
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- SU: A+
+- SU: A
 - VQ: A+
 - YZ: B
 - VK: A+
@@ -71,7 +71,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-18T03:55:57.278038Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-19T03:56:14.746851Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

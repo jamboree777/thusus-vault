@@ -3,14 +3,14 @@ token: ELP
 type: token
 tier: free
 nw_grade: B+
-nw_grade_worst: F
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xbbcdc8eb044bf661eabfa07b93909a76ebdb1100" }
 exchanges: [GATE, KUCN]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-18T03:56:13.100215Z
+updated: 2026-12-19T03:56:27.252407Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: F
+- VQ: D
 - YZ: B+
 
 ## Deposit / Withdrawal
@@ -59,7 +59,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-18T03:56:13.100215Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-19T03:56:27.252407Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

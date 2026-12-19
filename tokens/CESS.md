@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0x0c78d4605c2972e5f989de9019de1fb00c5d3462" }
 exchanges: [BGET, GATE, MEXC]
 transfer: partial
-updated: 2026-12-18T03:54:10.464483Z
+updated: 2026-12-19T03:54:26.577624Z
 source: nightwatch-kg
 ---
 
@@ -65,7 +65,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-18T03:54:10.464483Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-19T03:54:26.577624Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
