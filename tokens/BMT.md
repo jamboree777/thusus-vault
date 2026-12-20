@@ -11,7 +11,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, UPBT]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-19T03:53:24.209811Z
+updated: 2026-12-20T03:53:51.951021Z
 source: nightwatch-kg
 ---
 
@@ -33,7 +33,7 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - VQ: A+
 - YZ: C-
 - VK: B+
-- ZU: A-
+- ZU: A
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -77,7 +77,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-19T03:53:24.209811Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-20T03:53:51.951021Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

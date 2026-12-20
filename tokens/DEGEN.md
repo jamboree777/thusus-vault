@@ -3,7 +3,7 @@ token: DEGEN
 type: token
 tier: free
 nw_grade: A
-nw_grade_worst: B+
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: base, address: "0x4ed4e862860bed51a9570b96d89af5e1b0efefed" }
@@ -11,7 +11,7 @@ contracts:
 exchanges: [BYBT, CB, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-19T03:55:34.968912Z
+updated: 2026-12-20T03:56:02.319857Z
 source: nightwatch-kg
 ---
 
@@ -29,9 +29,9 @@ Base/ethereum-network token; NW grade A liquidity; transfer is partial (some ven
 - QK: A
 - XD: A
 - VQ: B+
-- YZ: B+
+- YZ: F
 - VK: A-
-- DL: B+
+- DL: A
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -79,7 +79,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-19T03:55:34.968912Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-20T03:56:02.319857Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
