@@ -3,14 +3,14 @@ token: CHIP
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D-
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: arbitrum-one, address: "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e" }
 exchanges: [BNCE, BTHM, BYBT, CB, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-20T03:55:02.969782Z
+updated: 2026-12-21T03:53:57.780959Z
 source: nightwatch-kg
 ---
 
@@ -25,11 +25,11 @@ Arbitrum-one-network token; NW grade A+ liquidity; transfer is open on at least 
 
 ## Grade by exchange
 - GN: A+
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - [[hyperliquid-perp]]: A+
-- YZ: D-
+- YZ: F
 - VK: B+
 - DL: A+
 - ZU: A+
@@ -78,7 +78,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-20T03:55:02.969782Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-21T03:53:57.780959Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

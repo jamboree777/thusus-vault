@@ -3,13 +3,13 @@ token: AVL
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: A
+nw_grade_worst: B+
 identity: partial
 contracts:
   - { chain: ethereum, address: "0x5c8d0c48810fd37a0a824d074ee290e64f7a8fa2" }
 exchanges: [BTHM, BYBT, GATE, MEXC]
 transfer: partial
-updated: 2026-12-20T03:52:56.332695Z
+updated: 2026-12-21T03:51:52.283202Z
 source: nightwatch-kg
 ---
 
@@ -23,9 +23,9 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - Listed on: SU, QK, VQ, VK
 
 ## Grade by exchange
-- SU: A+
+- SU: B+
 - QK: A+
-- VQ: A
+- VQ: A+
 - VK: A
 
 ## Deposit / Withdrawal
@@ -61,7 +61,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-20T03:52:56.332695Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-21T03:51:52.283202Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

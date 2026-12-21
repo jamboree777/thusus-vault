@@ -3,13 +3,13 @@ token: ARPA
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xba50933c268f567bdc86e1ac131be072c6b0b71a" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-20T03:52:30.156443Z
+updated: 2026-12-21T03:51:27.676007Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - SU: A+
 - XD: A+
 - VQ: A+
-- YZ: B+
+- YZ: D
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -70,7 +70,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-20T03:52:30.156443Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-21T03:51:27.676007Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

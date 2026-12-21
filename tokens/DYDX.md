@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x92d6c1e31e14520e676a687f0a93788b716beff5" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-20T03:56:36.317448Z
+updated: 2026-12-21T03:55:31.497562Z
 source: nightwatch-kg
 ---
 
@@ -66,7 +66,7 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some 
 - DL: open:dydx
 - CJ: open:dydx
 - Suspended now: GN
-- Recently reopened (48h): WV, SU, QK, VK, DL
+- Recently reopened (48h): SU, QK, VK, DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -77,7 +77,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-20T03:56:36.317448Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-21T03:55:31.497562Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,13 +3,13 @@ token: ELIZAOS
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: C-
+nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xea17df5cf6d172224892b5477a16acb111182478" }
 exchanges: [BYBT, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-20T03:56:52.350384Z
+updated: 2026-12-21T03:55:48.074403Z
 source: nightwatch-kg
 ---
 
@@ -25,7 +25,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 ## Grade by exchange
 - QK: A
 - VQ: A+
-- YZ: C-
+- YZ: A
 - VK: C
 
 ## Deposit / Withdrawal
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-20T03:56:52.350384Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-21T03:55:48.074403Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
