@@ -10,7 +10,7 @@ contracts:
 exchanges: [GATE, KUCN, MEXC]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-21T03:55:27.351548Z
+updated: 2026-12-22T03:55:24.687507Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is open on at least one 
 - Listed on: VQ, YZ, VK
 
 ## Grade by exchange
-- VQ: F
+- VQ: C-
 - YZ: F
 - VK: B+
 
@@ -60,7 +60,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:55:27.351548Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:55:24.687507Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

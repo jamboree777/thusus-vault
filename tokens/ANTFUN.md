@@ -2,22 +2,21 @@
 token: ANTFUN
 type: token
 tier: free
-nw_grade: D
+nw_grade: F
 nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: solana, address: "cwz6bsdnjkdvtgkml6bgbjxxig6ceef12kvygqw14cmt" }
 exchanges: [GATE, KUCN]
-transfer: blocked
-lifecycle: suspended
-updated: 2026-12-21T03:51:23.237123Z
+transfer: partial
+updated: 2026-12-22T03:51:18.220591Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ANTFUN · NW Grade **D**
+# ANTFUN · NW Grade **F**
 
-Solana-network token; NW grade D liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
+Solana-network token; NW grade F liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `cwz6bsdn…4cmt` (verified_same)
@@ -25,10 +24,10 @@ Solana-network token; NW grade D liquidity; transfer is currently blocked (depos
 
 ## Grade by exchange
 - VQ: F
-- YZ: D
+- YZ: F
 
 ## Deposit / Withdrawal
-- VQ: deposit ❌ / withdraw ✅
+- VQ: deposit ✅ / withdraw ✅
 - YZ: deposit ❌ / withdraw ✅
 - VK: deposit ❌ / withdraw ✅
 
@@ -39,10 +38,9 @@ Solana-network token; NW grade D liquidity; transfer is currently blocked (depos
 - 2026-09-28 · YZ [[sol]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-21 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-21 · VQ [[solana]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
-- VQ: closed:solana
+- VQ: open:solana
 - YZ: closed:solana
 - VK: closed:solana
 
@@ -61,8 +59,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:51:23.237123Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:51:18.220591Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

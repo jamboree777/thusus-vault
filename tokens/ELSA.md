@@ -10,7 +10,7 @@ contracts:
 exchanges: [BTHM, BYBT, CB, GPX, MEXC, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-21T03:55:53.413384Z
+updated: 2026-12-22T03:55:51.275779Z
 source: nightwatch-kg
 ---
 
@@ -80,7 +80,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:55:53.413384Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:55:51.275779Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

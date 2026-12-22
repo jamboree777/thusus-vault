@@ -3,13 +3,13 @@ token: AVNT
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D-
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: base, address: "0x696f9436b67233384889472cd7cd58a6fb5df4f1" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-21T03:51:54.577029Z
+updated: 2026-12-22T03:51:50.622142Z
 source: nightwatch-kg
 ---
 
@@ -29,7 +29,7 @@ Base-network token; NW grade A+ liquidity; transfer is open on at least one venu
 - QK: A+
 - XD: A+
 - VQ: A
-- YZ: D-
+- YZ: C-
 - VK: B+
 - DL: A+
 - ZU: A+
@@ -79,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:51:54.577029Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:51:50.622142Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

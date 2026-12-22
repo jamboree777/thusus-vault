@@ -3,14 +3,14 @@ token: BMT
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x7d814b9ed370ec0a502edc3267393bf62d891b62" }
   - { chain: solana, address: "fqgtfugbdpfn7pz6ndprzpvldbrpgxxesi4gvu3verhy" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-21T03:52:49.895823Z
+updated: 2026-12-22T03:52:46.633913Z
 source: nightwatch-kg
 ---
 
@@ -27,10 +27,10 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 ## Grade by exchange
 - GN: A+
 - WV: A
-- SU: A
+- SU: A+
 - QK: A+
 - VQ: A+
-- YZ: F
+- YZ: D-
 - VK: B+
 - ZU: A
 
@@ -75,7 +75,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:52:49.895823Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:52:46.633913Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

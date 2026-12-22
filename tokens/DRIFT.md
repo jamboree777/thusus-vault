@@ -9,8 +9,8 @@ contracts:
   - { chain: solana, address: "driftupjyltosbwon8kombeysx54afavlddwsbksjwg7" }
 exchanges: [BGET, BYBT, CB, GATE, KUCN, MEXC]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-21T03:55:22.654115Z
+lifecycle: delisted
+updated: 2026-12-22T03:55:20.382187Z
 source: nightwatch-kg
 ---
 
@@ -46,6 +46,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-22 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[sol]] withdraw → open · [[event/dw-resume]]
+- Lifecycle: **DELISTED** · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -72,7 +73,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:55:22.654115Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:55:20.382187Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

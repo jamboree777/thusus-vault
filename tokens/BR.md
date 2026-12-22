@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x9b61879e91a0b1322f3d61c23aaf936231882096" }
 exchanges: [BGET, BTHM, BYBT, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-21T03:53:05.680983Z
+updated: 2026-12-22T03:53:00.429510Z
 source: nightwatch-kg
 ---
 
@@ -41,12 +41,12 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-21 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-21 · WV [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-08 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-12-08 · SU [[bsc]] deposit → open · [[event/dw-resume]]
 - 2026-12-08 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-08 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
-- 2026-10-05 · WV [[bep20]] withdraw → open · [[event/dw-resume]]
-- 2026-10-02 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - WV: open:bsc
@@ -55,6 +55,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - VQ: open:bsc
 - YZ: open:bsc
 - VK: open:bsc
+- Recently reopened (48h): WV
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -74,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:53:05.680983Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:53:00.429510Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

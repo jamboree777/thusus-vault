@@ -3,13 +3,13 @@ token: COTI
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: D+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xddb3422497e61e13543bea06989c0789117555c5" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-21T03:54:22.524642Z
+updated: 2026-12-22T03:54:20.109212Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - SU: A+
 - XD: A+
 - VQ: C
-- YZ: F
+- YZ: D+
 - VK: A-
 
 ## Deposit / Withdrawal
@@ -70,7 +70,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:54:22.524642Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:54:20.109212Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
   - { chain: internet-computer, address: "ryjl3-tyaaa-aaaaa-aaaba-cai" }
 exchanges: [BGET, BTHM, CB, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-21T03:54:26.876319Z
+updated: 2026-12-22T03:54:24.717019Z
 source: nightwatch-kg
 ---
 
@@ -25,7 +25,7 @@ Base/internet-computer-network token; NW grade A+ liquidity; transfer is open on
 - Listed on: WV, SU, XD, YZ, VK, DL, ZU
 
 ## Grade by exchange
-- SU: A
+- SU: A+
 - XD: A+
 - YZ: A
 - VK: F
@@ -76,7 +76,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-21T03:54:26.876319Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-22T03:54:24.717019Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
