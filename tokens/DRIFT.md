@@ -3,14 +3,13 @@ token: DRIFT
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: C-
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: solana, address: "driftupjyltosbwon8kombeysx54afavlddwsbksjwg7" }
-exchanges: [BGET, BYBT, CB, GATE, KUCN, MEXC]
+exchanges: [BGET, BYBT, CB, GATE, KUCN]
 transfer: partial
-lifecycle: delisted
-updated: 2026-12-22T03:55:20.382187Z
+updated: 2026-12-23T03:55:51.083835Z
 source: nightwatch-kg
 ---
 
@@ -21,7 +20,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 
 ## Identity
 - Contract: [[solana]] `driftupj…jwg7` (verified_same)
-- Listed on: WV, QK, XD, VQ, YZ, VK
+- Listed on: WV, QK, XD, VQ, YZ
 
 ## Grade by exchange
 - WV: B+
@@ -29,7 +28,6 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - XD: A+
 - VQ: B+
 - YZ: B+
-- VK: C-
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -46,8 +44,6 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-22 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[sol]] withdraw → open · [[event/dw-resume]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:solana
@@ -72,8 +68,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-22T03:55:20.382187Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-23T03:55:51.083835Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

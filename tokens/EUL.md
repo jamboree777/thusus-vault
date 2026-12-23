@@ -3,13 +3,13 @@ token: EUL
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xd9fcd98c322942075a5c3860693e9f4f03aae07b" }
 exchanges: [BNCE, BTHM, CB, GATE, KUCN, MEXC, UPBT]
 transfer: partial
-updated: 2026-12-22T03:56:08.404335Z
+updated: 2026-12-23T03:56:41.890947Z
 source: nightwatch-kg
 ---
 
@@ -27,9 +27,9 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - SU: A
 - XD: A+
 - VQ: A+
-- YZ: B+
+- YZ: F
 - VK: B+
-- ZU: A+
+- ZU: A
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -72,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-22T03:56:08.404335Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-23T03:56:41.890947Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

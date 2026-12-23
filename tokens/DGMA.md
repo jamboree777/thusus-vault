@@ -2,28 +2,28 @@
 token: DGMA
 type: token
 tier: free
-nw_grade: D-
-nw_grade_worst: D-
+nw_grade: A+
+nw_grade_worst: A+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x4bdfa27ce379d7601da1d15bd637a1cf895ff8fb" }
 exchanges: [GATE]
 transfer: partial
-updated: 2026-12-22T03:55:05.570362Z
+updated: 2026-12-23T03:55:36.172777Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# DGMA · NW Grade **D-**
+# DGMA · NW Grade **A+**
 
-Ethereum-network token; NW grade D- liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x4bdfa2…f8fb` (verified_same)
 - Listed on: VQ
 
 ## Grade by exchange
-- VQ: D-
+- VQ: A+
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -52,7 +52,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-22T03:55:05.570362Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-23T03:55:36.172777Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

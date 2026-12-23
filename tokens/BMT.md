@@ -3,14 +3,14 @@ token: BMT
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D-
+nw_grade_worst: B-
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x7d814b9ed370ec0a502edc3267393bf62d891b62" }
   - { chain: solana, address: "fqgtfugbdpfn7pz6ndprzpvldbrpgxxesi4gvu3verhy" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-22T03:52:46.633913Z
+updated: 2026-12-23T03:53:20.332813Z
 source: nightwatch-kg
 ---
 
@@ -26,13 +26,13 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 
 ## Grade by exchange
 - GN: A+
-- WV: A
+- WV: B+
 - SU: A+
 - QK: A+
 - VQ: A+
-- YZ: D-
-- VK: B+
-- ZU: A
+- YZ: A-
+- VK: B-
+- ZU: A+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -47,12 +47,12 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-22 · YZ [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
 - 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-14 · GN [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · GN [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-14 · YZ [[bep20]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-09 · VQ [[solana]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:bsc,solana
@@ -61,10 +61,11 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - QK: open:solana
 - VQ: open:bsc,solana
 - ST: open:solbmt
-- YZ: open:solana | closed:bsc
+- YZ: open:bsc,solana
 - VK: open:bsc,solana
 - CJ: open:solana
 - ZU: open:solana
+- Recently reopened (48h): YZ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -75,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-22T03:52:46.633913Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-23T03:53:20.332813Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

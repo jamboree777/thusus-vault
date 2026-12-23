@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-22T03:50:49.206202Z
+updated: 2026-12-23T03:51:23.041805Z
 source: nightwatch-kg
 ---
 
@@ -26,14 +26,14 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 ## Grade by exchange
 - GN: A+
 - WV: A+
-- SU: A
+- SU: B+
 - QK: A+
 - XD: A+
 - VQ: A
 - YZ: B+
 - VK: A+
 - DL: A+
-- ZU: A
+- ZU: B+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -79,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-22T03:50:49.206202Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-23T03:51:23.041805Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

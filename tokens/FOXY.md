@@ -9,8 +9,8 @@ contracts:
   - { chain: linea, address: "0x5fbdf89403270a1846f5ae7d113a989f850d1566" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-lifecycle: suspended
-updated: 2026-12-22T03:56:29.283879Z
+lifecycle: delisted
+updated: 2026-12-23T03:57:01.583974Z
 source: nightwatch-kg
 ---
 
@@ -39,7 +39,7 @@ Linea-network token; NW grade D+ liquidity; transfer is currently blocked (depos
 - 2026-11-30 · VQ [[lineaeth]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-24 · VQ [[linea]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: delist scheduled (1797994800) · [[event/delisting]]
+- Lifecycle: **DELISTED** · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -66,7 +66,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-22T03:56:29.283879Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-23T03:57:01.583974Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,13 +3,14 @@ token: CHIP
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D+
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: arbitrum-one, address: "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e" }
 exchanges: [BNCE, BTHM, BYBT, CB, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-22T03:53:53.292840Z
+lifecycle: suspended
+updated: 2026-12-23T03:54:27.076075Z
 source: nightwatch-kg
 ---
 
@@ -24,11 +25,11 @@ Arbitrum-one-network token; NW grade A+ liquidity; transfer is open on at least 
 
 ## Grade by exchange
 - GN: A+
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - [[hyperliquid-perp]]: A+
-- YZ: D+
+- YZ: D-
 - VK: B+
 - DL: A+
 - ZU: A+
@@ -53,6 +54,7 @@ Arbitrum-one-network token; NW grade A+ liquidity; transfer is open on at least 
 - 2026-12-14 · ZU [[arbitrum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-05 · GN [[arbone]] withdraw → open · [[event/dw-resume]]
 - 2026-12-05 · GN [[arbitrum]] withdraw → open · [[event/dw-resume]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone
@@ -75,8 +77,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-22T03:53:53.292840Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
+_Live from the NightWatch Knowledge Graph · 2026-12-23T03:54:27.076075Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
