@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x3a63de3572c69a1307ff08394f3ee7702c16d25d" }
 exchanges: [BGET, BTHM, MEXC]
 transfer: open
-updated: 2026-12-23T03:53:49.147865Z
+updated: 2026-12-24T03:54:07.534664Z
 source: nightwatch-kg
 ---
 
@@ -48,7 +48,6 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is o
 - SU: open:bsc
 - VQ: open:bsc | closed:ethereum
 - VK: open:bsc
-- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -68,7 +67,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:53:49.147865Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:54:07.534664Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,7 +9,8 @@ contracts:
   - { chain: binance-smart-chain, address: "0x0c69199c1562233640e0db5ce2c399a88eb507c7" }
 exchanges: [BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-23T03:55:17.121840Z
+lifecycle: suspended
+updated: 2026-12-24T03:55:39.128851Z
 source: nightwatch-kg
 ---
 
@@ -26,7 +27,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - WV: A
 - SU: A+
 - VQ: A
-- YZ: A
+- YZ: B+
 - VK: D-
 
 ## Deposit / Withdrawal
@@ -44,6 +45,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - 2026-12-14 · ZU [[base]] deposit → open · [[event/dw-resume]]
 - 2026-12-14 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-14 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - WV: open:bsc
@@ -69,8 +71,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:55:17.121840Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:55:39.128851Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

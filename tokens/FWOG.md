@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "a8c3xuqscfmylrte3vmtqraq8kgmasius9afnanwpump" }
 exchanges: [KUCN, MEXC]
 transfer: blocked
-updated: 2026-12-23T03:57:08.893654Z
+updated: 2026-12-24T03:57:25.927066Z
 source: nightwatch-kg
 ---
 
@@ -62,7 +62,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:57:08.893654Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:57:25.927066Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

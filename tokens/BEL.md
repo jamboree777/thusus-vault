@@ -3,13 +3,13 @@ token: BEL
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D+
+nw_grade_worst: F
 identity: partial
 contracts:
   - { chain: ethereum, address: "0xa91ac63d040deb1b7a5e4d4134ad23eb0ba07e14" }
 exchanges: [BNCE, BTHM, BYBT, GATE, MEXC]
 transfer: partial
-updated: 2026-12-23T03:52:51.973028Z
+updated: 2026-12-24T03:53:07.629744Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +27,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - SU: A+
 - QK: A+
 - VQ: A+
-- VK: D+
+- VK: F
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -64,7 +64,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:52:51.973028Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:53:07.629744Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

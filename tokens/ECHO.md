@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0x06238c1b8e618abedf17669228dc95fb2d2e210b" }
 exchanges: [MEXC]
 transfer: blocked
-updated: 2026-12-23T03:56:03.767413Z
+updated: 2026-12-24T03:56:23.154528Z
 source: nightwatch-kg
 ---
 
@@ -31,18 +31,19 @@ Binance-smart-chain-network token; NW grade C- liquidity; transfer is currently 
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-23 · VK [[aptos]] withdraw → open · [[event/dw-resume]]
+- 2026-12-23 · VK [[aptos]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-14 · YZ [[apt]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[aptos]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-19 · VQ [[apt]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-19 · YZ [[apt]] deposit → closed · [[event/dw-freeze]]
-- 2026-10-14 · VK [[aptos]] withdraw → open · [[event/dw-resume]]
-- 2026-10-14 · VK [[aptos]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - VQ: closed:aptos
 - YZ: closed:aptos
 - VK: closed:aptos,bsc
 - Suspended now: YZ
+- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -60,7 +61,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:56:03.767413Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:56:23.154528Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

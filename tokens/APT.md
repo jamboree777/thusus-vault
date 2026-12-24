@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, GPX, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-23T03:51:53.755600Z
+updated: 2026-12-24T03:52:11.434514Z
 source: nightwatch-kg
 ---
 
@@ -52,12 +52,12 @@ Aptos-network token; NW grade A+ liquidity; transfer is partial (some venues fro
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-22 · GN [[aptos]] withdraw → open · [[event/dw-resume]]
-- 2026-12-22 · GN [[aptos]] deposit → open · [[event/dw-resume]]
-- 2026-12-22 · GN [[aptos]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-22 · GN [[aptos]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-05 · DL [[aptos]] withdraw → open · [[event/dw-resume]]
-- 2026-12-05 · DL [[aptos]] deposit → open · [[event/dw-resume]]
+- 2026-12-23 · VK [[aptos]] withdraw → open · [[event/dw-resume]]
+- 2026-12-23 · VK [[aptos]] deposit → open · [[event/dw-resume]]
+- 2026-12-23 · VK [[aptos]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-23 · VK [[aptos]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-23 · GN [[aptos]] withdraw → open · [[event/dw-resume]]
+- 2026-12-23 · GN [[aptos]] deposit → open · [[event/dw-resume]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -75,7 +75,7 @@ Aptos-network token; NW grade A+ liquidity; transfer is partial (some venues fro
 - CJ: open:aptos
 - ZU: open:aptos
 - Suspended now: BU
-- Recently reopened (48h): GN
+- Recently reopened (48h): GN, VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -86,7 +86,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:51:53.755600Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:52:11.434514Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

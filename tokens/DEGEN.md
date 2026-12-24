@@ -3,7 +3,7 @@ token: DEGEN
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: base, address: "0x4ed4e862860bed51a9570b96d89af5e1b0efefed" }
@@ -11,7 +11,7 @@ contracts:
 exchanges: [BYBT, CB, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-23T03:55:27.120174Z
+updated: 2026-12-24T03:55:49.049486Z
 source: nightwatch-kg
 ---
 
@@ -29,7 +29,7 @@ Base/ethereum-network token; NW grade A+ liquidity; transfer is partial (some ve
 - QK: A
 - XD: A+
 - VQ: B+
-- YZ: D
+- YZ: A-
 - VK: C-
 - DL: A
 
@@ -41,15 +41,15 @@ Base/ethereum-network token; NW grade A+ liquidity; transfer is partial (some ve
 - BU: deposit ❌ / withdraw ❌
 - YZ: deposit ✅ / withdraw ✅
 - VK: deposit ✅ / withdraw ✅
-- DL: deposit ✅ / withdraw ✅
+- DL: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-24 · DL [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-20 · QK [[base]] withdraw → open · [[event/dw-resume]]
 - 2026-12-18 · QK [[base]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[base]] withdraw → open · [[event/dw-resume]]
 - 2026-12-07 · YZ [[base]] deposit → open · [[event/dw-resume]]
 - 2026-12-07 · YZ [[base]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-07 · YZ [[base]] deposit → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -60,7 +60,7 @@ Base/ethereum-network token; NW grade A+ liquidity; transfer is partial (some ve
 - BU: closed:base
 - YZ: open:base
 - VK: open:base
-- DL: open:base
+- DL: closed:base
 - Suspended now: BU
 
 ## Backers & Project
@@ -79,7 +79,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:55:27.120174Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:55:49.049486Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

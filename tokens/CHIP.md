@@ -10,7 +10,7 @@ contracts:
 exchanges: [BNCE, BTHM, BYBT, CB, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-23T03:54:27.076075Z
+updated: 2026-12-24T03:54:42.812726Z
 source: nightwatch-kg
 ---
 
@@ -25,7 +25,7 @@ Arbitrum-one-network token; NW grade A+ liquidity; transfer is open on at least 
 
 ## Grade by exchange
 - GN: A+
-- SU: A
+- SU: A+
 - QK: A+
 - XD: A+
 - [[hyperliquid-perp]]: A+
@@ -78,7 +78,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:54:27.076075Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:54:42.812726Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

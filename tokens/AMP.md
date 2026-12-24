@@ -3,14 +3,14 @@ token: AMP
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B-
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xff20817765cb7f73d4bde2e66e067e58d11095c2" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-23T03:51:44.953330Z
+updated: 2026-12-24T03:52:03.041170Z
 source: nightwatch-kg
 ---
 
@@ -26,11 +26,11 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- SU: A
+- SU: B+
 - XD: A+
 - VQ: A+
 - YZ: B+
-- VK: B-
+- VK: C-
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -72,7 +72,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:51:44.953330Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:52:03.041170Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

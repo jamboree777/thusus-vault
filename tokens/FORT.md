@@ -2,32 +2,32 @@
 token: FORT
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: C-
+nw_grade: A
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x41545f8b9472d758bb669ed8eaeeecd7a9c4ec29" }
 exchanges: [BTHM, BYBT, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-23T03:56:57.206444Z
+updated: 2026-12-24T03:57:16.775266Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# FORT · NW Grade **A+**
+# FORT · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x41545f…ec29` (verified_same)
 - Listed on: SU, QK, XD, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A+
-- QK: A
+- SU: A
+- QK: B+
 - XD: A
 - VQ: B+
-- YZ: B+
+- YZ: F
 - VK: C-
 
 ## Deposit / Withdrawal
@@ -67,7 +67,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:56:57.206444Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:57:16.775266Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

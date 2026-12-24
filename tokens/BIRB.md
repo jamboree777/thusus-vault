@@ -3,13 +3,13 @@ token: BIRB
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D+
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: solana, address: "g7vqwurmkmmm2du3izpxyftht9biio4f4gzcrwfpknwg" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-23T03:53:05.660002Z
+updated: 2026-12-24T03:53:20.739461Z
 source: nightwatch-kg
 ---
 
@@ -26,9 +26,9 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - WV: B+
 - SU: A
 - QK: A+
-- XD: A+
+- XD: A
 - VQ: B+
-- YZ: D+
+- YZ: D
 - VK: B+
 - ZU: A
 
@@ -73,7 +73,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:53:05.660002Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:53:20.739461Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

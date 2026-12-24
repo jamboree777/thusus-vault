@@ -9,10 +9,10 @@ contracts:
   - { chain: binance-smart-chain, address: "0xce24439f2d9c6a2289f741120fe202248b666666" }
   - { chain: ethereum, address: "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e" }
   - { chain: ethereum, address: "0x6055dc6ff1077eebe5e6d2ba1a1f53d7ef8430de" }
-exchanges: [BTHM, BYBT, GATE, MEXC]
+exchanges: [BTHM, BYBT, MEXC]
 transfer: blocked
-lifecycle: delisted
-updated: 2026-12-23T03:56:33.070183Z
+lifecycle: suspended
+updated: 2026-12-24T03:56:51.380790Z
 source: nightwatch-kg
 ---
 
@@ -25,12 +25,11 @@ Binance-smart-chain/ethereum-network token; NW grade B+ liquidity; transfer is c
 - Contract: [[binance-smart-chain]] `0xce2443…6666` (verified_same)
 - Contract: [[ethereum]] `0x43415e…1c4e` (verified_same)
 - Contract: [[ethereum]] `0x6055dc…30de` (verified_same)
-- Listed on: SU, QK, VQ, VK
+- Listed on: SU, QK, VK
 
 ## Grade by exchange
 - SU: B+
 - QK: F
-- VQ: F
 - VK: F
 
 ## Deposit / Withdrawal
@@ -48,7 +47,6 @@ Binance-smart-chain/ethereum-network token; NW grade B+ liquidity; transfer is c
 - 2026-12-14 · YZ [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-09 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -78,7 +76,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-23T03:56:33.070183Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-24T03:56:51.380790Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
