@@ -2,28 +2,29 @@
 token: ANTFUN
 type: token
 tier: free
-nw_grade: A
+nw_grade: B+
 nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: solana, address: "cwz6bsdnjkdvtgkml6bgbjxxig6ceef12kvygqw14cmt" }
 exchanges: [GATE, KUCN]
 transfer: partial
-updated: 2026-12-24T03:52:07.475289Z
+lifecycle: suspended
+updated: 2026-12-25T03:51:10.471610Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ANTFUN · NW Grade **A**
+# ANTFUN · NW Grade **B+**
 
-Solana-network token; NW grade A liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `cwz6bsdn…4cmt` (verified_same)
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: A
+- VQ: B+
 - YZ: F
 
 ## Deposit / Withdrawal
@@ -38,12 +39,12 @@ Solana-network token; NW grade A liquidity; transfer is partial (some venues fro
 - 2026-09-28 · VQ [[sol]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-28 · YZ [[sol]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-21 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - VQ: open:solana
 - YZ: closed:solana
 - VK: closed:solana
-- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -60,8 +61,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:52:07.475289Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:51:10.471610Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

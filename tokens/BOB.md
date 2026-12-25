@@ -2,54 +2,54 @@
 token: BOB
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: B
+nw_grade: A
+nw_grade_worst: C+
 identity: partial
 contracts:
   - { chain: ethereum, address: "0xc9746f73cc33a36c2cd55b8aefd732586946cedd" }
 exchanges: [BTHM, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-24T03:53:35.391735Z
+updated: 2026-12-25T03:52:41.518199Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BOB · NW Grade **A+**
+# BOB · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0xc9746f…cedd` (partial)
 - Listed on: SU, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A+
+- SU: A
 - VQ: B+
 - YZ: A
-- VK: B
+- VK: C+
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
 - YZ: deposit ✅ / withdraw ✅
-- VK: deposit ❌ / withdraw ❌
+- VK: deposit ❌ / withdraw ✅
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-24 · VK [[none]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-24 · VK [[none]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-24 · VK [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-24 · VK [[bob]] withdraw → open · [[event/dw-resume]]
 - 2026-12-22 · VK [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-22 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-22 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-22 · VK [[bob]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-18 · VK [[bob]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-08 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - SU: open:bob
 - VQ: open:bob
 - YZ: open:bob,gobob
-- VK: closed:bob,bsc,ethereum
+- VK: closed:bob,bsc,ethereum,none
 - CJ: open:bsc
-- Suspended now: VK
+- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -60,7 +60,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:53:35.391735Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:52:41.518199Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

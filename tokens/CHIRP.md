@@ -2,48 +2,50 @@
 token: CHIRP
 type: token
 tier: free
-nw_grade: C+
+nw_grade: B-
 nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: sui, address: "0x1ef4c0b20340b8c6a59438204467ca71e1e7cbe918526f9c2c6c5444517cd5ca::chirp::chirp" }
 exchanges: [GATE, KUCN, MEXC]
-transfer: open
-updated: 2026-12-24T03:54:45.036941Z
+transfer: partial
+lifecycle: delisted
+updated: 2026-12-25T03:53:48.427972Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CHIRP · NW Grade **C+**
+# CHIRP · NW Grade **B-**
 
-Sui-network token; NW grade C+ liquidity; transfer is open on at least one venue.
+Sui-network token; NW grade B- liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[sui]] `0x1ef4c0…hirp` (verified_same)
 - Listed on: VQ, YZ, VK
 
 ## Grade by exchange
-- VQ: C+
-- YZ: C
+- VQ: D
+- YZ: B-
 - VK: F
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
 - YZ: deposit ✅ / withdraw ✅
-- VK: deposit ✅ / withdraw ✅
+- VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-24 · VK [[sui]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-02 · VK [[sui]] deposit → open · [[event/dw-resume]]
 - 2026-10-29 · VK [[sui]] deposit → closed · [[event/dw-freeze]]
 - 2026-08-20 · VK [[sui]] withdraw → open · [[event/dw-resume]]
 - 2026-08-20 · VK [[sui]] deposit → open · [[event/dw-resume]]
 - 2026-08-20 · VK [[sui]] withdraw → closed · [[event/dw-freeze]]
-- 2026-08-20 · VK [[sui]] deposit → closed · [[event/dw-freeze]]
+- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - VQ: open:sui | closed:suinew
 - YZ: open:sui
-- VK: open:sui
+- VK: closed:sui
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -60,8 +62,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:54:45.036941Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:53:48.427972Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

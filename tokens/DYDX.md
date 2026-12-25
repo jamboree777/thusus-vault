@@ -3,21 +3,21 @@ token: DYDX
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: B+
 identity: partial
 contracts:
   - { chain: cosmos, address: "ibc/831f0b1bbb1d08a2b75311892876d71565478c532967545476df4c2d7492e48c" }
   - { chain: ethereum, address: "0x92d6c1e31e14520e676a687f0a93788b716beff5" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX]
-transfer: partial
-updated: 2026-12-24T03:56:21.000546Z
+transfer: open
+updated: 2026-12-25T03:55:17.603526Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # DYDX · NW Grade **A+**
 
-Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[cosmos]] `ibc/831f…e48c` (partial)
@@ -30,7 +30,7 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some 
 - SU: A+
 - QK: A+
 - VQ: A
-- YZ: B
+- YZ: B+
 - VK: A
 - DL: A+
 
@@ -43,16 +43,16 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some 
 - ST: deposit ✅ / withdraw ✅
 - YZ: deposit ✅ / withdraw ✅
 - VK: deposit ✅ / withdraw ✅
-- DL: deposit ❌ / withdraw ❌
+- DL: deposit ✅ / withdraw ✅
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-24 · DL [[dydx]] withdraw → open · [[event/dw-resume]]
+- 2026-12-24 · DL [[dydx]] deposit → open · [[event/dw-resume]]
 - 2026-12-23 · DL [[dydx]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-23 · DL [[dydx]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-22 · GN [[dydx]] withdraw → open · [[event/dw-resume]]
 - 2026-12-22 · GN [[dydx]] deposit → open · [[event/dw-resume]]
-- 2026-12-19 · DL [[dydx]] withdraw → open · [[event/dw-resume]]
-- 2026-12-19 · DL [[dydx]] deposit → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:dydx
@@ -63,9 +63,9 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is partial (some 
 - ST: open:dydx1
 - YZ: open:dydx
 - VK: open:dydx
-- DL: closed:dydx
+- DL: open:dydx
 - CJ: open:dydx
-- Suspended now: DL
+- Recently reopened (48h): DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -76,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:56:21.000546Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:55:17.603526Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

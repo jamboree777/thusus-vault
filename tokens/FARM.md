@@ -2,29 +2,29 @@
 token: FARM
 type: token
 tier: free
-nw_grade: B+
-nw_grade_worst: D-
+nw_grade: A
+nw_grade_worst: B+
 identity: partial
 contracts:
   - { chain: ethereum, address: "0xa0246c9032bc3a600820415ae600c6388619a14d" }
 exchanges: [CB, GATE, MEXC]
 transfer: partial
-updated: 2026-12-24T03:57:05.864128Z
+updated: 2026-12-25T03:56:04.017652Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# FARM · NW Grade **B+**
+# FARM · NW Grade **A**
 
-Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0xa0246c…a14d` (partial)
 - Listed on: XD, VQ, VK
 
 ## Grade by exchange
-- XD: B+
-- VQ: D-
+- XD: A
+- VQ: B+
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -65,7 +65,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:57:05.864128Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:56:04.017652Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

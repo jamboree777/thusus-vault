@@ -9,7 +9,7 @@ contracts:
   - { chain: sui, address: "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::deep" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-24T03:55:46.770453Z
+updated: 2026-12-25T03:54:44.125974Z
 source: nightwatch-kg
 ---
 
@@ -30,7 +30,7 @@ Sui-network token; NW grade A+ liquidity; transfer is open on at least one venue
 - VQ: A
 - YZ: B+
 - VK: B+
-- ZU: A
+- ZU: B+
 
 ## Deposit / Withdrawal
 - WV: deposit ✅ / withdraw ✅
@@ -71,7 +71,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:55:46.770453Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:54:44.125974Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,13 +3,13 @@ token: AIXBT
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x0d37af9d8ae74f35f3a38bd2a08fcb29890ca6d2" }
 exchanges: [BNCE, BGET, BYBT, GATE, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-24T03:51:48.081046Z
+updated: 2026-12-25T03:50:52.778331Z
 source: nightwatch-kg
 ---
 
@@ -25,11 +25,11 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- QK: A+
+- QK: A
 - VQ: A
-- YZ: A-
+- YZ: C
 - VK: B+
-- DL: A
+- DL: A+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -73,7 +73,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:51:48.081046Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:50:52.778331Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

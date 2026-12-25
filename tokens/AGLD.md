@@ -3,14 +3,13 @@ token: AGLD
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x32353a6c91143bfd6c7d363b546e62a9a2489a20" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-lifecycle: suspended
-updated: 2026-12-24T03:51:37.421445Z
+updated: 2026-12-25T03:50:44.054407Z
 source: nightwatch-kg
 ---
 
@@ -26,11 +25,11 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 ## Grade by exchange
 - GN: A+
 - WV: A+
-- SU: B+
-- QK: A+
+- SU: A
+- QK: A
 - XD: A+
 - VQ: A
-- YZ: B+
+- YZ: F
 - VK: A+
 - DL: A+
 - ZU: A
@@ -55,7 +54,6 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - 2026-11-08 · ZU [[ethereum]] deposit → open · [[event/dw-resume]]
 - 2026-11-08 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-08 · ZU [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: open:ethereum
@@ -78,8 +76,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:51:37.421445Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:50:44.054407Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
   - { chain: solana, address: "dezxaz8z7pnrnrjjz3wxborgixca6xjnb7yab1ppb263" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-24T03:53:40.330366Z
+updated: 2026-12-25T03:52:45.966775Z
 source: nightwatch-kg
 ---
 
@@ -31,7 +31,7 @@ Ethereum/solana-network token; NW grade A+ liquidity; transfer is partial (some 
 - QK: A+
 - XD: A
 - VQ: A+
-- YZ: A
+- YZ: A+
 - VK: A+
 - DL: A+
 - ZU: A+
@@ -81,7 +81,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-24T03:53:40.330366Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-25T03:52:45.966775Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
