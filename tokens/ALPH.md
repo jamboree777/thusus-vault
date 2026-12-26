@@ -2,29 +2,29 @@
 token: ALPH
 type: token
 tier: free
-nw_grade: A
-nw_grade_worst: B+
+nw_grade: A+
+nw_grade_worst: B-
 identity: native
 contracts:
   - { chain: ethereum, address: "0x590f820444fa3638e022776752c5eef34e2f89a6" }
 exchanges: [BGET, GATE, MEXC]
 transfer: open
-updated: 2026-12-25T03:51:01.796886Z
+updated: 2026-12-26T03:51:43.442467Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ALPH · NW Grade **A**
+# ALPH · NW Grade **A+**
 
-Ethereum-network token; NW grade A liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0x590f82…89a6` (native)
 - Listed on: WV, VQ, VK
 
 ## Grade by exchange
-- WV: A
-- VQ: B+
+- WV: B-
+- VQ: A+
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -33,17 +33,18 @@ Ethereum-network token; NW grade A liquidity; transfer is open on at least one v
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-25 · VK [[alph]] withdraw → open · [[event/dw-resume]]
+- 2026-12-25 · VK [[alph]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-30 · VK [[alph]] deposit → open · [[event/dw-resume]]
 - 2026-10-25 · VK [[alph]] withdraw → open · [[event/dw-resume]]
 - 2026-10-18 · VK [[alph]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-18 · VK [[alph]] deposit → closed · [[event/dw-freeze]]
-- 2026-10-02 · WV [[alph]] withdraw → open · [[event/dw-resume]]
-- 2026-09-24 · WV [[alph]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: open:alph
 - VQ: open:alph
 - VK: open:alph
+- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -61,7 +62,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-25T03:51:01.796886Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-26T03:51:43.442467Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,7 +9,8 @@ contracts:
   - { chain: sui, address: "0x706fa7723231e13e8d37dad56da55c027f3163094aa31c867ca254ba0e0dc79f::artfi::artfi" }
 exchanges: [GATE, KUCN]
 transfer: blocked
-updated: 2026-12-25T03:51:26.402070Z
+lifecycle: suspended
+updated: 2026-12-26T03:52:06.270530Z
 source: nightwatch-kg
 ---
 
@@ -39,6 +40,7 @@ Sui-network token; NW grade A+ liquidity; transfer is currently blocked (deposit
 - 2026-12-01 · YZ [[sui]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-01 · YZ [[sui]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[sui]] withdraw → open · [[event/dw-resume]]
+- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:sui
@@ -63,8 +65,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-25T03:51:26.402070Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-26T03:52:06.270530Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

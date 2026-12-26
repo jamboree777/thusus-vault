@@ -9,8 +9,7 @@ contracts:
   - { chain: sui, address: "0x1ef4c0b20340b8c6a59438204467ca71e1e7cbe918526f9c2c6c5444517cd5ca::chirp::chirp" }
 exchanges: [GATE, KUCN, MEXC]
 transfer: partial
-lifecycle: delisted
-updated: 2026-12-25T03:53:48.427972Z
+updated: 2026-12-26T03:54:28.322468Z
 source: nightwatch-kg
 ---
 
@@ -40,7 +39,6 @@ Sui-network token; NW grade B- liquidity; transfer is partial (some venues froze
 - 2026-08-20 · VK [[sui]] withdraw → open · [[event/dw-resume]]
 - 2026-08-20 · VK [[sui]] deposit → open · [[event/dw-resume]]
 - 2026-08-20 · VK [[sui]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: **DELISTED** · [[event/delisting]]
 
 ## Transfer map
 - VQ: open:sui | closed:suinew
@@ -62,8 +60,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-25T03:53:48.427972Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-26T03:54:28.322468Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

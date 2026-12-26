@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0x06238c1b8e618abedf17669228dc95fb2d2e210b" }
 exchanges: [MEXC]
 transfer: blocked
-updated: 2026-12-25T03:55:24.734693Z
+updated: 2026-12-26T03:56:05.805989Z
 source: nightwatch-kg
 ---
 
@@ -43,7 +43,6 @@ Binance-smart-chain-network token; NW grade C- liquidity; transfer is currently 
 - YZ: closed:aptos
 - VK: closed:aptos,bsc
 - Suspended now: YZ
-- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -61,7 +60,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-25T03:55:24.734693Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-26T03:56:05.805989Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

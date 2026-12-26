@@ -3,13 +3,13 @@ token: AIO
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: B
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x81a7da4074b8e0ed51bea40f9dcbdf4d9d4832b4" }
 exchanges: [BGET, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-25T03:50:50.644033Z
+updated: 2026-12-26T03:51:32.706852Z
 source: nightwatch-kg
 ---
 
@@ -26,7 +26,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - WV: A+
 - VQ: B+
 - YZ: B+
-- VK: B+
+- VK: B
 
 ## Deposit / Withdrawal
 - WV: deposit ✅ / withdraw ✅
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-25T03:50:50.644033Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-26T03:51:32.706852Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
