@@ -3,15 +3,14 @@ token: DOOD
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9" }
   - { chain: solana, address: "dvjbesdca43oqcw2h3hw1ct7n3x5vrcr3qrvtuhnxvgv" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-26T03:55:49.610473Z
+updated: 2026-12-27T03:55:56.132453Z
 source: nightwatch-kg
 ---
 
@@ -27,11 +26,11 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 
 ## Grade by exchange
 - WV: B+
-- SU: A+
+- SU: A
 - QK: A+
 - XD: A+
 - VQ: A
-- YZ: F
+- YZ: B+
 - VK: A+
 - DL: A+
 - ZU: A
@@ -56,7 +55,6 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 - 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-14 · DL [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-14 · DL [[solana]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: closed:bsc
@@ -79,8 +77,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-26T03:55:49.610473Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
+_Live from the NightWatch Knowledge Graph · 2026-12-27T03:55:56.132453Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

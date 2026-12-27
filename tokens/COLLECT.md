@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0x4b3d30992f003c8167699735f5ab2831b2a087d3" }
 exchanges: [BGET, MEXC]
 transfer: partial
-updated: 2026-12-26T03:54:33.189283Z
+updated: 2026-12-27T03:54:44.222912Z
 source: nightwatch-kg
 ---
 
@@ -32,12 +32,12 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-26 · WV [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[bep20]] withdraw → open · [[event/dw-resume]]
 - 2026-10-02 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-10-02 · WV [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-10-02 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-09-28 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: open:bsc
@@ -63,7 +63,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-26T03:54:33.189283Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-27T03:54:44.222912Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

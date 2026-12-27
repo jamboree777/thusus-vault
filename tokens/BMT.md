@@ -10,8 +10,7 @@ contracts:
   - { chain: solana, address: "fqgtfugbdpfn7pz6ndprzpvldbrpgxxesi4gvu3verhy" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, UPBT]
 transfer: open
-lifecycle: suspended
-updated: 2026-12-26T03:53:17.973937Z
+updated: 2026-12-27T03:53:15.405214Z
 source: nightwatch-kg
 ---
 
@@ -31,7 +30,7 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - SU: A+
 - QK: A+
 - VQ: A+
-- YZ: A-
+- YZ: B+
 - VK: B+
 - ZU: A+
 
@@ -54,7 +53,6 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - 2026-12-14 · GN [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · GN [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-14 · YZ [[bep20]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: open:bsc,solana
@@ -76,8 +74,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-26T03:53:17.973937Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
+_Live from the NightWatch Knowledge Graph · 2026-12-27T03:53:15.405214Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

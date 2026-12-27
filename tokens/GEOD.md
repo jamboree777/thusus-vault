@@ -9,7 +9,7 @@ contracts:
   - { chain: polygon-pos, address: "0xac0f66379a6d7801d7726d5a943356a172549adb" }
 exchanges: [BTHM, CB, GATE, MEXC, UPBT]
 transfer: open
-updated: 2026-12-26T03:57:15.328437Z
+updated: 2026-12-27T03:57:23.329197Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +27,7 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is open on at least o
 - XD: A+
 - VQ: A-
 - VK: A-
-- ZU: A
+- ZU: A+
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -37,12 +37,12 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is open on at least o
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-26 · VQ [[polygon]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-26 · VQ [[polygon]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-23 · VK [[polygon]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-22 · VK [[polygon]] withdraw → open · [[event/dw-resume]]
 - 2026-12-22 · VK [[polygon]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-22 · VK [[polygon]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-14 · VK [[polygon]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · VK [[polygon]] deposit → open · [[event/dw-resume]]
 
 ## Transfer map
 - SU: open:solana
@@ -67,7 +67,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-26T03:57:15.328437Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-27T03:57:23.329197Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

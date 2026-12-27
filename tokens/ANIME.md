@@ -11,7 +11,7 @@ contracts:
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
 lifecycle: suspended
-updated: 2026-12-26T03:51:50.277324Z
+updated: 2026-12-27T03:51:45.726514Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 ## Grade by exchange
 - GN: A+
 - WV: A
-- SU: A+
+- SU: A
 - QK: A+
 - VQ: A
 - YZ: A+
@@ -50,19 +50,19 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-26 · QK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-14 · ZU [[arbitrum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · ZU [[arbitrum]] deposit → open · [[event/dw-resume]]
 - 2026-12-14 · ZU [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-14 · ZU [[arbitrum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-09 · QK [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-12-07 · DL [[arbone]] deposit → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone,ethereum
 - WV: open:arbitrum,arbone,ethereum
 - SU: open:arbitrum
-- QK: open:arbone,ethereum
+- QK: open:arbone | closed:ethereum
 - VQ: open:arbevm,arbone,ethereum
 - ST: open:arbianime
 - YZ: open:arbitrum,ethereum
@@ -80,7 +80,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-26T03:51:50.277324Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-27T03:51:45.726514Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
