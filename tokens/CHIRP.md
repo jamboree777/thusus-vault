@@ -2,29 +2,29 @@
 token: CHIRP
 type: token
 tier: free
-nw_grade: D
+nw_grade: A+
 nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: sui, address: "0x1ef4c0b20340b8c6a59438204467ca71e1e7cbe918526f9c2c6c5444517cd5ca::chirp::chirp" }
 exchanges: [GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-27T03:54:36.364670Z
+updated: 2026-12-28T03:53:43.202140Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CHIRP · NW Grade **D**
+# CHIRP · NW Grade **A+**
 
-Sui-network token; NW grade D liquidity; transfer is partial (some venues frozen).
+Sui-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[sui]] `0x1ef4c0…hirp` (verified_same)
 - Listed on: VQ, YZ, VK
 
 ## Grade by exchange
-- VQ: D
-- YZ: F
+- VQ: A+
+- YZ: D
 - VK: F
 
 ## Deposit / Withdrawal
@@ -61,7 +61,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-27T03:54:36.364670Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-28T03:53:43.202140Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

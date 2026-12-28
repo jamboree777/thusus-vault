@@ -2,31 +2,31 @@
 token: BOB
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: C+
+nw_grade: A
+nw_grade_worst: D-
 identity: partial
 contracts:
   - { chain: ethereum, address: "0xc9746f73cc33a36c2cd55b8aefd732586946cedd" }
 exchanges: [BTHM, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-27T03:53:17.609818Z
+updated: 2026-12-28T03:52:36.116318Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BOB · NW Grade **A+**
+# BOB · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0xc9746f…cedd` (partial)
 - Listed on: SU, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A+
+- SU: A-
 - VQ: B+
 - YZ: A
-- VK: C+
+- VK: D-
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -49,7 +49,6 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - YZ: open:bob,gobob
 - VK: open:ethereum | closed:bob,bsc,none
 - CJ: open:bsc
-- Recently reopened (48h): VK
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -60,7 +59,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-27T03:53:17.609818Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-28T03:52:36.116318Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

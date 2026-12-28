@@ -9,7 +9,7 @@ contracts:
   - { chain: solana, address: "dog1viwbb2vwdper5frj4yfg6gq6xuyfohue9txn65u" }
 exchanges: [BGET, GATE, MEXC]
 transfer: partial
-updated: 2026-12-27T03:55:54.163978Z
+updated: 2026-12-28T03:55:02.322111Z
 source: nightwatch-kg
 ---
 
@@ -61,7 +61,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-27T03:55:54.163978Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-28T03:55:02.322111Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

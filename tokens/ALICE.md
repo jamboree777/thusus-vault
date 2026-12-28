@@ -3,13 +3,13 @@ token: ALICE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xac51066d7bec65dc4589368da368b212745d63e8" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-27T03:51:34.692342Z
+updated: 2026-12-28T03:50:53.078513Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - SU: A
 - XD: A+
 - VQ: B
-- YZ: B+
+- YZ: C
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -70,7 +70,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-27T03:51:34.692342Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-28T03:50:53.078513Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

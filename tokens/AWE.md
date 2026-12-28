@@ -9,7 +9,7 @@ contracts:
   - { chain: base, address: "0x1b4617734c43f6159f3a70b7e06d883647512778" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-27T03:52:24.166937Z
+updated: 2026-12-28T03:51:42.966695Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Base-network token; NW grade A+ liquidity; transfer is open on at least one venu
 - SU: A+
 - XD: A+
 - VQ: A+
-- YZ: B+
+- YZ: A
 - VK: B+
 - ZU: A
 
@@ -80,7 +80,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-27T03:52:24.166937Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-28T03:51:42.966695Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -2,21 +2,21 @@
 token: CHECK
 type: token
 tier: free
-nw_grade: A
-nw_grade_worst: B-
+nw_grade: A-
+nw_grade_worst: C-
 identity: partial
 contracts:
   - { chain: ethereum, address: "0x9126236476efba9ad8ab77855c60eb5bf37586eb" }
 exchanges: [BTHM, CB, GATE, MEXC]
 transfer: open
-updated: 2026-12-27T03:54:29.812879Z
+updated: 2026-12-28T03:53:35.914768Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CHECK · NW Grade **A**
+# CHECK · NW Grade **A-**
 
-Ethereum-network token; NW grade A liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A- liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0x912623…86eb` (partial)
@@ -25,8 +25,8 @@ Ethereum-network token; NW grade A liquidity; transfer is open on at least one v
 ## Grade by exchange
 - SU: A-
 - XD: B-
-- VQ: A
-- VK: B+
+- VQ: A-
+- VK: C-
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-27T03:54:29.812879Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-28T03:53:35.914768Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
