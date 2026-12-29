@@ -3,13 +3,13 @@ token: ACS
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: C
+nw_grade_worst: B-
 identity: verified_same
 contracts:
   - { chain: solana, address: "5maydfq5yxtudahtfyumbuhzjgabas9tbeyeqyahds5y" }
 exchanges: [BTHM, BYBT, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-28T03:50:30.629931Z
+updated: 2026-12-29T03:50:44.481367Z
 source: nightwatch-kg
 ---
 
@@ -23,10 +23,10 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - Listed on: SU, QK, XD, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A
+- SU: A+
 - QK: A+
 - XD: A+
-- VQ: C
+- VQ: B-
 - YZ: A
 - VK: B
 
@@ -74,7 +74,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-28T03:50:30.629931Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-29T03:50:44.481367Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

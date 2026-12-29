@@ -9,7 +9,7 @@ contracts:
   - { chain: sui, address: "0x4c981f3ff786cdb9e514da897ab8a953647dae2ace9679e8358eec1e3e8871ac::dmc::dmc" }
 exchanges: [GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-28T03:54:54.193236Z
+updated: 2026-12-29T03:55:05.938980Z
 source: nightwatch-kg
 ---
 
@@ -23,7 +23,7 @@ Sui-network token; NW grade B+ liquidity; transfer is partial (some venues froze
 - Listed on: VQ, YZ, VK
 
 ## Grade by exchange
-- VQ: B+
+- VQ: B-
 - YZ: B+
 - VK: D+
 
@@ -65,7 +65,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-28T03:54:54.193236Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-29T03:55:05.938980Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

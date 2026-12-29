@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x4dc26fc5854e7648a064a4abd590bbe71724c277" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-28T03:51:03.980064Z
+updated: 2026-12-29T03:51:19.667488Z
 source: nightwatch-kg
 ---
 
@@ -30,10 +30,10 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 - SU: A+
 - QK: A+
 - VQ: A
-- YZ: A
+- YZ: B+
 - VK: B+
 - DL: A+
-- ZU: A+
+- ZU: A
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -79,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-28T03:51:03.980064Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-29T03:51:19.667488Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

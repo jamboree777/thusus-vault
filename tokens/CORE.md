@@ -3,13 +3,13 @@ token: CORE
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B-
+nw_grade_worst: A
 identity: native
 contracts:
   - { chain: core, address: "0x191e94fa59739e188dce837f7f6978d84727ad01" }
 exchanges: [BGET, BTHM, BYBT, GATE, MEXC, OKX]
 transfer: partial
-updated: 2026-12-28T03:54:04.275816Z
+updated: 2026-12-29T03:54:14.872238Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +27,7 @@ Core-network token; NW grade A+ liquidity; transfer is partial (some venues froz
 - SU: A
 - QK: A+
 - VQ: A+
-- VK: B-
+- VK: A
 - DL: A+
 
 ## Deposit / Withdrawal
@@ -65,7 +65,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-28T03:54:04.275816Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-29T03:54:14.872238Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

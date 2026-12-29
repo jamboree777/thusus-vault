@@ -3,14 +3,14 @@ token: COMP
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xc00e94cb662c3520282e6f5717214004a7f26888" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, GPX, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-28T03:53:54.058370Z
+updated: 2026-12-29T03:54:05.996539Z
 source: nightwatch-kg
 ---
 
@@ -31,8 +31,8 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - XD: A+
 - VQ: A
 - [[hyperliquid-perp]]: A+
-- YZ: F
-- VK: A+
+- YZ: B+
+- VK: A
 - DL: A+
 - ZU: A+
 
@@ -85,7 +85,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-28T03:53:54.058370Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-29T03:54:05.996539Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

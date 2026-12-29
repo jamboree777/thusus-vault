@@ -3,13 +3,13 @@ token: FUEL
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D-
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x675b68aa4d9c2d3bb3f0397048e62e6b7192079c" }
 exchanges: [BGET, BYBT, GATE, KUCN, MEXC]
 transfer: blocked
-updated: 2026-12-28T03:56:20.692447Z
+updated: 2026-12-29T03:56:33.596495Z
 source: nightwatch-kg
 ---
 
@@ -26,8 +26,8 @@ Ethereum-network token; NW grade A+ liquidity; transfer is currently blocked (de
 - WV: B+
 - QK: A+
 - VQ: B
-- YZ: C+
-- VK: D-
+- YZ: D-
+- VK: F
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -37,12 +37,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is currently blocked (de
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-28 · YZ [[erc20]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-28 · VQ [[eth]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-28 · VQ [[eth]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-28 · WV [[erc20]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-25 · VK [[fuel]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-25 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-25 · YZ [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-25 · WV [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-25 · WV [[fuel]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-25 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: closed:ethereum,fuel
@@ -69,7 +69,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-28T03:56:20.692447Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-29T03:56:33.596495Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

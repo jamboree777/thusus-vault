@@ -2,21 +2,21 @@
 token: ANTFUN
 type: token
 tier: free
-nw_grade: A-
-nw_grade_worst: B+
+nw_grade: B+
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: solana, address: "cwz6bsdnjkdvtgkml6bgbjxxig6ceef12kvygqw14cmt" }
 exchanges: [GATE, KUCN]
 transfer: partial
-updated: 2026-12-28T03:51:06.325991Z
+updated: 2026-12-29T03:51:21.845180Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ANTFUN · NW Grade **A-**
+# ANTFUN · NW Grade **B+**
 
-Solana-network token; NW grade A- liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `cwz6bsdn…4cmt` (verified_same)
@@ -24,7 +24,7 @@ Solana-network token; NW grade A- liquidity; transfer is partial (some venues fr
 
 ## Grade by exchange
 - VQ: B+
-- YZ: A-
+- YZ: F
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -32,17 +32,18 @@ Solana-network token; NW grade A- liquidity; transfer is partial (some venues fr
 - VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2026-12-28 · VQ [[sol]] deposit → open · [[event/dw-resume]]
 - 2026-12-22 · VQ [[solana]] deposit → open · [[event/dw-resume]]
 - 2026-10-19 · VK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-10-18 · VK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-28 · VQ [[sol]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-28 · YZ [[sol]] deposit → closed · [[event/dw-freeze]]
-- 2026-09-21 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - VQ: open:solana
 - YZ: closed:solana
 - VK: closed:solana
+- Recently reopened (48h): VQ
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -60,7 +61,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-28T03:51:06.325991Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-29T03:51:21.845180Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
