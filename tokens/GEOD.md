@@ -3,13 +3,13 @@ token: GEOD
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: A-
+nw_grade_worst: B
 identity: partial
 contracts:
   - { chain: polygon-pos, address: "0xac0f66379a6d7801d7726d5a943356a172549adb" }
 exchanges: [BTHM, CB, GATE, MEXC, UPBT]
 transfer: partial
-updated: 2026-12-29T03:56:43.137836Z
+updated: 2026-12-30T03:56:44.647931Z
 source: nightwatch-kg
 ---
 
@@ -23,10 +23,10 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is partial (some venu
 - Listed on: SU, XD, VQ, VK, ZU
 
 ## Grade by exchange
-- SU: A-
+- SU: A
 - XD: A+
 - VQ: A-
-- VK: A-
+- VK: B
 - ZU: A
 
 ## Deposit / Withdrawal
@@ -37,17 +37,17 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is partial (some venu
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-29 · VQ [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-29 · VQ [[solana]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-28 · VQ [[matic]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-28 · VQ [[matic]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-26 · VQ [[polygon]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-26 · VQ [[polygon]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-23 · VK [[polygon]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-22 · VK [[polygon]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - SU: open:solana
 - XD: open:solana
-- VQ: closed:polygon
+- VQ: closed:polygon,solana
 - VK: open:solana | closed:polygon
 - ZU: open:solana
 - Suspended now: VQ
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-29T03:56:43.137836Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-30T03:56:44.647931Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

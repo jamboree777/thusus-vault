@@ -10,7 +10,7 @@ contracts:
 exchanges: [BTHM, CB, GATE, GPX, KUCN, MEXC, OKX, UPBT]
 transfer: partial
 lifecycle: suspended
-updated: 2026-12-29T03:54:30.103749Z
+updated: 2026-12-30T03:54:27.146824Z
 source: nightwatch-kg
 ---
 
@@ -44,12 +44,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-29 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-27 · DL [[cronos pos]] withdraw → open · [[event/dw-resume]]
 - 2026-12-27 · DL [[cronos pos]] deposit → open · [[event/dw-resume]]
 - 2026-12-26 · DL [[cronos pos]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-26 · DL [[cronos pos]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-16 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · VQ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
@@ -59,11 +59,10 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VQ: open:cro,ethereum
 - BU: closed:ethereum
 - YZ: open:ethereum,kcc
-- VK: open:crc20,cro,cronos,ethereum
+- VK: open:crc20,cro,cronos | closed:ethereum
 - DL: open:cronos,cronos pos
 - ZU: open:cro
 - Suspended now: BU
-- Recently reopened (48h): DL
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -83,7 +82,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-29T03:54:30.103749Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-30T03:54:27.146824Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
