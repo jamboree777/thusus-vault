@@ -3,14 +3,13 @@ token: ELP
 type: token
 tier: free
 nw_grade: B+
-nw_grade_worst: D+
+nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xbbcdc8eb044bf661eabfa07b93909a76ebdb1100" }
 exchanges: [GATE, KUCN]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:55:49.058765Z
+updated: 2026-12-31T03:55:35.617600Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +23,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: D+
+- VQ: D
 - YZ: B+
 
 ## Deposit / Withdrawal
@@ -36,7 +35,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 - 2026-09-28 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-07-12 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on YZ; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - VQ: open:ethereum
@@ -59,7 +58,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:55:49.058765Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:35.617600Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

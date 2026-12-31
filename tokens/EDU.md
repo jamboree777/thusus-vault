@@ -10,8 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x26aad156ba8efa501b32b42ffcdc8413f90e9c99" }
 exchanges: [BNCE, BTHM, GATE, GPX, KUCN, MEXC]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:55:42.431123Z
+updated: 2026-12-31T03:55:28.958586Z
 source: nightwatch-kg
 ---
 
@@ -27,7 +26,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is p
 
 ## Grade by exchange
 - GN: A+
-- SU: A
+- SU: A+
 - VQ: A
 - YZ: A
 - VK: B+
@@ -49,7 +48,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is p
 - 2026-12-08 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - GN: open:bsc
@@ -71,7 +70,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:55:42.431123Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:28.958586Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

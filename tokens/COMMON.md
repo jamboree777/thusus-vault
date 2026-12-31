@@ -9,8 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0xa43ca4e5abdf9917eade63c2837eeee321897dad" }
 exchanges: [GATE, KUCN, MEXC]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:54:04.192396Z
+updated: 2026-12-31T03:53:50.909499Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +23,7 @@ Binance-smart-chain-network token; NW grade C- liquidity; transfer is partial (s
 - Listed on: VQ, YZ, VK
 
 ## Grade by exchange
-- VQ: C-
+- VQ: D+
 - YZ: F
 - VK: C-
 
@@ -42,7 +41,7 @@ Binance-smart-chain-network token; NW grade C- liquidity; transfer is partial (s
 - 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
 - 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-06 · YZ [[base]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on YZ; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:base
@@ -70,7 +69,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:54:04.192396Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:53:50.909499Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

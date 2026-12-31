@@ -11,8 +11,7 @@ contracts:
   - { chain: ethereum, address: "0x6055dc6ff1077eebe5e6d2ba1a1f53d7ef8430de" }
 exchanges: [BTHM, BYBT, MEXC]
 transfer: blocked
-lifecycle: suspended
-updated: 2026-12-30T03:55:57.822622Z
+updated: 2026-12-31T03:55:44.736292Z
 source: nightwatch-kg
 ---
 
@@ -47,7 +46,7 @@ Binance-smart-chain/ethereum-network token; NW grade B+ liquidity; transfer is c
 - 2026-12-14 · YZ [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-09 · VQ [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on VK; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:eclipse
@@ -76,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:55:57.822622Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:44.736292Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,13 +3,13 @@ token: FUEL
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: F
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x675b68aa4d9c2d3bb3f0397048e62e6b7192079c" }
 exchanges: [BGET, BYBT, GATE, KUCN, MEXC]
 transfer: blocked
-updated: 2026-12-30T03:56:31.472101Z
+updated: 2026-12-31T03:56:22.447802Z
 source: nightwatch-kg
 ---
 
@@ -26,8 +26,8 @@ Ethereum-network token; NW grade A+ liquidity; transfer is currently blocked (de
 - WV: B+
 - QK: A+
 - VQ: B
-- YZ: C-
-- VK: F
+- YZ: D
+- VK: D-
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -69,7 +69,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:56:31.472101Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:56:22.447802Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

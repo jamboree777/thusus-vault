@@ -9,8 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xff20817765cb7f73d4bde2e66e067e58d11095c2" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:51:17.596493Z
+updated: 2026-12-31T03:50:56.776787Z
 source: nightwatch-kg
 ---
 
@@ -50,7 +49,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - 2026-11-06 · GN [[ethereum]] deposit → open · [[event/dw-resume]]
 - 2026-11-06 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-06 · GN [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on WV; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - GN: open:ethereum
@@ -72,7 +71,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:51:17.596493Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:50:56.776787Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

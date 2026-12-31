@@ -9,8 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xf629cbd94d3791c9250152bd8dfbdf380e2a3b9c" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:55:53.362919Z
+updated: 2026-12-31T03:55:39.878201Z
 source: nightwatch-kg
 ---
 
@@ -30,14 +29,14 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - QK: A+
 - VQ: A+
 - YZ: A
-- VK: A+
-- DL: A
+- VK: A
+- DL: A+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
 - WV: deposit ✅ / withdraw ✅
 - SU: deposit ✅ / withdraw ✅
-- QK: deposit ✅ / withdraw ✅
+- QK: deposit ✅ / withdraw ❌
 - XD: deposit ❌ / withdraw ❌
 - VQ: deposit ✅ / withdraw ✅
 - BU: deposit ❌ / withdraw ❌
@@ -49,19 +48,19 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · QK [[enjin]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-26 · GN [[enj]] withdraw → open · [[event/dw-resume]]
 - 2026-12-21 · GN [[enj]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-15 · GN [[enj]] withdraw → open · [[event/dw-resume]]
 - 2026-12-11 · GN [[enj]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-27 · GN [[enj]] withdraw → open · [[event/dw-resume]]
-- 2026-11-27 · GN [[enj]] deposit → open · [[event/dw-resume]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - GN: open:enj | closed:ethereum
 - WV: open:enj
 - SU: open:enj
-- QK: open:enjin | closed:ethereum
+- QK: closed:enjin,ethereum
 - XD: closed:ethereum
 - VQ: open:enj | closed:ethereum
 - BU: closed:ethereum
@@ -82,7 +81,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:55:53.362919Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:39.878201Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

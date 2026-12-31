@@ -8,7 +8,7 @@ identity: partial
 exchanges: [BTHM]
 transfer: blocked
 lifecycle: suspended
-updated: 2026-12-30T03:56:17.932393Z
+updated: 2026-12-31T03:56:11.363450Z
 source: nightwatch-kg
 ---
 
@@ -39,7 +39,7 @@ NW grade A- liquidity; transfer is currently blocked (deposit/withdrawal frozen 
 - 2026-09-28 · VK [[avaxc]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[avaxc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-24 · WV [[avaxc-chain]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- Lifecycle: trading **suspended** on every venue we read · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:avaxc-chain
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:56:17.932393Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:56:11.363450Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

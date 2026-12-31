@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xddb3422497e61e13543bea06989c0789117555c5" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-30T03:54:17.801043Z
+updated: 2026-12-31T03:54:11.151981Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - SU: A+
 - XD: A+
 - VQ: C
-- YZ: B
+- YZ: B+
 - VK: A-
 
 ## Deposit / Withdrawal
@@ -43,12 +43,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-30 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-05 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-05 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-30 · YZ [[erc20]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-27 · YZ [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-11-27 · VK [[coti]] withdraw → open · [[event/dw-resume]]
-- 2026-11-27 · VK [[coti]] deposit → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:bsc,ethereum
@@ -58,7 +58,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VQ: open:coti,ethereum
 - ST: open:erc20coti
 - YZ: open:coti,cotievm | closed:ethereum
-- VK: open:coti,ethereum | closed:bsc
+- VK: open:coti | closed:bsc,ethereum
 - CJ: open:ethereum
 
 ## Backers & Project
@@ -70,7 +70,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:54:17.801043Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:54:11.151981Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

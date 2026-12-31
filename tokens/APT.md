@@ -9,8 +9,7 @@ contracts:
   - { chain: aptos, address: "0x1::aptos_coin::aptoscoin" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, GPX, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:51:24.024511Z
+updated: 2026-12-31T03:51:03.359270Z
 source: nightwatch-kg
 ---
 
@@ -58,7 +57,7 @@ Aptos-network token; NW grade A+ liquidity; transfer is partial (some venues fro
 - 2026-12-23 · VK [[aptos]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-23 · GN [[aptos]] withdraw → open · [[event/dw-resume]]
 - 2026-12-23 · GN [[aptos]] deposit → open · [[event/dw-resume]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - GN: open:aptos
@@ -85,7 +84,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:51:24.024511Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:51:03.359270Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

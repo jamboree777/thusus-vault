@@ -3,14 +3,14 @@ token: DOOD
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: D-
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9" }
   - { chain: solana, address: "dvjbesdca43oqcw2h3hw1ct7n3x5vrcr3qrvtuhnxvgv" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-30T03:55:13.504061Z
+updated: 2026-12-31T03:55:03.636437Z
 source: nightwatch-kg
 ---
 
@@ -30,7 +30,7 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 - QK: A+
 - XD: A+
 - VQ: A
-- YZ: B+
+- YZ: D-
 - VK: A+
 - DL: A+
 - ZU: A
@@ -78,7 +78,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:55:13.504061Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:03.636437Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

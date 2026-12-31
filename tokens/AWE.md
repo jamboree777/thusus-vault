@@ -9,8 +9,7 @@ contracts:
   - { chain: base, address: "0x1b4617734c43f6159f3a70b7e06d883647512778" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN, MEXC, UPBT]
 transfer: open
-lifecycle: suspended
-updated: 2026-12-30T03:51:57.483228Z
+updated: 2026-12-31T03:51:37.626767Z
 source: nightwatch-kg
 ---
 
@@ -28,10 +27,10 @@ Base-network token; NW grade A+ liquidity; transfer is open on at least one venu
 - WV: A
 - SU: A+
 - XD: A+
-- VQ: A+
+- VQ: A
 - YZ: B+
 - VK: B+
-- ZU: A
+- ZU: A+
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -52,7 +51,6 @@ Base-network token; NW grade A+ liquidity; transfer is open on at least one venu
 - 2026-12-14 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-08 · GN [[base]] withdraw → open · [[event/dw-resume]]
 - 2026-12-08 · GN [[base]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
 
 ## Transfer map
 - GN: open:base
@@ -81,8 +79,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:51:57.483228Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:51:37.626767Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

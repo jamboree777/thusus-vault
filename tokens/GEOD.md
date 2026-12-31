@@ -3,13 +3,13 @@ token: GEOD
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: A-
 identity: partial
 contracts:
   - { chain: polygon-pos, address: "0xac0f66379a6d7801d7726d5a943356a172549adb" }
 exchanges: [BTHM, CB, GATE, MEXC, UPBT]
 transfer: partial
-updated: 2026-12-30T03:56:44.647931Z
+updated: 2026-12-31T03:56:31.330541Z
 source: nightwatch-kg
 ---
 
@@ -26,7 +26,7 @@ Polygon-pos-network token; NW grade A+ liquidity; transfer is partial (some venu
 - SU: A
 - XD: A+
 - VQ: A-
-- VK: B
+- VK: A+
 - ZU: A
 
 ## Deposit / Withdrawal
@@ -68,7 +68,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:56:44.647931Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:56:31.330541Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

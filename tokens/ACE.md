@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0xc27a719105a987b4c34116223cae8bd8f4b5def4" }
 exchanges: [BNCE, BGET, BTHM, GATE, hyperliquid-perp, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-30T03:50:41.882808Z
+updated: 2026-12-31T03:50:21.396537Z
 source: nightwatch-kg
 ---
 
@@ -25,7 +25,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 ## Grade by exchange
 - GN: A+
 - WV: D+
-- SU: A+
+- SU: A
 - VQ: A+
 - [[hyperliquid-perp]]: A
 - YZ: B+
@@ -75,7 +75,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:50:41.882808Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:50:21.396537Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

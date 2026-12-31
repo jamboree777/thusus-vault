@@ -9,8 +9,7 @@ contracts:
   - { chain: base, address: "0x29cc30f9d113b356ce408667aa6433589cecbdca" }
 exchanges: [BTHM, BYBT, CB, GPX, MEXC, UPBT]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:55:51.464431Z
+updated: 2026-12-31T03:55:37.728429Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +27,7 @@ Base-network token; NW grade A+ liquidity; transfer is partial (some venues froz
 - QK: A+
 - XD: A+
 - VK: B+
-- ZU: B+
+- ZU: A
 
 ## Deposit / Withdrawal
 - SU: deposit ✅ / withdraw ✅
@@ -49,7 +48,7 @@ Base-network token; NW grade A+ liquidity; transfer is partial (some venues froz
 - 2026-12-14 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-07 · YZ [[base]] withdraw → open · [[event/dw-resume]]
 - 2026-12-07 · YZ [[base]] deposit → open · [[event/dw-resume]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - SU: open:base
@@ -71,16 +70,9 @@ _Not yet in the KG. Contribute verified backers/team/official links → see /kg 
 Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Price), grade-change alerts, and bulk access require an API key.
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
-## Thusus shadow-fund track record
-1 shadow trade · realized net **+0.56 USD** · win rate 100% (1 settled)
-
-- 2026-11-30 · carry-A · SU→QK · +0.56 USD
-
-_Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
-
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:55:51.464431Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:37.728429Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,8 +9,7 @@ contracts:
   - { chain: blast, address: "0xb1a5700fa2358173fe465e6ea4ff52e36e88e2ad" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, UPBT]
 transfer: partial
-lifecycle: suspended
-updated: 2026-12-30T03:52:39.836739Z
+updated: 2026-12-31T03:52:19.379411Z
 source: nightwatch-kg
 ---
 
@@ -51,7 +50,7 @@ Blast-network token; NW grade A liquidity; transfer is partial (some venues froz
 - 2026-10-26 · WV [[erc20]] withdraw → open · [[event/dw-resume]]
 - 2026-10-26 · VQ [[eth]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-26 · YZ [[blast]] withdraw → closed · [[event/dw-freeze]]
-- Lifecycle: trading **suspended** · [[event/suspension]]
+- No live market on QK, YZ; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - WV: closed:blast,ethereum
@@ -79,7 +78,7 @@ _Sourced contributions from the vault claim intake. [verified] passed review; [c
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-30T03:52:39.836739Z_
+_Live from the NightWatch Knowledge Graph · 2026-12-31T03:52:19.379411Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
