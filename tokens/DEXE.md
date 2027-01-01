@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xde4ee8057785a7e8e800db58f9784845a5c2cbd6" }
 exchanges: [BNCE, BTHM, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-31T03:54:48.692488Z
+updated: 2027-01-01T03:56:46.248416Z
 source: nightwatch-kg
 ---
 
@@ -38,12 +38,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[ethereum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-11-25 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-09 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-09 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:bsc,ethereum
@@ -52,6 +52,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ST: closed:dexe
 - YZ: open:bsc,ethereum
 - VK: open:ethereum
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -71,7 +72,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:54:48.692488Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:56:46.248416Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

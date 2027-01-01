@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0x0c69199c1562233640e0db5ce2c399a88eb507c7" }
 exchanges: [BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-31T03:54:33.318796Z
+updated: 2027-01-01T03:56:29.997664Z
 source: nightwatch-kg
 ---
 
@@ -26,7 +26,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - WV: A
 - SU: A+
 - VQ: A
-- YZ: B+
+- YZ: B-
 - VK: D-
 
 ## Deposit / Withdrawal
@@ -38,12 +38,12 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-20 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-12-20 · WV [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-14 · ZU [[base]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[base]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-14 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[bsc]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: open:bsc
@@ -52,6 +52,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - YZ: open:bsc
 - VK: open:bsc
 - ZU: open:base
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -70,7 +71,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:54:33.318796Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:56:29.997664Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

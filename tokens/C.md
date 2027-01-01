@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0xc32cc70741c3a8433dcbcb5ade071c299b55ffc8" }
 exchanges: [BNCE, BGET, BTHM, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-31T03:53:15.081022Z
+updated: 2027-01-01T03:54:51.593314Z
 source: nightwatch-kg
 ---
 
@@ -40,12 +40,12 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-05 · VK [[base]] deposit → open · [[event/dw-resume]]
 - 2026-12-05 · VK [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[base]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[base]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:base,bsc
@@ -55,6 +55,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is open on at
 - YZ: open:base
 - VK: open:base
 - CJ: open:base
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -65,7 +66,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:53:15.081022Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:54:51.593314Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

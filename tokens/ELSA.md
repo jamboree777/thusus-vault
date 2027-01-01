@@ -9,7 +9,7 @@ contracts:
   - { chain: base, address: "0x29cc30f9d113b356ce408667aa6433589cecbdca" }
 exchanges: [BTHM, BYBT, CB, GPX, MEXC, UPBT]
 transfer: partial
-updated: 2026-12-31T03:55:37.728429Z
+updated: 2027-01-01T03:57:34.419284Z
 source: nightwatch-kg
 ---
 
@@ -42,12 +42,12 @@ Base-network token; NW grade A+ liquidity; transfer is partial (some venues froz
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-14 · ZU [[base]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[base]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-14 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-07 · YZ [[base]] withdraw → open · [[event/dw-resume]]
-- 2026-12-07 · YZ [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
 - No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
@@ -62,6 +62,7 @@ Base-network token; NW grade A+ liquidity; transfer is partial (some venues froz
 - CJ: open:base
 - ZU: open:base
 - Suspended now: BU
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -72,7 +73,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:37.728429Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:57:34.419284Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

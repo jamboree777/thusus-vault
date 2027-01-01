@@ -3,13 +3,13 @@ token: COQ
 type: token
 tier: free
 nw_grade: B+
-nw_grade_worst: D-
+nw_grade_worst: C
 identity: partial
 contracts:
   - { chain: avalanche, address: "0x420fca0121dc28039145009570975747295f2329" }
 exchanges: [GATE, KUCN]
 transfer: partial
-updated: 2026-12-31T03:53:59.095598Z
+updated: 2027-01-01T03:55:35.800807Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Avalanche-network token; NW grade B+ liquidity; transfer is partial (some venues
 
 ## Grade by exchange
 - VQ: B+
-- YZ: D-
+- YZ: C
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:53:59.095598Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:55:35.800807Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

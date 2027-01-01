@@ -2,31 +2,31 @@
 token: GHX
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: B-
+nw_grade: A
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x728f30fa2f100742c7949d1961804fa8e0b1387d" }
 exchanges: [BTHM, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-31T03:56:33.762893Z
+updated: 2027-01-01T03:58:37.979177Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# GHX · NW Grade **A+**
+# GHX · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x728f30…387d` (verified_same)
 - Listed on: SU, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A+
-- VQ: B-
+- SU: A
+- VQ: C-
 - YZ: A
-- VK: B
+- VK: B-
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -36,12 +36,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[ethereum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-10-05 · WV [[erc20]] withdraw → open · [[event/dw-resume]]
 - 2026-10-02 · WV [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-09-30 · SU [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-09-30 · SU [[ethereum]] deposit → open · [[event/dw-resume]]
-- 2026-09-30 · SU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-09-30 · SU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: closed:ethereum
@@ -49,6 +49,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VQ: open:ethereum
 - YZ: open:ethereum
 - VK: open:ethereum
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -59,7 +60,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:56:33.762893Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:58:37.979177Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

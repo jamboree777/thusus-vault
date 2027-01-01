@@ -10,7 +10,7 @@ contracts:
   - { chain: polygon-pos, address: "0x4f7cc8ef14f3dc76ee2fb60028749e1b61cea162" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, hyperliquid-xyz, KUCN, MEXC]
 transfer: open
-updated: 2026-12-31T03:51:54.537228Z
+updated: 2027-01-01T03:53:33.702830Z
 source: nightwatch-kg
 ---
 
@@ -27,8 +27,8 @@ Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is open on a
 ## Grade by exchange
 - GN: A+
 - WV: B+
-- SU: A
-- QK: A+
+- SU: A+
+- QK: A
 - VQ: A
 - [[hyperliquid-xyz]]: A+
 - YZ: B+
@@ -45,12 +45,12 @@ Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is open on a
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[bsc]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-08 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-12-08 · SU [[bsc]] deposit → open · [[event/dw-resume]]
-- 2026-12-08 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-08 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-07 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-12-07 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:bsc | closed:bb
@@ -61,6 +61,7 @@ Ethereum/polygon-pos-network token; NW grade A+ liquidity; transfer is open on a
 - ST: open:bb
 - YZ: open:bsc | closed:bb,bouncebit
 - VK: open:bsc | closed:bouncebit
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -78,7 +79,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:51:54.537228Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:53:33.702830Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

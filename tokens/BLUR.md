@@ -3,13 +3,13 @@ token: BLUR
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B-
+nw_grade_worst: D+
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x5283d291dbcf85356a21ba090e6db59121208b44" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-31T03:52:26.424053Z
+updated: 2027-01-01T03:54:07.327637Z
 source: nightwatch-kg
 ---
 
@@ -28,9 +28,9 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - SU: B+
 - QK: A
 - XD: A+
-- VQ: A
+- VQ: A+
 - [[hyperliquid-perp]]: A+
-- YZ: A-
+- YZ: D+
 - VK: A
 - DL: A+
 - ZU: A
@@ -80,7 +80,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:52:26.424053Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:54:07.327637Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x92d6c1e31e14520e676a687f0a93788b716beff5" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX]
 transfer: open
-updated: 2026-12-31T03:55:20.027961Z
+updated: 2027-01-01T03:57:11.869079Z
 source: nightwatch-kg
 ---
 
@@ -47,12 +47,12 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is open on at lea
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[dydx]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[dydx]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[dydx]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[dydx]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-24 · DL [[dydx]] withdraw → open · [[event/dw-resume]]
 - 2026-12-24 · DL [[dydx]] deposit → open · [[event/dw-resume]]
-- 2026-12-23 · DL [[dydx]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-23 · DL [[dydx]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-22 · GN [[dydx]] withdraw → open · [[event/dw-resume]]
-- 2026-12-22 · GN [[dydx]] deposit → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:dydx
@@ -65,6 +65,7 @@ Cosmos/ethereum-network token; NW grade A+ liquidity; transfer is open on at lea
 - VK: open:dydx
 - DL: open:dydx
 - CJ: open:dydx
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -75,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:20.027961Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:57:11.869079Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

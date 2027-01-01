@@ -10,7 +10,7 @@ contracts:
   - { chain: solana, address: "fqgtfugbdpfn7pz6ndprzpvldbrpgxxesi4gvu3verhy" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, UPBT]
 transfer: open
-updated: 2026-12-31T03:52:28.737882Z
+updated: 2027-01-01T03:54:09.522646Z
 source: nightwatch-kg
 ---
 
@@ -30,9 +30,9 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - SU: A+
 - QK: A+
 - VQ: A+
-- YZ: A
+- YZ: B+
 - VK: B+
-- ZU: A+
+- ZU: A-
 
 ## Deposit / Withdrawal
 - GN: deposit ✅ / withdraw ✅
@@ -47,12 +47,12 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-28 · YZ [[bep20]] withdraw → open · [[event/dw-resume]]
-- 2026-12-22 · YZ [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-14 · GN [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · GN [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[solana]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:bsc,solana
@@ -65,6 +65,7 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is ope
 - VK: open:bsc,solana
 - CJ: open:solana
 - ZU: open:solana
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -75,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:52:28.737882Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:54:09.522646Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

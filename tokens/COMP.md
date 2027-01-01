@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xc00e94cb662c3520282e6f5717214004a7f26888" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, GPX, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-31T03:53:53.060405Z
+updated: 2027-01-01T03:55:31.598338Z
 source: nightwatch-kg
 ---
 
@@ -51,12 +51,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-05 · GN [[ethereum]] deposit → open · [[event/dw-resume]]
-- 2026-12-05 · GN [[bsc]] deposit → open · [[event/dw-resume]]
-- 2026-12-05 · VQ [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-12-05 · VQ [[ethereum]] deposit → open · [[event/dw-resume]]
-- 2026-12-05 · GN [[ethereum]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-05 · GN [[bsc]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[ethereum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[ethereum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
@@ -74,6 +74,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - CJ: open:ethereum
 - ZU: open:ethereum
 - Suspended now: BU
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -84,7 +85,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:53:53.060405Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:55:31.598338Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

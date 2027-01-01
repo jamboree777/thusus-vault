@@ -3,13 +3,13 @@ token: CAT
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: F
 identity: partial
 contracts:
   - { chain: binance-smart-chain, address: "0x6894cde390a3f51155ea41ed24a33a4827d3063d" }
 exchanges: [BYBT, GATE, hyperliquid, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-31T03:53:28.321583Z
+updated: 2027-01-01T03:55:05.015190Z
 source: nightwatch-kg
 ---
 
@@ -25,10 +25,10 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 ## Grade by exchange
 - QK: A+
 - VQ: A
-- [[hyperliquid]]: B+
-- YZ: B+
+- [[hyperliquid]]: C
+- YZ: F
 - VK: A-
-- DL: A+
+- DL: A
 
 ## Deposit / Withdrawal
 - QK: deposit ✅ / withdraw ✅
@@ -44,7 +44,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - 2026-10-13 · DL [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-28 · VK [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- No live market on VQ, [[hyperliquid]]; it trades on the other venues · [[event/suspension]]
+- No live market on VQ; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - QK: open:bsc
@@ -70,7 +70,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:53:28.321583Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:55:05.015190Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

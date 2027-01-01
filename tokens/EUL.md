@@ -3,13 +3,13 @@ token: EUL
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B
+nw_grade_worst: B-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xd9fcd98c322942075a5c3860693e9f4f03aae07b" }
 exchanges: [BNCE, BTHM, CB, GATE, KUCN, MEXC, UPBT]
 transfer: partial
-updated: 2026-12-31T03:55:53.224480Z
+updated: 2027-01-01T03:57:51.427833Z
 source: nightwatch-kg
 ---
 
@@ -24,10 +24,10 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - GN: A+
-- SU: A+
+- SU: A
 - XD: A+
 - VQ: A+
-- YZ: B
+- YZ: B-
 - VK: B+
 - ZU: A+
 
@@ -44,12 +44,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-26 · GN [[arbone]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-26 · GN [[arbitrum]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-26 · GN [[base]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-26 · GN [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-26 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-26 · GN [[bsc]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[ethereum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[ethereum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:ethereum | closed:arbitrum,arbone,base,bsc
@@ -62,6 +62,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VK: closed:ethereum
 - CJ: open:ethereum
 - ZU: open:ethereum
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -72,7 +73,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:53.224480Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:57:51.427833Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

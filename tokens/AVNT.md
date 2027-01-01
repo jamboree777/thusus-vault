@@ -9,7 +9,7 @@ contracts:
   - { chain: base, address: "0x696f9436b67233384889472cd7cd58a6fb5df4f1" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-31T03:51:35.833013Z
+updated: 2027-01-01T03:53:16.138228Z
 source: nightwatch-kg
 ---
 
@@ -49,12 +49,12 @@ Base-network token; NW grade A+ liquidity; transfer is open on at least one venu
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-14 · ZU [[base]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[base]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-14 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-07 · YZ [[base]] withdraw → open · [[event/dw-resume]]
-- 2026-12-07 · YZ [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[base]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[base]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:base
@@ -69,6 +69,7 @@ Base-network token; NW grade A+ liquidity; transfer is open on at least one venu
 - DL: open:base
 - CJ: open:base
 - ZU: open:base
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -79,7 +80,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:51:35.833013Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:53:16.138228Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -3,14 +3,14 @@ token: EDU
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: B+
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0xbdeae1ca48894a1759a8374d63925f21f2ee2639" }
   - { chain: ethereum, address: "0x26aad156ba8efa501b32b42ffcdc8413f90e9c99" }
 exchanges: [BNCE, BTHM, GATE, GPX, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-31T03:55:28.958586Z
+updated: 2027-01-01T03:57:20.700823Z
 source: nightwatch-kg
 ---
 
@@ -28,7 +28,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is p
 - GN: A+
 - SU: A+
 - VQ: A
-- YZ: A
+- YZ: C-
 - VK: B+
 
 ## Deposit / Withdrawal
@@ -42,12 +42,12 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is p
 - CJ: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[bsc]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-08 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-12-08 · SU [[bsc]] deposit → open · [[event/dw-resume]]
-- 2026-12-08 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-08 · SU [[bsc]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-25 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
-- 2026-11-25 · GN [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
@@ -60,6 +60,7 @@ Binance-smart-chain/ethereum-network token; NW grade A+ liquidity; transfer is p
 - VK: open:bsc
 - CJ: open:bsc
 - Suspended now: BU
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -70,7 +71,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:28.958586Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:57:20.700823Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

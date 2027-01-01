@@ -3,14 +3,14 @@ token: DOOD
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: D-
+nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: binance-smart-chain, address: "0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9" }
   - { chain: solana, address: "dvjbesdca43oqcw2h3hw1ct7n3x5vrcr3qrvtuhnxvgv" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2026-12-31T03:55:03.636437Z
+updated: 2027-01-01T03:56:57.947442Z
 source: nightwatch-kg
 ---
 
@@ -30,7 +30,7 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 - QK: A+
 - XD: A+
 - VQ: A
-- YZ: D-
+- YZ: C-
 - VK: A+
 - DL: A+
 - ZU: A
@@ -49,12 +49,12 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · DL [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · DL [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
-- 2026-12-14 · DL [[solana]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-14 · DL [[solana]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[solana]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: closed:bsc
@@ -68,6 +68,7 @@ Binance-smart-chain/solana-network token; NW grade A+ liquidity; transfer is par
 - DL: open:solana
 - CJ: open:solana
 - ZU: open:solana
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -78,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:03.636437Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:56:57.947442Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

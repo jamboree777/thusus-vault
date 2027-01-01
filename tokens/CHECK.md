@@ -2,29 +2,29 @@
 token: CHECK
 type: token
 tier: free
-nw_grade: A-
+nw_grade: A+
 nw_grade_worst: C-
 identity: partial
 contracts:
   - { chain: ethereum, address: "0x9126236476efba9ad8ab77855c60eb5bf37586eb" }
 exchanges: [BTHM, CB, GATE, MEXC]
 transfer: open
-updated: 2026-12-31T03:53:37.739417Z
+updated: 2027-01-01T03:55:15.864024Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CHECK · NW Grade **A-**
+# CHECK · NW Grade **A+**
 
-Ethereum-network token; NW grade A- liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0x912623…86eb` (partial)
 - Listed on: SU, XD, VQ, VK
 
 ## Grade by exchange
-- SU: A-
-- XD: A-
+- SU: B+
+- XD: A+
 - VQ: B+
 - VK: C-
 
@@ -36,12 +36,12 @@ Ethereum-network token; NW grade A- liquidity; transfer is open on at least one 
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[base]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[base]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[base]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-05 · VK [[base]] deposit → open · [[event/dw-resume]]
 - 2026-12-05 · VK [[base]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-06 · SU [[base]] withdraw → open · [[event/dw-resume]]
-- 2026-11-06 · SU [[base]] deposit → open · [[event/dw-resume]]
-- 2026-11-05 · SU [[base]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-05 · SU [[base]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - SU: open:base
@@ -49,6 +49,7 @@ Ethereum-network token; NW grade A- liquidity; transfer is open on at least one 
 - VQ: open:base,baseevm
 - ST: open:check
 - VK: open:base
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -68,7 +69,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:53:37.739417Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:55:15.864024Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

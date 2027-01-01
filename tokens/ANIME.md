@@ -10,7 +10,7 @@ contracts:
   - { chain: ethereum, address: "0x4dc26fc5854e7648a064a4abd590bbe71724c277" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, KUCN, MEXC, OKX, UPBT]
 transfer: open
-updated: 2026-12-31T03:50:58.934052Z
+updated: 2027-01-01T03:52:26.868118Z
 source: nightwatch-kg
 ---
 
@@ -30,7 +30,7 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 - SU: A+
 - QK: A+
 - VQ: A
-- YZ: A+
+- YZ: B+
 - VK: B+
 - DL: A+
 - ZU: A+
@@ -49,12 +49,12 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-27 · WV [[arbone]] withdraw → open · [[event/dw-resume]]
-- 2026-12-27 · WV [[arbone]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-26 · QK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-14 · ZU [[arbitrum]] withdraw → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[arbitrum]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · ZU [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[arbitrum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[arbitrum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[arbitrum]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[arbitrum]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[arbitrum]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[arbitrum]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:arbitrum,arbone,ethereum
@@ -68,6 +68,7 @@ Arbitrum-one/ethereum-network token; NW grade A+ liquidity; transfer is open on 
 - DL: open:ethereum | closed:arbitrum,arbone
 - CJ: open:ethereum
 - ZU: open:arbitrum
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -78,7 +79,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:50:58.934052Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:52:26.868118Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

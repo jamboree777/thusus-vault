@@ -3,13 +3,13 @@ token: DBR
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: C-
+nw_grade_worst: B
 identity: verified_same
 contracts:
   - { chain: solana, address: "dbridgjamsm95motzjs7m9lnkgerpbv9v6cur1dxnuu5" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC]
 transfer: open
-updated: 2026-12-31T03:54:37.960467Z
+updated: 2027-01-01T03:56:34.371550Z
 source: nightwatch-kg
 ---
 
@@ -28,8 +28,8 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - QK: A+
 - XD: A+
 - VQ: A+
-- YZ: C
-- VK: C-
+- YZ: B
+- VK: A+
 
 ## Deposit / Withdrawal
 - WV: deposit ✅ / withdraw ✅
@@ -44,12 +44,13 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-14 · YZ [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · YZ [[solana]] deposit → closed · [[event/dw-freeze]]
-- 2026-11-24 · QK [[solana]] withdraw → open · [[event/dw-resume]]
-- 2026-11-24 · QK [[solana]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-06 · VK [[solana]] deposit → open · [[event/dw-resume]]
-- 2026-11-06 · VK [[solana]] deposit → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[solana]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[solana]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[solana]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[solana]] deposit → closed · [[event/dw-freeze]]
+- No live market on YZ; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - WV: open:solana
@@ -62,6 +63,7 @@ Solana-network token; NW grade A+ liquidity; transfer is open on at least one ve
 - VK: open:solana
 - CJ: open:solana
 - ZU: open:solana
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -71,8 +73,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 → send header `X-NW-User-Key` (get one at /docs/api). Free tier is rate-limited and ~60s delayed. See /llms.txt.
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:54:37.960467Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:56:34.371550Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

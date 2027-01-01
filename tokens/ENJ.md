@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xf629cbd94d3791c9250152bd8dfbdf380e2a3b9c" }
 exchanges: [BNCE, BGET, BTHM, BYBT, GATE, GPX, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-31T03:55:39.878201Z
+updated: 2027-01-01T03:57:36.629788Z
 source: nightwatch-kg
 ---
 
@@ -29,7 +29,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - QK: A+
 - VQ: A+
 - YZ: A
-- VK: A
+- VK: A+
 - DL: A+
 
 ## Deposit / Withdrawal
@@ -48,12 +48,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
-- 2026-12-31 · QK [[enjin]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-26 · GN [[enj]] withdraw → open · [[event/dw-resume]]
-- 2026-12-21 · GN [[enj]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-15 · GN [[enj]] withdraw → open · [[event/dw-resume]]
-- 2026-12-11 · GN [[enj]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-27 · GN [[enj]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[enj]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[enj]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[enj]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[enj]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · ZU [[enj]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · ZU [[enj]] deposit → closed · [[event/dw-freeze]]
 - No live market on BU; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
@@ -71,6 +71,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - CJ: closed:ethereum
 - ZU: open:enj
 - Suspended now: XD, BU
+- Recently reopened (48h): SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -81,7 +82,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:55:39.878201Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:57:36.629788Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xeeb4d8400aeefafc1b2953e0094134a887c76bd8" }
 exchanges: [BTHM, BYBT, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2026-12-31T03:51:31.096889Z
+updated: 2027-01-01T03:53:11.694087Z
 source: nightwatch-kg
 ---
 
@@ -23,7 +23,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - Listed on: SU, QK, VQ, YZ, VK
 
 ## Grade by exchange
-- SU: A
+- SU: A+
 - QK: A+
 - VQ: A+
 - YZ: C+
@@ -39,12 +39,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - VK: deposit ✅ / withdraw ✅
 
 ## Events
+- 2026-12-31 · SU [[avail]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[avail]] deposit → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[avail]] withdraw → closed · [[event/dw-freeze]]
+- 2026-12-31 · SU [[avail]] deposit → closed · [[event/dw-freeze]]
 - 2026-12-30 · WV [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-30 · WV [[ethereum]] withdraw → open · [[event/dw-resume]]
-- 2026-11-26 · VQ [[avail]] withdraw → open · [[event/dw-resume]]
-- 2026-11-20 · VQ [[avail]] withdraw → closed · [[event/dw-freeze]]
-- 2026-11-16 · VQ [[avail]] withdraw → open · [[event/dw-resume]]
-- 2026-11-13 · VQ [[avail]] withdraw → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - WV: closed:avl,ethereum
@@ -55,7 +55,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 - YZ: open:avail
 - VK: open:avail
 - Suspended now: WV
-- Recently reopened (48h): WV
+- Recently reopened (48h): WV, SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -75,7 +75,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:51:31.096889Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:53:11.694087Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

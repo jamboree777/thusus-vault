@@ -9,7 +9,7 @@ contracts:
   - { chain: binance-smart-chain, address: "0xc27a719105a987b4c34116223cae8bd8f4b5def4" }
 exchanges: [BNCE, BGET, BTHM, GATE, hyperliquid-perp, KUCN, MEXC, OKX]
 transfer: partial
-updated: 2026-12-31T03:50:21.396537Z
+updated: 2027-01-01T03:51:47.383580Z
 source: nightwatch-kg
 ---
 
@@ -29,7 +29,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - VQ: A+
 - [[hyperliquid-perp]]: A
 - YZ: B+
-- VK: B
+- VK: A+
 - DL: A
 
 ## Deposit / Withdrawal
@@ -47,12 +47,12 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 [[collision]]
 
 ## Events
+- 2026-12-31 · SU [[bsc]] withdraw → open · [[event/dw-resume]]
+- 2026-12-31 · SU [[bsc]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-28 · YZ [[bep20]] withdraw → open · [[event/dw-resume]]
 - 2026-12-23 · YZ [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · GN [[bsc]] withdraw → open · [[event/dw-resume]]
 - 2026-12-14 · GN [[bsc]] deposit → open · [[event/dw-resume]]
-- 2026-12-14 · WV [[bep20]] withdraw → open · [[event/dw-resume]]
-- 2026-12-11 · WV [[bsc]] withdraw → open · [[event/dw-resume]]
 
 ## Transfer map
 - GN: open:bsc | closed:endurance
@@ -65,6 +65,7 @@ Binance-smart-chain-network token; NW grade A+ liquidity; transfer is partial (s
 - DL: closed:endurance smart chain
 - CJ: open:bsc
 - Suspended now: DL
+- Recently reopened (48h): SU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -75,7 +76,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:50:21.396537Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:51:47.383580Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

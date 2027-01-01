@@ -2,30 +2,30 @@
 token: CORN
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: B+
+nw_grade: A
+nw_grade_worst: C
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x44f49ff0da2498bcb1d3dc7c0f999578f67fd8c6" }
 exchanges: [BYBT, GATE, MEXC]
 transfer: open
-updated: 2026-12-31T03:54:08.238757Z
+updated: 2027-01-01T03:55:40.183061Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# CORN · NW Grade **A+**
+# CORN · NW Grade **A**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A liquidity; transfer is open on at least one venue.
 
 ## Identity
 - Contract: [[ethereum]] `0x44f49f…d8c6` (verified_same)
 - Listed on: QK, VQ, VK
 
 ## Grade by exchange
-- QK: A+
-- VQ: A+
-- VK: B+
+- QK: A
+- VQ: C
+- VK: C+
 
 ## Deposit / Withdrawal
 - QK: deposit ✅ / withdraw ✅
@@ -37,6 +37,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - 2026-09-28 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-07-12 · QK [[corn]] withdraw → closed · [[event/dw-freeze]]
 - 2026-07-12 · QK [[corn]] deposit → closed · [[event/dw-freeze]]
+- No live market on QK; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - QK: open:ethereum | closed:corn
@@ -58,8 +59,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2026-12-31T03:54:08.238757Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2027-01-01T03:55:40.183061Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
