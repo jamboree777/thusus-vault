@@ -3,46 +3,46 @@ token: CORN
 type: token
 tier: free
 nw_grade: A
-nw_grade_worst: C
+nw_grade_worst: A-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x44f49ff0da2498bcb1d3dc7c0f999578f67fd8c6" }
 exchanges: [BYBT, GATE, MEXC]
-transfer: open
-updated: 2027-01-01T03:55:40.183061Z
+transfer: partial
+updated: 2027-01-02T03:54:17.077473Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
 # CORN · NW Grade **A**
 
-Ethereum-network token; NW grade A liquidity; transfer is open on at least one venue.
+Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x44f49f…d8c6` (verified_same)
 - Listed on: QK, VQ, VK
 
 ## Grade by exchange
-- QK: A
-- VQ: C
-- VK: C+
+- QK: A-
+- VQ: A
+- VK: A
 
 ## Deposit / Withdrawal
 - QK: deposit ✅ / withdraw ✅
 - VQ: deposit ✅ / withdraw ✅
-- VK: deposit ✅ / withdraw ✅
+- VK: deposit ❌ / withdraw ✅
 
 ## Events
+- 2027-01-01 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-28 · VK [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-09-28 · VK [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-07-12 · QK [[corn]] withdraw → closed · [[event/dw-freeze]]
 - 2026-07-12 · QK [[corn]] deposit → closed · [[event/dw-freeze]]
-- No live market on QK; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - QK: open:ethereum | closed:corn
 - VQ: open:ethereum
-- VK: open:ethereum
+- VK: closed:ethereum
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -59,8 +59,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:55:40.183061Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:54:17.077473Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,7 +9,7 @@ contracts:
   - { chain: linea, address: "0x5fbdf89403270a1846f5ae7d113a989f850d1566" }
 exchanges: [KUCN]
 transfer: blocked
-updated: 2027-01-01T03:58:24.838900Z
+updated: 2027-01-02T03:56:39.936262Z
 source: nightwatch-kg
 ---
 
@@ -62,7 +62,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:58:24.838900Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:56:39.936262Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

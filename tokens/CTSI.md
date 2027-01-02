@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0x491604c0fdf08347dd1fa4ee062a822a5dd06b5d" }
 exchanges: [BNCE, BGET, BTHM, CB, GATE, KUCN]
 transfer: open
-updated: 2027-01-01T03:56:00.484916Z
+updated: 2027-01-02T03:54:34.260283Z
 source: nightwatch-kg
 ---
 
@@ -25,7 +25,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 ## Grade by exchange
 - GN: A+
 - WV: A+
-- SU: A
+- SU: A+
 - XD: A+
 - VQ: A+
 - YZ: A
@@ -68,7 +68,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:56:00.484916Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:54:34.260283Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

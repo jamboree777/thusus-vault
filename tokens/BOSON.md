@@ -2,28 +2,28 @@
 token: BOSON
 type: token
 tier: free
-nw_grade: A+
+nw_grade: A-
 nw_grade_worst: D
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xc477d038d5420c6a9e0b031712f61c5120090de9" }
 exchanges: [GATE, KUCN]
 transfer: partial
-updated: 2027-01-01T03:54:20.607328Z
+updated: 2027-01-02T03:52:51.083662Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# BOSON · NW Grade **A+**
+# BOSON · NW Grade **A-**
 
-Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A- liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0xc477d0…0de9` (verified_same)
 - Listed on: VQ, YZ
 
 ## Grade by exchange
-- VQ: A+
+- VQ: A-
 - YZ: D
 
 ## Deposit / Withdrawal
@@ -34,6 +34,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues 
 ## Events
 - 2026-11-01 · VK [[ethereum]] deposit → closed · [[event/dw-freeze]]
 - 2026-07-12 · ST [[boson]] deposit → closed · [[event/dw-freeze]]
+- No live market on YZ; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - VQ: open:ethereum
@@ -57,8 +58,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:54:20.607328Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:52:51.083662Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

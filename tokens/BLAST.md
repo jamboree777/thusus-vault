@@ -9,7 +9,7 @@ contracts:
   - { chain: blast, address: "0xb1a5700fa2358173fe465e6ea4ff52e36e88e2ad" }
 exchanges: [BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, UPBT]
 transfer: partial
-updated: 2027-01-01T03:53:59.629971Z
+updated: 2027-01-02T03:52:24.060376Z
 source: nightwatch-kg
 ---
 
@@ -78,7 +78,7 @@ _Sourced contributions from the vault claim intake. [verified] passed review; [c
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:53:59.629971Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:52:24.060376Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -2,21 +2,21 @@
 token: GHX
 type: token
 tier: free
-nw_grade: A
+nw_grade: A+
 nw_grade_worst: C-
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x728f30fa2f100742c7949d1961804fa8e0b1387d" }
 exchanges: [BTHM, GATE, KUCN, MEXC]
 transfer: partial
-updated: 2027-01-01T03:58:37.979177Z
+updated: 2027-01-02T03:56:53.372329Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# GHX · NW Grade **A**
+# GHX · NW Grade **A+**
 
-Ethereum-network token; NW grade A liquidity; transfer is partial (some venues frozen).
+Ethereum-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[ethereum]] `0x728f30…387d` (verified_same)
@@ -25,7 +25,7 @@ Ethereum-network token; NW grade A liquidity; transfer is partial (some venues f
 ## Grade by exchange
 - SU: A
 - VQ: C-
-- YZ: A
+- YZ: A+
 - VK: B-
 
 ## Deposit / Withdrawal
@@ -60,7 +60,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:58:37.979177Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:56:53.372329Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

@@ -9,7 +9,7 @@ contracts:
   - { chain: ethereum, address: "0xf17e65822b568b3903685a7c9f496cf7656cc6c2" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, KUCN, MEXC, OKX]
 transfer: open
-updated: 2027-01-01T03:53:46.842611Z
+updated: 2027-01-02T03:52:16.866169Z
 source: nightwatch-kg
 ---
 
@@ -26,11 +26,11 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - GN: A+
 - WV: B+
 - SU: A+
-- QK: A
-- XD: A+
+- QK: A+
+- XD: A
 - VQ: A
-- YZ: B+
-- VK: A
+- YZ: A+
+- VK: A+
 - DL: A+
 
 ## Deposit / Withdrawal
@@ -48,12 +48,12 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - ZU: deposit ✅ / withdraw ✅
 
 ## Events
+- 2027-01-01 · GN [[ethereum]] withdraw → open · [[event/dw-resume]]
+- 2027-01-01 · GN [[ethereum]] withdraw → closed · [[event/dw-freeze]]
 - 2026-12-31 · ZU [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-31 · ZU [[ethereum]] deposit → open · [[event/dw-resume]]
 - 2026-12-31 · SU [[ethereum]] withdraw → open · [[event/dw-resume]]
 - 2026-12-31 · SU [[ethereum]] deposit → open · [[event/dw-resume]]
-- 2026-12-31 · ZU [[ethereum]] withdraw → closed · [[event/dw-freeze]]
-- 2026-12-31 · ZU [[ethereum]] deposit → closed · [[event/dw-freeze]]
 
 ## Transfer map
 - GN: open:ethereum
@@ -68,7 +68,7 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - DL: open:ethereum
 - CJ: open:ethereum
 - ZU: open:ethereum
-- Recently reopened (48h): SU, ZU
+- Recently reopened (48h): GN, SU, ZU
 
 ## Backers & Project
 _Not yet in the KG. Contribute verified backers/team/official links → see /kg (contribution). Convention: `[[backer/<name>]]`._
@@ -88,7 +88,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:53:46.842611Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:52:16.866169Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

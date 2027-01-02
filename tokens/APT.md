@@ -9,7 +9,7 @@ contracts:
   - { chain: aptos, address: "0x1::aptos_coin::aptoscoin" }
 exchanges: [BNCE, BGET, BTHM, BYBT, CB, GATE, GPX, hyperliquid-perp, KUCN, MEXC, OKX, UPBT]
 transfer: partial
-updated: 2027-01-01T03:52:31.251563Z
+updated: 2027-01-02T03:51:10.001154Z
 source: nightwatch-kg
 ---
 
@@ -85,7 +85,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:52:31.251563Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:51:10.001154Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

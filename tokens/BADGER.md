@@ -3,13 +3,13 @@ token: BADGER
 type: token
 tier: free
 nw_grade: B+
-nw_grade_worst: D+
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0x3472a5a71965499acd81997a54bba8d852c6e53d" }
 exchanges: [CB, GATE, MEXC]
 transfer: partial
-updated: 2027-01-01T03:53:24.928557Z
+updated: 2027-01-02T03:51:54.509426Z
 source: nightwatch-kg
 ---
 
@@ -24,7 +24,7 @@ Ethereum-network token; NW grade B+ liquidity; transfer is partial (some venues 
 
 ## Grade by exchange
 - XD: B+
-- VQ: D+
+- VQ: F
 - VK: D+
 
 ## Deposit / Withdrawal
@@ -71,7 +71,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:53:24.928557Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:51:54.509426Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

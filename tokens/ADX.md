@@ -3,13 +3,13 @@ token: ADX
 type: token
 tier: free
 nw_grade: A+
-nw_grade_worst: A
+nw_grade_worst: F
 identity: verified_same
 contracts:
   - { chain: ethereum, address: "0xade00c28244d5ce17d72e40330b1c318cd12b7c3" }
 exchanges: [BNCE, GATE, KUCN, MEXC]
 transfer: open
-updated: 2027-01-01T03:51:54.012744Z
+updated: 2027-01-02T03:50:32.572636Z
 source: nightwatch-kg
 ---
 
@@ -23,9 +23,9 @@ Ethereum-network token; NW grade A+ liquidity; transfer is open on at least one 
 - Listed on: GN, VQ, YZ, VK
 
 ## Grade by exchange
-- GN: A+
+- GN: A
 - VQ: A+
-- YZ: A
+- YZ: F
 - VK: A
 
 ## Deposit / Withdrawal
@@ -64,7 +64,7 @@ _Paper / dry-run track record — trades are simulated with a 5-min simulated tr
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:51:54.012744Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:50:32.572636Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

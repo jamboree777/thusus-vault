@@ -2,28 +2,28 @@
 token: AL
 type: token
 tier: free
-nw_grade: A+
-nw_grade_worst: A+
+nw_grade: A
+nw_grade_worst: A
 identity: partial
 contracts:
   - { chain: solana, address: "2u1tszseqz3qbwf3ungpfc8tzmk2tdiwknnrmwgwjgwh" }
 exchanges: [BTHM]
 transfer: blocked
-updated: 2027-01-01T03:52:13.683389Z
+updated: 2027-01-02T03:50:50.782463Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# AL · NW Grade **A+**
+# AL · NW Grade **A**
 
-Solana-network token; NW grade A+ liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
+Solana-network token; NW grade A liquidity; transfer is currently blocked (deposit/withdrawal frozen on at least one venue).
 
 ## Identity
 - Contract: [[solana]] `2u1tszse…jgwh` (partial)
 - Listed on: SU
 
 ## Grade by exchange
-- SU: A+
+- SU: A
 
 ## Deposit / Withdrawal
 - WV: deposit ❌ / withdraw ✅
@@ -53,7 +53,7 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 
 ## Sources
 contract verification sweep · NW grade · dep/wd status · listings · dep/wd events
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:52:13.683389Z_
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:50:50.782463Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_

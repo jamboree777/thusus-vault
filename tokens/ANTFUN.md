@@ -2,21 +2,21 @@
 token: ANTFUN
 type: token
 tier: free
-nw_grade: A+
+nw_grade: B+
 nw_grade_worst: B+
 identity: verified_same
 contracts:
   - { chain: solana, address: "cwz6bsdnjkdvtgkml6bgbjxxig6ceef12kvygqw14cmt" }
 exchanges: [GATE, KUCN]
 transfer: partial
-updated: 2027-01-01T03:52:29.023662Z
+updated: 2027-01-02T03:51:06.786225Z
 source: nightwatch-kg
 ---
 
 <!-- nw:auto:begin -->
-# ANTFUN · NW Grade **A+**
+# ANTFUN · NW Grade **B+**
 
-Solana-network token; NW grade A+ liquidity; transfer is partial (some venues frozen).
+Solana-network token; NW grade B+ liquidity; transfer is partial (some venues frozen).
 
 ## Identity
 - Contract: [[solana]] `cwz6bsdn…4cmt` (verified_same)
@@ -24,7 +24,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 
 ## Grade by exchange
 - VQ: B+
-- YZ: A+
+- YZ: B+
 
 ## Deposit / Withdrawal
 - VQ: deposit ✅ / withdraw ✅
@@ -38,6 +38,7 @@ Solana-network token; NW grade A+ liquidity; transfer is partial (some venues fr
 - 2026-10-18 · VK [[solana]] withdraw → closed · [[event/dw-freeze]]
 - 2026-09-28 · VQ [[sol]] deposit → closed · [[event/dw-freeze]]
 - 2026-09-28 · YZ [[sol]] deposit → closed · [[event/dw-freeze]]
+- No live market on YZ; it trades on the other venues · [[event/suspension]]
 
 ## Transfer map
 - VQ: open:solana
@@ -59,8 +60,8 @@ Live microstructure & MM detection, on-chain flows, real-time arbitrage (One Pri
 _Paper / dry-run track record — trades are simulated with a 5-min simulated transfer window; no capital is deployed. See [[Thusus]]._
 
 ## Sources
-contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · Thusus track record
-_Live from the NightWatch Knowledge Graph · 2027-01-01T03:52:29.023662Z_
+contract verification sweep · NW grade · dep/wd status · listings · dep/wd events · lifecycle · Thusus track record
+_Live from the NightWatch Knowledge Graph · 2027-01-02T03:51:06.786225Z_
 
 ---
 _Clone the full vault: https://github.com/jamboree777/thusus-vault_
